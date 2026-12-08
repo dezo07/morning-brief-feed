@@ -1,0 +1,578 @@
+[
+  {
+    "NewsID": 9884684,
+    "title": "German 2 Yr Schatz Yield Actual 3.03% (Forecast -, Previous 3.1%)",
+    "published": "2026-12-08T05:31:12.513",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884684/German-2-Yr-Schatz-Yield-Actual-303-Forecast---Previous-31.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T05:45:02.584844-05:00"
+  },
+  {
+    "NewsID": 9884683,
+    "title": "German 2 Yr Schatz Bid-to-Cover Actual 2 (Forecast -, Previous 3.1)",
+    "published": "2026-12-08T05:31:12.44",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884683/German-2-Yr-Schatz-Bid-to-Cover-Actual-2-Forecast---Previous-31.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T05:45:02.584895-05:00"
+  },
+  {
+    "NewsID": 9884648,
+    "title": "UK 10 Yr Gilt Bid-to-Cover Actual 3.31 (Forecast -, Previous 3.38)",
+    "published": "2026-12-08T05:02:52.657",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884648/UK-10-Yr-Gilt-Bid-to-Cover-Actual-331-Forecast---Previous-338.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T05:15:02.003185-05:00"
+  },
+  {
+    "NewsID": 9884647,
+    "title": "UK 10 Yr Gilt Yield Actual 5.136% (Forecast -, Previous 5.268%)",
+    "published": "2026-12-08T05:02:51.563",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884647/UK-10-Yr-Gilt-Yield-Actual-5136-Forecast---Previous-5268.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T05:15:02.003230-05:00"
+  },
+  {
+    "NewsID": 9884528,
+    "title": "EU's Ribera: More antitrust, tech investigations on the way.",
+    "published": "2026-12-08T03:26:02.32",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884528/EUs-Ribera-More-antitrust-tech-investigations-on-the-way.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T03:30:02.374172-05:00"
+  },
+  {
+    "NewsID": 9884527,
+    "title": "EU's Ribera: Artificial intelligence, cloud services are priorities for enforcers.",
+    "published": "2026-12-08T03:25:42.107",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884527/EUs-Ribera-Artificial-intelligence-cloud-services-are-priorities-for-enforcers.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T03:30:02.374221-05:00"
+  },
+  {
+    "NewsID": 9884514,
+    "title": "EU designates Amazon's and Microsoft's cloud services under DMA",
+    "published": "2026-12-08T03:06:56.62",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884514/EU-designates-Amazons-and-Microsofts-cloud-services-under-DMA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T03:15:02.629406-05:00"
+  },
+  {
+    "NewsID": 9884507,
+    "title": "Currency Strength Chart: Strongest: NZD, CAD, USD, GBP, AUD, EUR, JPY, CHF - Weakest",
+    "published": "2026-12-08T03:00:50.003",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884507/Currency-Strength-Chart-Strongest-NZD-CAD-USD-GBP-AUD-EUR-JPY-CHF---Weakest.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T03:15:02.629458-05:00"
+  },
+  {
+    "NewsID": 9884483,
+    "title": "French Current Account Actual -3.4B (Forecast -, Previous -2.7B)",
+    "published": "2026-12-08T02:45:46.07",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884483/French-Current-Account-Actual--34B-Forecast---Previous--27B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T03:00:01.849099-05:00"
+  },
+  {
+    "NewsID": 9884482,
+    "title": "French Trade Balance SA Actual -7.70B (Forecast -, Previous -7.31B)",
+    "published": "2026-12-08T02:45:45.597",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884482/French-Trade-Balance-SA-Actual--770B-Forecast---Previous--731B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T03:00:01.849136-05:00"
+  },
+  {
+    "NewsID": 9884481,
+    "title": "Qatar condemns Iran's attack on Qatari LNG tanker Umm Slal - Foreign Ministry",
+    "published": "2026-12-08T02:42:52.9",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884481/Qatar-condemns-Irans-attack-on-Qatari-LNG-tanker-Umm-Slal---Foreign-Ministry.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T02:45:02.140352-05:00"
+  },
+  {
+    "NewsID": 9884480,
+    "title": "Iranian Navy: One tanker hit a sea mine and caught fire this morning East of Strait of Hormuz - SNN",
+    "published": "2026-12-08T02:42:35.273",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884480/Iranian-Navy-One-tanker-hit-a-sea-mine-and-caught-fire-this-morning-East-of-Strait-of-Hormuz---SNN.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T02:45:02.140404-05:00"
+  },
+  {
+    "NewsID": 9884479,
+    "title": "ECB's Lane: An ECB December hike would be proportionate response.",
+    "published": "2026-12-08T02:33:28.143",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884479/ECBs-Lane-An-ECB-December-hike-would-be-proportionate-response.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T02:45:02.140427-05:00"
+  },
+  {
+    "NewsID": 9884478,
+    "title": "ECB's Lane: For now inflation spread is well contained.",
+    "published": "2026-12-08T02:33:11.773",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884478/ECBs-Lane-For-now-inflation-spread-is-well-contained.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T02:45:02.140448-05:00"
+  },
+  {
+    "NewsID": 9884477,
+    "title": "ECB's Lane: Political, budget uncertainties weigh on France economy.",
+    "published": "2026-12-08T02:32:55.52",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884477/ECBs-Lane-Political-budget-uncertainties-weigh-on-France-economy.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T02:45:02.140468-05:00"
+  },
+  {
+    "NewsID": 9884476,
+    "title": "ECB's Lane: Inflation is likely to spread to other categories.",
+    "published": "2026-12-08T02:32:40.55",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884476/ECBs-Lane-Inflation-is-likely-to-spread-to-other-categories.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T02:45:02.140488-05:00"
+  },
+  {
+    "NewsID": 9884438,
+    "title": "German Industrial Production MoM Actual -2.8% (Forecast 0%, Previous 0.7%)",
+    "published": "2026-12-08T02:00:03.86",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9884438/German-Industrial-Production-MoM-Actual--28-Forecast-0-Previous-07.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T02:15:02.619347-05:00"
+  },
+  {
+    "NewsID": 9884437,
+    "title": "German Industrial Production YoY SA Actual -2.4% (Forecast 0.2%, Previous 0.55%)",
+    "published": "2026-12-08T02:00:02.917",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9884437/German-Industrial-Production-YoY-SA-Actual--24-Forecast-02-Previous-055.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T02:15:02.619407-05:00"
+  },
+  {
+    "NewsID": 9884402,
+    "title": "Morning Juice - Europe Session Prep",
+    "published": "2026-12-08T01:18:51.63",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9884402/Morning-Juice---Europe-Session-Prep.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T01:30:02.497654-05:00"
+  },
+  {
+    "NewsID": 9884391,
+    "title": "Dutch CPI YoY Actual 3.4% (Forecast 3.4%, Previous 3.7%)",
+    "published": "2026-12-08T01:10:52.623",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884391/Dutch-CPI-YoY-Actual-34-Forecast-34-Previous-37.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T01:15:02.703721-05:00"
+  },
+  {
+    "NewsID": 9884355,
+    "title": "cpca secretary general cui dongshu: tesla's fsd launch in china will create catfish effect, push industry to focus on real customer experience",
+    "published": "2026-12-08T00:37:57.467",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884355/cpca-secretary-general-cui-dongshu-teslas-fsd-launch-in-china-will-create-catfish-effect-push-industry-to-focus-on-real-customer-experience.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:45:02.632131-05:00"
+  },
+  {
+    "NewsID": 9884354,
+    "title": "Tesla's rollout of full self-driving in China will create a catfish effect, pushing industry to compete on genuine customer experience",
+    "published": "2026-12-08T00:37:35.15",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884354/Teslas-rollout-of-full-self-driving-in-China-will-create-a-catfish-effect-pushing-industry-to-compete-on-genuine-customer-experience.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:45:02.632179-05:00"
+  },
+  {
+    "NewsID": 9884353,
+    "title": "Cpca's Secretary General Cui Dongshu: Tesla's Fsd launch in China will trigger catfish effect, pushing industry to compete on genuine customer experience",
+    "published": "2026-12-08T00:37:34.89",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884353/Cpcas-Secretary-General-Cui-Dongshu-Teslas-Fsd-launch-in-China-will-trigger-catfish-effect-pushing-industry-to-compete-on-genuine-customer-experience.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:45:02.632201-05:00"
+  },
+  {
+    "NewsID": 9884342,
+    "title": "Dutch Nov CPI rises 3.4% y/y after 3.7% in Oct: CBS",
+    "published": "2026-12-08T00:30:03.793",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884342/Dutch-Nov-CPI-rises-34-yy-after-37-in-Oct-CBS.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:45:02.632221-05:00"
+  },
+  {
+    "NewsID": 9884341,
+    "title": "Dutch CPI MoM Actual -1.2% (Forecast -1.1%, Previous 0.7%)",
+    "published": "2026-12-08T00:30:00.983",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884341/Dutch-CPI-MoM-Actual--12-Forecast--11-Previous-07.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:45:02.632259-05:00"
+  },
+  {
+    "NewsID": 9884332,
+    "title": "RBA Governor Bullock: economy’s pace capped by productivity",
+    "published": "2026-12-08T00:09:21.067",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884332/RBA-Governor-Bullock-economys-pace-capped-by-productivity.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.089821-05:00"
+  },
+  {
+    "NewsID": 9884331,
+    "title": "RBI: partial allocation at cut-off rate of 60.82% in 14-day VRR auction",
+    "published": "2026-12-08T00:07:20.37",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884331/RBI-partial-allocation-at-cut-off-rate-of-6082-in-14-day-VRR-auction.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.089873-05:00"
+  },
+  {
+    "NewsID": 9884330,
+    "title": "RBI: receives bids totaling 1.33 trillion rupees versus 1 trillion rupees notified at 14-day VRR auction",
+    "published": "2026-12-08T00:06:54.51",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884330/RBI-receives-bids-totaling-133-trillion-rupees-versus-1-trillion-rupees-notified-at-14-day-VRR-auction.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.089919-05:00"
+  },
+  {
+    "NewsID": 9884329,
+    "title": "RBI: weighted average rate at 6.02% in 14-day VRR auction",
+    "published": "2026-12-08T00:06:08.69",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884329/RBI-weighted-average-rate-at-602-in-14-day-VRR-auction.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.089942-05:00"
+  },
+  {
+    "NewsID": 9884328,
+    "title": "RBI sets cut-off rate at 6.01% in 14-day VRR auction",
+    "published": "2026-12-08T00:05:49.443",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884328/RBI-sets-cut-off-rate-at-601-in-14-day-VRR-auction.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.089963-05:00"
+  },
+  {
+    "NewsID": 9884327,
+    "title": "India central bank allocates bids worth 1 trillion rupees at 14-day variable rate repo auction",
+    "published": "2026-12-08T00:05:22.613",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884327/India-central-bank-allocates-bids-worth-1-trillion-rupees-at-14-day-variable-rate-repo-auction.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.089984-05:00"
+  },
+  {
+    "NewsID": 9884326,
+    "title": "China auto industry body CPCA: China car shipments increase 46.7%",
+    "published": "2026-12-08T00:03:39.65",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884326/China-auto-industry-body-CPCA-China-car-shipments-increase-467.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090005-05:00"
+  },
+  {
+    "NewsID": 9884325,
+    "title": "China auto industry body CPCA: China retail car sales drop 23.1% in November y/y",
+    "published": "2026-12-08T00:03:26.423",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884325/China-auto-industry-body-CPCA-China-retail-car-sales-drop-231-in-November-yy.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090025-05:00"
+  },
+  {
+    "NewsID": 9884324,
+    "title": "RBA Governor Bullock: tough period likely over next six months",
+    "published": "2026-12-08T00:02:40.333",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884324/RBA-Governor-Bullock-tough-period-likely-over-next-six-months.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090066-05:00"
+  },
+  {
+    "NewsID": 9884297,
+    "title": "Meta introduces scam alert feature for WhatsApp to warn of potential fraud",
+    "published": "2026-12-08T00:01:11.213",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884297/Meta-introduces-scam-alert-feature-for-WhatsApp-to-warn-of-potential-fraud.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090092-05:00"
+  },
+  {
+    "NewsID": 9884296,
+    "title": "Silicon Labs launches find ecosystem solutions with certification for Apple Find My, plans support for Google's Find Hub",
+    "published": "2026-12-08T00:01:04.82",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884296/Silicon-Labs-launches-find-ecosystem-solutions-with-certification-for-Apple-Find-My-plans-support-for-Googles-Find-Hub.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090112-05:00"
+  },
+  {
+    "NewsID": 9884295,
+    "title": "Russia strikes cargo vessel at Pivdennyi port in Ukraine: Russian defense ministry",
+    "published": "2026-12-08T00:01:04.273",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884295/Russia-strikes-cargo-vessel-at-Pivdennyi-port-in-Ukraine-Russian-defense-ministry.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090133-05:00"
+  },
+  {
+    "NewsID": 9884294,
+    "title": "Question is: Are we restrictive enough? It may take some time to assess",
+    "published": "2026-12-08T00:01:01.853",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884294/Question-is-Are-we-restrictive-enough-It-may-take-some-time-to-assess.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090154-05:00"
+  },
+  {
+    "NewsID": 9884293,
+    "title": "Current inflation is neither margin-driven nor wage-driven",
+    "published": "2026-12-08T00:01:01.79",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884293/Current-inflation-is-neither-margin-driven-nor-wage-driven.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090174-05:00"
+  },
+  {
+    "NewsID": 9884292,
+    "title": "RBA Governor Bullock: now have clearer insight into data centre expansion",
+    "published": "2026-12-08T00:01:01.777",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884292/RBA-Governor-Bullock-now-have-clearer-insight-into-data-centre-expansion.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090194-05:00"
+  },
+  {
+    "NewsID": 9884281,
+    "title": "Japanese Economy Watchers Poll Actual 45.7 (Forecast 45.6, Previous 46.1)",
+    "published": "2026-12-08T00:00:13.24",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884281/Japanese-Economy-Watchers-Poll-Actual-457-Forecast-456-Previous-461.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090225-05:00"
+  },
+  {
+    "NewsID": 9884280,
+    "title": "Russia strikes plant in Ukraine's Kryvyi Rih: Russian newswires",
+    "published": "2026-12-08T00:00:08.01",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884280/Russia-strikes-plant-in-Ukraines-Kryvyi-Rih-Russian-newswires.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090251-05:00"
+  },
+  {
+    "NewsID": 9884279,
+    "title": "Swedish single-family home prices rise 4.2% in September-November vs year earlier, Svensk Maklarstatistik data shows",
+    "published": "2026-12-08T00:00:04.263",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884279/Swedish-single-family-home-prices-rise-42-in-September-November-vs-year-earlier-Svensk-Maklarstatistik-data-shows.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090272-05:00"
+  },
+  {
+    "NewsID": 9884278,
+    "title": "Swedish apartment prices rise 6.0% sept-nov vs year earlier, svensk maklarstatistik data shows",
+    "published": "2026-12-08T00:00:03.88",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884278/Swedish-apartment-prices-rise-60-sept-nov-vs-year-earlier-svensk-maklarstatistik-data-shows.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:15:02.090293-05:00"
+  },
+  {
+    "NewsID": 9884277,
+    "title": "RBA Governor Bullock: board only mulled keeping rates steady today",
+    "published": "2026-12-07T23:59:25.01",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884277/RBA-Governor-Bullock-board-only-mulled-keeping-rates-steady-today.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036317-05:00"
+  },
+  {
+    "NewsID": 9884276,
+    "title": "Emain alert, noting some downside risks to activity",
+    "published": "2026-12-07T23:59:23.373",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884276/Emain-alert-noting-some-downside-risks-to-activity.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036353-05:00"
+  },
+  {
+    "NewsID": 9884275,
+    "title": "10 says policy is restrictive now, starting to see results of that",
+    "published": "2026-12-07T23:59:22.813",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884275/10-says-policy-is-restrictive-now-starting-to-see-results-of-that.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036367-05:00"
+  },
+  {
+    "NewsID": 9884274,
+    "title": "Russia strikes cargo vessel in Pivdennyi port in Ukraine: Russian newswires quote defense ministry",
+    "published": "2026-12-07T23:59:11.733",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884274/Russia-strikes-cargo-vessel-in-Pivdennyi-port-in-Ukraine-Russian-newswires-quote-defense-ministry.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036389-05:00"
+  },
+  {
+    "NewsID": 9884273,
+    "title": "RBA Governor Bullock: Not hawkish or dovish hold, just a steady pause",
+    "published": "2026-12-07T23:59:11.57",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884273/RBA-Governor-Bullock-Not-hawkish-or-dovish-hold-just-a-steady-pause.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036401-05:00"
+  },
+  {
+    "NewsID": 9884272,
+    "title": "Business liaison: not expecting a sharp decline",
+    "published": "2026-12-07T23:59:11.553",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884272/Business-liaison-not-expecting-a-sharp-decline.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036414-05:00"
+  },
+  {
+    "NewsID": 9884271,
+    "title": "RBA Governor Bullock: want to ensure inflation declines sustainably",
+    "published": "2026-12-07T23:58:49.833",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884271/RBA-Governor-Bullock-want-to-ensure-inflation-declines-sustainably.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036426-05:00"
+  },
+  {
+    "NewsID": 9884270,
+    "title": "Joard considers keeping rates steady today",
+    "published": "2026-12-07T23:58:49.69",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884270/Joard-considers-keeping-rates-steady-today.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036438-05:00"
+  },
+  {
+    "NewsID": 9884269,
+    "title": "RBA Governor Bullock: question is are we tight enough, may take time to assess",
+    "published": "2026-12-07T23:56:05.137",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884269/RBA-Governor-Bullock-question-is-are-we-tight-enough-may-take-time-to-assess.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036450-05:00"
+  },
+  {
+    "NewsID": 9884268,
+    "title": "RBA Governor Bullock: current inflation isn't driven by margins or wages",
+    "published": "2026-12-07T23:54:17.3",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884268/RBA-Governor-Bullock-current-inflation-isnt-driven-by-margins-or-wages.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036462-05:00"
+  },
+  {
+    "NewsID": 9884267,
+    "title": "RBA Governor Bullock: offshore events affecting oil prices are a concern",
+    "published": "2026-12-07T23:52:03.043",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884267/RBA-Governor-Bullock-offshore-events-affecting-oil-prices-are-a-concern.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036486-05:00"
+  },
+  {
+    "NewsID": 9884266,
+    "title": "Don’t know what we will be doing with rates going forward",
+    "published": "2026-12-07T23:52:03.043",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884266/Dont-know-what-we-will-be-doing-with-rates-going-forward.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036474-05:00"
+  },
+  {
+    "NewsID": 9884265,
+    "title": "RBA Governor Bullock: 4.9% unemployment remains historically low",
+    "published": "2026-12-07T23:50:50.59",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884265/RBA-Governor-Bullock-49-unemployment-remains-historically-low.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036499-05:00"
+  },
+  {
+    "NewsID": 9884264,
+    "title": "Unemployment will probably have to increase",
+    "published": "2026-12-07T23:50:50.42",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884264/Unemployment-will-probably-have-to-increase.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036511-05:00"
+  },
+  {
+    "NewsID": 9884263,
+    "title": "Recession is not our base scenario:",
+    "published": "2026-12-07T23:50:50.353",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884263/Recession-is-not-our-base-scenario.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036522-05:00"
+  },
+  {
+    "NewsID": 9884262,
+    "title": "RBA Governor Bullock: stay vigilant, noting some downside risks to activity",
+    "published": "2026-12-07T23:49:52.153",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884262/RBA-Governor-Bullock-stay-vigilant-noting-some-downside-risks-to-activity.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036534-05:00"
+  },
+  {
+    "NewsID": 9884261,
+    "title": "RBA Governor Bullock: policy is restrictive now, starting to show results",
+    "published": "2026-12-07T23:49:22.21",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884261/RBA-Governor-Bullock-policy-is-restrictive-now-starting-to-show-results.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036546-05:00"
+  },
+  {
+    "NewsID": 9884260,
+    "title": "RBA Governor Bullock: business liaison not observing a sudden downturn",
+    "published": "2026-12-07T23:48:44.14",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884260/RBA-Governor-Bullock-business-liaison-not-observing-a-sudden-downturn.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036558-05:00"
+  },
+  {
+    "NewsID": 9884243,
+    "title": "Fiscal tools come with their own challenges",
+    "published": "2026-12-07T23:43:31.513",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884243/Fiscal-tools-come-with-their-own-challenges.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036570-05:00"
+  },
+  {
+    "NewsID": 9884242,
+    "title": "RBA Governor Bullock: board only considered keeping rates unchanged today",
+    "published": "2026-12-07T23:42:46.333",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9884242/RBA-Governor-Bullock-board-only-considered-keeping-rates-unchanged-today.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-08T00:00:02.036582-05:00"
+  }
+]
