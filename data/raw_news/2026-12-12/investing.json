@@ -222,5 +222,327 @@
     "published": "2026-12-12T05:42:23+00:00",
     "link": "https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617",
     "category_hint": "macro"
+  },
+  {
+    "title": "GeneDx CFO sells $79,352 in common stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:46:59+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/genedx-cfo-sells-79352-in-common-stock-93CH-5083539",
+    "category_hint": "markets"
+  },
+  {
+    "title": "BDT Capital Partners sells $346.5M of Alliance Laundry stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:46:23+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/bdt-capital-partners-sells-3465m-of-alliance-laundry-stock-93CH-5083538",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Ascent Solar CEO Paul Warley buys $6,144 in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:46:02+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/ascent-solar-ceo-paul-warley-buys-6144-in-company-stock-93CH-5083537",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Oil-Dri VP Aaron Christiansen sells $775,957 in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:45:49+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/oildri-vp-aaron-christiansen-sells-775957-in-company-stock-93CH-5083536",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Magnite chief legal officer sells $316,846 in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:31:09+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/magnite-chief-legal-officer-sells-316846-in-company-stock-93CH-5083526",
+    "category_hint": "markets"
+  },
+  {
+    "title": "China summons GM, other US automakers over bill to ban Chinese connected vehicles",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:30:00+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-bill-to-ban-chinese-connected-vehicles-5083520",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Km&t investment sells $1.46M of Compass Minerals stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:16:13+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/kmt-investment-sells-146m-of-compass-minerals-stock-93CH-5083517",
+    "category_hint": "markets"
+  },
+  {
+    "title": "RingCentral chief accounting officer sells $312,633 in stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:16:09+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/ringcentral-chief-accounting-officer-sells-312633-in-stock-93CH-5083516",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Mondelez evp Gustavo Carlos Valle sells $989,849 in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:01:24+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/mondelez-evp-gustavo-carlos-valle-sells-989849-in-company-stock-93CH-5083505",
+    "category_hint": "markets"
+  },
+  {
+    "title": "XPO chief executive Mario Harik sells $379,760 in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T12:01:02+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/xpo-chief-executive-mario-harik-sells-379760-in-company-stock-93CH-5083504",
+    "category_hint": "markets"
+  },
+  {
+    "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+    "source": "Investinglive",
+    "published": "2026-12-12T11:18:19+00:00",
+    "link": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Europe’s demographic clock is ticking loudly",
+    "source": "Investinglive",
+    "published": "2026-12-12T09:45:09+00:00",
+    "link": "https://www.investing.com/news/economy-news/europes-demographic-clock-is-ticking-loudly-5083401",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Iran widens shipping attacks beyond Hormuz to Fujairah anchorage",
+    "source": "Investinglive",
+    "published": "2026-12-12T16:25:38+00:00",
+    "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Trump to host Xi for dinner at end of G20 summit",
+    "source": "Investinglive",
+    "published": "2026-12-12T16:24:23+00:00",
+    "link": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Belgian government collapses amid months-long budget spat",
+    "source": "Investinglive",
+    "published": "2026-12-12T16:12:40+00:00",
+    "link": "https://www.investing.com/news/economy-news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-5083584",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Trump to host Xi for dinner at end of Miami G20 summit - Reuters",
+    "source": "Investinglive",
+    "published": "2026-12-12T16:07:46+00:00",
+    "link": "https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Amtech Systems CEO buys $49,455 in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T16:01:04+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/amtech-systems-ceo-buys-49455-in-company-stock-93CH-5083600",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+    "source": "Investinglive",
+    "published": "2026-12-12T15:54:17+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-5083597",
+    "category_hint": "markets"
+  },
+  {
+    "title": "QCR Holdings director buys $181k in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T15:31:04+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/qcr-holdings-director-buys-181k-in-company-stock-93CH-5083594",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Milstein Properties surrenders 2 luxury Manhattan apartment towers to UBS affilite",
+    "source": "Investinglive",
+    "published": "2026-12-12T15:08:26+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/milstein-properties-surrenders-2-luxury-manhattan-apartment-towers-to-ubs-affilite-5083592",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Beam Therapeutics SCD therapy shows no severe crises in trial",
+    "source": "Investinglive",
+    "published": "2026-12-12T15:04:37+00:00",
+    "link": "https://www.investing.com/news/company-news/beam-therapeutics-scd-therapy-shows-no-severe-crises-in-trial-93CH-5083590",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Belgian PM Bart De Wever resigns after coalition budget talks collapse",
+    "source": "Investinglive",
+    "published": "2026-12-12T14:48:55+00:00",
+    "link": "https://www.investing.com/news/economy-news/belgian-pm-bart-de-wever-resigns-after-coalition-budget-talks-collapse-5083583",
+    "category_hint": "markets"
+  },
+  {
+    "title": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:42:21+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-5083675",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Fidelity D&D Bancorp chairman Brian J. Cali buys shares for $14,963",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:31:04+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/fidelity-dd-bancorp-chairman-brian-j-cali-buys-shares-for-14963-93CH-5083672",
+    "category_hint": "markets"
+  },
+  {
+    "title": "USCB Financial Holdings director buys $54,570 in stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:31:01+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/uscb-financial-holdings-director-buys-54570-in-stock-93CH-5083671",
+    "category_hint": "markets"
+  },
+  {
+    "title": "US VP Vance to tell top CEOs ’era of globalism is over’ ahead of Miami G20",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:24:45+00:00",
+    "link": "https://www.investing.com/news/economy-news/us-vp-vance-to-tell-top-ceos-era-of-globalism-is-over-ahead-of-miami-g20-5083665",
+    "category_hint": "markets"
+  },
+  {
+    "title": "From deposits to investments: Is Europe witnessing a lasting shift?",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:21:31+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Disc Medicine reports Phase 2 anemia drug data at ASH meeting",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:20:36+00:00",
+    "link": "https://www.investing.com/news/company-news/disc-medicine-reports-phase-2-anemia-drug-data-at-ash-meeting-93CH-5083663",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Moderna mRNA cancer therapy shows 45% response in myeloma trial",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:20:32+00:00",
+    "link": "https://www.investing.com/news/company-news/moderna-mrna-cancer-therapy-shows-45-response-in-myeloma-trial-93CH-5083662",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Legend Biotech’s CARVYKTI shows durable results in myeloma at ASH",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:04:39+00:00",
+    "link": "https://www.investing.com/news/company-news/legend-biotechs-carvykti-shows-durable-results-in-myeloma-at-ash-93CH-5083658",
+    "category_hint": "markets"
+  },
+  {
+    "title": "City Therapeutics reports Phase 1 data for FXI drug candidate",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:04:39+00:00",
+    "link": "https://www.investing.com/news/company-news/city-therapeutics-reports-phase-1-data-for-fxi-drug-candidate-93CH-5083659",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Lilly’s LY5830966 shows spleen reduction in myelofibrosis trial",
+    "source": "Investinglive",
+    "published": "2026-12-12T20:04:37+00:00",
+    "link": "https://www.investing.com/news/company-news/lillys-ly5830966-shows-spleen-reduction-in-myelofibrosis-trial-93CH-5083657",
+    "category_hint": "markets"
+  },
+  {
+    "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
+    "source": "Investinglive",
+    "published": "2026-12-12T19:48:36+00:00",
+    "link": "https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Belgium in crisis as government collapses amid months-long budget spat",
+    "source": "Investinglive",
+    "published": "2026-12-12T18:24:39+00:00",
+    "link": "https://www.investing.com/news/economy-news/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat-5083584",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Trump signs bill to avert government shutdown",
+    "source": "Investinglive",
+    "published": "2026-12-12T18:24:22+00:00",
+    "link": "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Trump presses Zelenskyy to ’go to Moscow’ for peace deal in tense call-  FT",
+    "source": "Investinglive",
+    "published": "2026-12-12T17:36:01+00:00",
+    "link": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Japan Post sells $1.37 million in Aflac shares",
+    "source": "Investinglive",
+    "published": "2026-12-13T00:15:52+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/japan-post-sells-137-million-in-aflac-shares-93CH-5083740",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Retractable Technologies CEO buys $5,656 in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-13T00:15:51+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/retractable-technologies-ceo-buys-5656-in-company-stock-93CH-5083739",
+    "category_hint": "markets"
+  },
+  {
+    "title": "What can the ‘Dot-com’ dollar teach us about the ‘AI Dollar’?",
+    "source": "Investinglive",
+    "published": "2026-12-12T23:56:19+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/what-can-the-dotcom-dollar-teach-us-about-the-ai-dollar-5083736",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Oil States International director sells $125,136 in stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T23:31:06+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Europe is winning on the things money can’t buy. Here is how?",
+    "source": "Investinglive",
+    "published": "2026-12-12T22:15:58+00:00",
+    "link": "https://www.investing.com/news/economy-news/europe-is-winning-on-the-things-money-cant-buy-here-is-how-5083721",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Primis Financial director buys $37,179 in stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T21:46:02+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/primis-financial-director-buys-37179-in-stock-93CH-5083709",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Aura Minerals director sells $1.36 million in stock",
+    "source": "Investinglive",
+    "published": "2026-12-12T21:45:47+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/aura-minerals-director-sells-136-million-in-stock-93CH-5083708",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Soccer-Netflix’s reported World Cup deal latest test of sport’s love affair with streaming",
+    "source": "Investinglive",
+    "published": "2026-12-12T21:42:23+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/soccernetflixs-reported-world-cup-deal-latest-test-of-sports-love-affair-with-streaming-5083649",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Europe’s 2027 elections: Political uncertainty, but limited market risks, UBS says",
+    "source": "Investinglive",
+    "published": "2026-12-12T21:39:41+00:00",
+    "link": "https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+    "source": "Investinglive",
+    "published": "2026-12-12T21:20:03+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
+    "category_hint": "markets"
   }
 ]
