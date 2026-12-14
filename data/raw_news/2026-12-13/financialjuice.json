@@ -1,5 +1,383 @@
 [
   {
+    "NewsID": 9892491,
+    "title": "Japanese Capacity Utilization MoM Actual -0.2% (Forecast -, Previous 1.6%)",
+    "published": "2026-12-13T23:39:39.387",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892491/Japanese-Capacity-Utilization-MoM-Actual--02-Forecast---Previous-16.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T23:45:02.282752-05:00"
+  },
+  {
+    "NewsID": 9892490,
+    "title": "Microsoft service health status: no Azure problems detected currently",
+    "published": "2026-12-13T23:36:13.503",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892490/Microsoft-service-health-status-no-Azure-problems-detected-currently.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T23:45:02.282806-05:00"
+  },
+  {
+    "NewsID": 9892487,
+    "title": "Microsoft on azure storage issue: recovery has advanced further, with over 99.99% of affected VMs reported as restored",
+    "published": "2026-12-13T23:17:57.863",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892487/Microsoft-on-azure-storage-issue-recovery-has-advanced-further-with-over-9999-of-affected-VMs-reported-as-restored.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T23:30:02.445080-05:00"
+  },
+  {
+    "NewsID": 9892313,
+    "title": "Killed in earthquake in China's Gansu: Xinhua",
+    "published": "2026-12-13T19:53:43.69",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892313/Killed-in-earthquake-in-Chinas-Gansu-Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T20:00:01.756918-05:00"
+  },
+  {
+    "NewsID": 9892308,
+    "title": "Trump on Iran war: we may go offensive",
+    "published": "2026-12-13T19:33:01.533",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892308/Trump-on-Iran-war-we-may-go-offensive.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:45:02.006189-05:00"
+  },
+  {
+    "NewsID": 9892305,
+    "title": "China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate",
+    "published": "2026-12-13T19:26:38.387",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892305/China-PBOC-projected-to-fix-yuan-midpoint-at-66842-per-dollar-estimate.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:30:02.289178-05:00"
+  },
+  {
+    "NewsID": 9892300,
+    "title": "China's Xi meets German chancellor in Miami: CCTV reports",
+    "published": "2026-12-13T19:03:15.04",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892300/Chinas-Xi-meets-German-chancellor-in-Miami-CCTV-reports.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:15:02.546769-05:00"
+  },
+  {
+    "NewsID": 9892288,
+    "title": "Boj tankan: sentiment gauges for small manufacturers, non-manufacturers reach highest level since August 1991",
+    "published": "2026-12-13T18:53:18.083",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892288/Boj-tankan-sentiment-gauges-for-small-manufacturers-non-manufacturers-reach-highest-level-since-August-1991.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978745-05:00"
+  },
+  {
+    "NewsID": 9892287,
+    "title": "BOJ Tankan: big non-manufacturers' confidence index reaches highest since June 2026",
+    "published": "2026-12-13T18:52:36.533",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892287/BOJ-Tankan-big-non-manufacturers-confidence-index-reaches-highest-since-June-2026.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978795-05:00"
+  },
+  {
+    "NewsID": 9892286,
+    "title": "BOJ Tankan: big makers’ sentiment index reaches highest since May 1991",
+    "published": "2026-12-13T18:52:22.31",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892286/BOJ-Tankan-big-makers-sentiment-index-reaches-highest-since-May-1991.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978817-05:00"
+  },
+  {
+    "NewsID": 9892285,
+    "title": "Japanese Tankan Big Mfg Index Actual 27 (Forecast 26, Previous 24)",
+    "published": "2026-12-13T18:51:00.073",
+    "level": "active",
+    "link": "https://www.financialjuice.com/News/9892285/Japanese-Tankan-Big-Mfg-Index-Actual-27-Forecast-26-Previous-24.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978837-05:00"
+  },
+  {
+    "NewsID": 9892284,
+    "title": "Japanese Tankan Big Non-Mfg Index Actual 36 (Forecast 35, Previous 35)",
+    "published": "2026-12-13T18:50:59.63",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9892284/Japanese-Tankan-Big-Non-Mfg-Index-Actual-36-Forecast-35-Previous-35.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978876-05:00"
+  },
+  {
+    "NewsID": 9892283,
+    "title": "BoJ Tankan: December All Firms Financial Condition Index Climbs to +11 From September's +11",
+    "published": "2026-12-13T18:50:05.437",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892283/BoJ-Tankan-December-All-Firms-Financial-Condition-Index-Climbs-to-11-From-Septembers-11.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978896-05:00"
+  },
+  {
+    "NewsID": 9892282,
+    "title": "BoJ tankan: Japan firms predict consumer prices to increase 2.5% annually in 3 years vs 2.6% in previous survey",
+    "published": "2026-12-13T18:50:05.433",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892282/BoJ-tankan-Japan-firms-predict-consumer-prices-to-increase-25-annually-in-3-years-vs-26-in-previous-survey.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978915-05:00"
+  },
+  {
+    "NewsID": 9892281,
+    "title": "BOJ Tankan: Japan big manufacturers expect dollar to average 155.75 yen in FY2026/27",
+    "published": "2026-12-13T18:50:05.41",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892281/BOJ-Tankan-Japan-big-manufacturers-expect-dollar-to-average-15575-yen-in-FY202627.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978934-05:00"
+  },
+  {
+    "NewsID": 9892280,
+    "title": "BoJ Tankan: December all firms employment index at -38",
+    "published": "2026-12-13T18:50:05.397",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892280/BoJ-Tankan-December-all-firms-employment-index-at--38.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978953-05:00"
+  },
+  {
+    "NewsID": 9892279,
+    "title": "BOJ Tankan: Japan all firms project euro averaging 178.38 yen for FY2026/27",
+    "published": "2026-12-13T18:50:05.393",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892279/BOJ-Tankan-Japan-all-firms-project-euro-averaging-17838-yen-for-FY202627.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.978971-05:00"
+  },
+  {
+    "NewsID": 9892278,
+    "title": "Boj tankan: Japan small firms expect fy2026/27 capex to drop 3.6% (poll: -1.8%)",
+    "published": "2026-12-13T18:50:05.367",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892278/Boj-tankan-Japan-small-firms-expect-fy202627-capex-to-drop-36-poll--18.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.979002-05:00"
+  },
+  {
+    "NewsID": 9892277,
+    "title": "BOJ Dec Tankan corporate price outlook: Japan firms anticipate 2.5% consumer price increase in a year vs 2.6% before",
+    "published": "2026-12-13T18:50:05.353",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892277/BOJ-Dec-Tankan-corporate-price-outlook-Japan-firms-anticipate-25-consumer-price-increase-in-a-year-vs-26-before.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.979025-05:00"
+  },
+  {
+    "NewsID": 9892276,
+    "title": "BOJ tankan: Japan large companies forecast FY2026/27 capex up 11.4% (Poll: 11.5%)",
+    "published": "2026-12-13T18:50:05.343",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892276/BOJ-tankan-Japan-large-companies-forecast-FY202627-capex-up-114-Poll-115.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.979058-05:00"
+  },
+  {
+    "NewsID": 9892275,
+    "title": "boj tankan: december big manufacturers’ output capacity index drops to -4 from -2 in september",
+    "published": "2026-12-13T18:50:05.337",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892275/boj-tankan-december-big-manufacturers-output-capacity-index-drops-to--4-from--2-in-september.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.979081-05:00"
+  },
+  {
+    "NewsID": 9892274,
+    "title": "BOJ Tankan: Japan major manufacturers forecast FY2026/27 recurring profits rise 22%",
+    "published": "2026-12-13T18:50:05.243",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892274/BOJ-Tankan-Japan-major-manufacturers-forecast-FY202627-recurring-profits-rise-22.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.979100-05:00"
+  },
+  {
+    "NewsID": 9892273,
+    "title": "BOJ Tankan: Japan all firms forecast dollar averaging 155.36 yen for FY2026/27",
+    "published": "2026-12-13T18:50:05.16",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892273/BOJ-Tankan-Japan-all-firms-forecast-dollar-averaging-15536-yen-for-FY202627.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T19:00:02.979118-05:00"
+  },
+  {
+    "NewsID": 9892267,
+    "title": "Trump: to meet with leaders of France and Italy",
+    "published": "2026-12-13T18:38:52.763",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892267/Trump-to-meet-with-leaders-of-France-and-Italy.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T18:45:01.884899-05:00"
+  },
+  {
+    "NewsID": 9892258,
+    "title": "China's Xi meets EU's Costa and von der Leyen in Miami, Xinhua says",
+    "published": "2026-12-13T18:06:41.753",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892258/Chinas-Xi-meets-EUs-Costa-and-von-der-Leyen-in-Miami-Xinhua-says.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T18:15:02.371169-05:00"
+  },
+  {
+    "NewsID": 9892236,
+    "title": "Former Canadian Prime Minister Paul Martin has died: Canadian media reports",
+    "published": "2026-12-13T16:46:42.363",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892236/Former-Canadian-Prime-Minister-Paul-Martin-has-died-Canadian-media-reports.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T17:00:02.384875-05:00"
+  },
+  {
+    "NewsID": 9892235,
+    "title": "NZ actual electronic card retail sales decline 3.3% in November from year earlier",
+    "published": "2026-12-13T16:45:04.81",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892235/NZ-actual-electronic-card-retail-sales-decline-33-in-November-from-year-earlier.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T17:00:02.384927-05:00"
+  },
+  {
+    "NewsID": 9892234,
+    "title": "NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month",
+    "published": "2026-12-13T16:45:03.12",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892234/NZ-sadj-electronic-card-retail-sales-decline-05-in-Nov-vs-previous-month.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T17:00:02.384952-05:00"
+  },
+  {
+    "NewsID": 9892232,
+    "title": "Earthquake of magnitude 5.82 hits Gansu, China: GFZ",
+    "published": "2026-12-13T16:20:21.6",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892232/Earthquake-of-magnitude-582-hits-Gansu-China-GFZ.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T16:30:01.778433-05:00"
+  },
+  {
+    "NewsID": 9892217,
+    "title": "Microsoft on Azure storage issue: initial review finds no sign of cybersecurity breach",
+    "published": "2026-12-13T15:58:44.327",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892217/Microsoft-on-Azure-storage-issue-initial-review-finds-no-sign-of-cybersecurity-breach.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T16:00:02.137299-05:00"
+  },
+  {
+    "NewsID": 9892207,
+    "title": "US military: no vessels struck sea mines while passing internationally through Strait of Hormuz",
+    "published": "2026-12-13T14:41:54.53",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892207/US-military-no-vessels-struck-sea-mines-while-passing-internationally-through-Strait-of-Hormuz.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T14:45:02.418848-05:00"
+  },
+  {
+    "NewsID": 9892197,
+    "title": "Microsoft: Azure storage facing disruptions across several regions",
+    "published": "2026-12-13T14:08:59.45",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892197/Microsoft-Azure-storage-facing-disruptions-across-several-regions.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T14:15:01.835516-05:00"
+  },
+  {
+    "NewsID": 9892168,
+    "title": "Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official",
+    "published": "2026-12-13T12:36:52.99",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892168/Israeli-PM-Eisenkot-likely-to-meet-Trump-in-Florida-next-week-senior-Israeli-official.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T12:45:02.075507-05:00"
+  },
+  {
+    "NewsID": 9892167,
+    "title": "Israeli PM Eisenkot to visit Trump in Mar-a-Lago next week: Israeli broadcaster",
+    "published": "2026-12-13T12:34:32.117",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892167/Israeli-PM-Eisenkot-to-visit-Trump-in-Mar-a-Lago-next-week-Israeli-broadcaster.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T12:45:02.075558-05:00"
+  },
+  {
+    "NewsID": 9892153,
+    "title": "Jordanian foreign minister to Israeli counterpart: Achieving progress requires addressing repercussions of former Israel government policies - Jordan state news agency",
+    "published": "2026-12-13T11:29:46.26",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892153/Jordanian-foreign-minister-to-Israeli-counterpart-Achieving-progress-requires-addressing-repercussions-of-former-Israel-government-policies---Jordan-state-news-agency.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T11:30:02.184671-05:00"
+  },
+  {
+    "NewsID": 9892152,
+    "title": "Jordanian foreign minister tells Israeli counterpart: Jordan opposes displacement, stays committed to two-state solution - Jordan state news agency",
+    "published": "2026-12-13T11:28:06.167",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892152/Jordanian-foreign-minister-tells-Israeli-counterpart-Jordan-opposes-displacement-stays-committed-to-two-state-solution---Jordan-state-news-agency.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T11:30:02.184722-05:00"
+  },
+  {
+    "NewsID": 9892151,
+    "title": "Republican Blake Miguez wins runoff in Louisiana's 6th congressional district, NBC News projects",
+    "published": "2026-12-13T11:19:30.95",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892151/Republican-Blake-Miguez-wins-runoff-in-Louisianas-6th-congressional-district-NBC-News-projects.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T11:30:02.184745-05:00"
+  },
+  {
+    "NewsID": 9892150,
+    "title": "Fed's Kashkari: No current signs that AI industry is a 'complete bubble' - CBS interview",
+    "published": "2026-12-13T11:19:30.843",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892150/Feds-Kashkari-No-current-signs-that-AI-industry-is-a-complete-bubble---CBS-interview.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T11:30:02.184765-05:00"
+  },
+  {
+    "NewsID": 9892147,
+    "title": "Saudi defense minister to meet Trump: urge reduction of tensions in Iran - Axios",
+    "published": "2026-12-13T11:02:32.147",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892147/Saudi-defense-minister-to-meet-Trump-urge-reduction-of-tensions-in-Iran---Axios.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T11:15:02.362872-05:00"
+  },
+  {
+    "NewsID": 9892117,
+    "title": "Redlands Amazon employees launch Teamsters union drive",
+    "published": "2026-12-13T09:46:02.373",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892117/Redlands-Amazon-employees-launch-Teamsters-union-drive.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T10:00:02.480736-05:00"
+  },
+  {
+    "NewsID": 9892111,
+    "title": "EU's von der Leyen: spoke with Gadi Eisenkot, Israel's new PM, by phone to congratulate him on election",
+    "published": "2026-12-13T09:27:58.723",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892111/EUs-von-der-Leyen-spoke-with-Gadi-Eisenkot-Israels-new-PM-by-phone-to-congratulate-him-on-election.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T09:30:02.605097-05:00"
+  },
+  {
+    "NewsID": 9892110,
+    "title": "U.S.-China AI dialogue stalled ahead of Xi-Trump meeting in Miami: FT",
+    "published": "2026-12-13T09:21:12.657",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9892110/US-China-AI-dialogue-stalled-ahead-of-Xi-Trump-meeting-in-Miami-FT.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-13T09:30:02.605148-05:00"
+  },
+  {
     "NewsID": 9891821,
     "title": "India govt: Canada-India trade pact covers goods, services, digital commerce, FDI; signing planned for 2027",
     "published": "2026-12-12T17:10:33.647",
