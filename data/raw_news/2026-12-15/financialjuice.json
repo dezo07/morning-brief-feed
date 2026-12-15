@@ -1,0 +1,785 @@
+[
+  {
+    "NewsID": 9894758,
+    "title": "Iran's Acting Oil Minister Bovard: We have oil, we sell it and we have no problems - Tasnim",
+    "published": "2026-12-15T05:44:00.607",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894758/Irans-Acting-Oil-Minister-Bovard-We-have-oil-we-sell-it-and-we-have-no-problems---Tasnim.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:45:01.986850-05:00"
+  },
+  {
+    "NewsID": 9894757,
+    "title": "JP Morgan cuts 2027 year-end target for s&p 500 index to 7,700 from 8,200",
+    "published": "2026-12-15T05:37:56.84",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894757/JP-Morgan-cuts-2027-year-end-target-for-sp-500-index-to-7700-from-8200.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:45:01.986936-05:00"
+  },
+  {
+    "NewsID": 9894737,
+    "title": "Tesla: EU countries have voted to approve assisted driving across the continent",
+    "published": "2026-12-15T05:28:53.583",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894737/Tesla-EU-countries-have-voted-to-approve-assisted-driving-across-the-continent.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:30:02.259205-05:00"
+  },
+  {
+    "NewsID": 9894736,
+    "title": "French Regulator: Probe into Nvidia making good progress.",
+    "published": "2026-12-15T05:23:59.803",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894736/French-Regulator-Probe-into-Nvidia-making-good-progress.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:30:02.259258-05:00"
+  },
+  {
+    "NewsID": 9894707,
+    "title": "Eurozone Industrial Production MoM Actual 0.2% (Forecast -0.1%, Previous 0.2%)",
+    "published": "2026-12-15T05:00:02.557",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894707/Eurozone-Industrial-Production-MoM-Actual-02-Forecast--01-Previous-02.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:15:02.452720-05:00"
+  },
+  {
+    "NewsID": 9894706,
+    "title": "Eurozone Industrial Production YoY Actual -0.2% (Forecast -1.1%, Previous -1.5%)",
+    "published": "2026-12-15T05:00:02.463",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894706/Eurozone-Industrial-Production-YoY-Actual--02-Forecast--11-Previous--15.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:15:02.452772-05:00"
+  },
+  {
+    "NewsID": 9894705,
+    "title": "German ZEW Economic Sentiment Actual 24 (Forecast 31, Previous 35.6)",
+    "published": "2026-12-15T05:00:01.617",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9894705/German-ZEW-Economic-Sentiment-Actual-24-Forecast-31-Previous-356.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:15:02.452797-05:00"
+  },
+  {
+    "NewsID": 9894704,
+    "title": "Eurozone ZEW Survey Expectations Actual 21.6 (Forecast 23, Previous 26.5)",
+    "published": "2026-12-15T05:00:01.46",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894704/Eurozone-ZEW-Survey-Expectations-Actual-216-Forecast-23-Previous-265.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:15:02.452818-05:00"
+  },
+  {
+    "NewsID": 9894703,
+    "title": "German ZEW Current Conditions Actual -38.1 (Forecast -36, Previous -33.2)",
+    "published": "2026-12-15T05:00:00.497",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9894703/German-ZEW-Current-Conditions-Actual--381-Forecast--36-Previous--332.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:15:02.452838-05:00"
+  },
+  {
+    "NewsID": 9894702,
+    "title": "Saudi-led coalition: Intercepted 3 drones launched by Yemen's Houthis towards the west of the kingdom",
+    "published": "2026-12-15T04:52:35.843",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894702/Saudi-led-coalition-Intercepted-3-drones-launched-by-Yemens-Houthis-towards-the-west-of-the-kingdom.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:00:01.856541-05:00"
+  },
+  {
+    "NewsID": 9894701,
+    "title": "UKMTO: Received a report of an incident 98 nm south of Nishtun, Yemen",
+    "published": "2026-12-15T04:52:19.04",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894701/UKMTO-Received-a-report-of-an-incident-98-nm-south-of-Nishtun-Yemen.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T05:00:01.856578-05:00"
+  },
+  {
+    "NewsID": 9894667,
+    "title": "Iran IRGC claims 2 tankers hit mines in Hormuz overnight - Fars",
+    "published": "2026-12-15T04:31:52.597",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894667/Iran-IRGC-claims-2-tankers-hit-mines-in-Hormuz-overnight---Fars.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:45:02.089864-05:00"
+  },
+  {
+    "NewsID": 9894666,
+    "title": "Italy's general government debt grew to €3.253 trillion in October",
+    "published": "2026-12-15T04:30:29.977",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894666/Italys-general-government-debt-grew-to-3253-trillion-in-October.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:45:02.089917-05:00"
+  },
+  {
+    "NewsID": 9894662,
+    "title": "EU's Foreign Minister Kallas: Hope to welcome Lapid to Brussels in January",
+    "published": "2026-12-15T04:22:27.08",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894662/EUs-Foreign-Minister-Kallas-Hope-to-welcome-Lapid-to-Brussels-in-January.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:30:02.302119-05:00"
+  },
+  {
+    "NewsID": 9894661,
+    "title": "EU's Foreign Minister Kallas: Palestinian elections long overdue, EU ready to help",
+    "published": "2026-12-15T04:22:04.16",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894661/EUs-Foreign-Minister-Kallas-Palestinian-elections-long-overdue-EU-ready-to-help.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:30:02.302166-05:00"
+  },
+  {
+    "NewsID": 9894660,
+    "title": "EU's Foreign Minister Kallas: Urgent need to get humanitarian aid into Gaza",
+    "published": "2026-12-15T04:21:48.877",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894660/EUs-Foreign-Minister-Kallas-Urgent-need-to-get-humanitarian-aid-into-Gaza.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:30:02.302187-05:00"
+  },
+  {
+    "NewsID": 9894659,
+    "title": "EU's Foreign Minister Kallas: There is an opportunity to put EU/Israel relations on a new footing",
+    "published": "2026-12-15T04:21:36.55",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894659/EUs-Foreign-Minister-Kallas-There-is-an-opportunity-to-put-EUIsrael-relations-on-a-new-footing.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:30:02.302205-05:00"
+  },
+  {
+    "NewsID": 9894658,
+    "title": "EU's Foreign Minister Kallas: Recent Israel policies in the West Bank must be addressed",
+    "published": "2026-12-15T04:21:16.283",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894658/EUs-Foreign-Minister-Kallas-Recent-Israel-policies-in-the-West-Bank-must-be-addressed.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:30:02.302223-05:00"
+  },
+  {
+    "NewsID": 9894645,
+    "title": "EU's Von der Leyen to visit Serbia on Thursday after factory blast",
+    "published": "2026-12-15T04:15:42.81",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894645/EUs-Von-der-Leyen-to-visit-Serbia-on-Thursday-after-factory-blast.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:30:02.302241-05:00"
+  },
+  {
+    "NewsID": 9894644,
+    "title": "UBS cuts ASML target price to €1800 from €2400",
+    "published": "2026-12-15T04:04:16.743",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894644/UBS-cuts-ASML-target-price-to-1800-from-2400.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:15:02.585359-05:00"
+  },
+  {
+    "NewsID": 9894620,
+    "title": "BofA survey: Record net 33% say gold is undervalued",
+    "published": "2026-12-15T03:55:04.087",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894620/BofA-survey-Record-net-33-say-gold-is-undervalued.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929827-05:00"
+  },
+  {
+    "NewsID": 9894619,
+    "title": "BofA Survey: Sector rotation in Dec to healthcare, telecom & tech from energy, banks & utilities",
+    "published": "2026-12-15T03:54:53.24",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894619/BofA-Survey-Sector-rotation-in-Dec-to-healthcare-telecom--tech-from-energy-banks--utilities.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929872-05:00"
+  },
+  {
+    "NewsID": 9894618,
+    "title": "BofA survey: 'Long US$' becomes the most crowded trade for the first time since January 2023",
+    "published": "2026-12-15T03:54:39.98",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894618/BofA-survey-Long-US-becomes-the-most-crowded-trade-for-the-first-time-since-January-2023.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929891-05:00"
+  },
+  {
+    "NewsID": 9894617,
+    "title": "BofA Survey: Cash levels at an uber low of 3.5%, December equity allocations up",
+    "published": "2026-12-15T03:54:25.07",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894617/BofA-Survey-Cash-levels-at-an-uber-low-of-35-December-equity-allocations-up.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929908-05:00"
+  },
+  {
+    "NewsID": 9894616,
+    "title": "BoFA survey: 43% say companies should use cash to improve the balance sheet, just 14% say they should lift capex, the lowest since April 2020",
+    "published": "2026-12-15T03:54:06.603",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894616/BoFA-survey-43-say-companies-should-use-cash-to-improve-the-balance-sheet-just-14-say-they-should-lift-capex-the-lowest-since-April-2020.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929925-05:00"
+  },
+  {
+    "NewsID": 9894615,
+    "title": "BofA Survey: 59% say Fed hiking cycle to end in Q1 2027, 85% before July",
+    "published": "2026-12-15T03:53:35.047",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894615/BofA-Survey-59-say-Fed-hiking-cycle-to-end-in-Q1-2027-85-before-July.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929941-05:00"
+  },
+  {
+    "NewsID": 9894614,
+    "title": "BofA Survey: Investor expectations of 'soft landing' rise to 59% from 50%; 4% see 'hard landing'",
+    "published": "2026-12-15T03:52:54.187",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894614/BofA-Survey-Investor-expectations-of-soft-landing-rise-to-59-from-50-4-see-hard-landing.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929957-05:00"
+  },
+  {
+    "NewsID": 9894613,
+    "title": "Iran's Revolutionary Guards' Navy: Two tankers caught fire last night after striking naval mines in the Strait of Hormuz - State Media",
+    "published": "2026-12-15T03:51:26.367",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894613/Irans-Revolutionary-Guards-Navy-Two-tankers-caught-fire-last-night-after-striking-naval-mines-in-the-Strait-of-Hormuz---State-Media.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929973-05:00"
+  },
+  {
+    "NewsID": 9894605,
+    "title": "UK PM Burnham, in a meeting with Indian PM Modi, pressed him for a resolution on Scotch whisky",
+    "published": "2026-12-15T03:46:38.52",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894605/UK-PM-Burnham-in-a-meeting-with-Indian-PM-Modi-pressed-him-for-a-resolution-on-Scotch-whisky.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T04:00:01.929989-05:00"
+  },
+  {
+    "NewsID": 9894598,
+    "title": "UKMTO: Received a report of an incident 11 nm west of Oman's Khasab, within the Strait of Hormuz, incident date December 14th",
+    "published": "2026-12-15T03:44:08.223",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894598/UKMTO-Received-a-report-of-an-incident-11-nm-west-of-Omans-Khasab-within-the-Strait-of-Hormuz-incident-date-December-14th.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T03:45:02.089433-05:00"
+  },
+  {
+    "NewsID": 9894568,
+    "title": "Currency Strength Chart: Strongest: AUD, NZD, CAD, USD, GBP, CHF, EUR, GBP - Weakest",
+    "published": "2026-12-15T03:03:58.637",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894568/Currency-Strength-Chart-Strongest-AUD-NZD-CAD-USD-GBP-CHF-EUR-GBP---Weakest.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T03:15:02.574129-05:00"
+  },
+  {
+    "NewsID": 9894549,
+    "title": "Libya Hamada field output loss: 634k barrels as of December 14th - NOC",
+    "published": "2026-12-15T03:00:19.01",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894549/Libya-Hamada-field-output-loss-634k-barrels-as-of-December-14th---NOC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T03:15:02.574181-05:00"
+  },
+  {
+    "NewsID": 9894548,
+    "title": "Spanish Core CPI YoY Actual 2.6% (Forecast -, Previous 3.1%)",
+    "published": "2026-12-15T03:00:04.053",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894548/Spanish-Core-CPI-YoY-Actual-26-Forecast---Previous-31.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T03:15:02.574205-05:00"
+  },
+  {
+    "NewsID": 9894547,
+    "title": "Spanish HICP Final YoY Actual 4.1% (Forecast 4.1%, Previous 4.1%)",
+    "published": "2026-12-15T03:00:00.45",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894547/Spanish-HICP-Final-YoY-Actual-41-Forecast-41-Previous-41.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T03:15:02.574226-05:00"
+  },
+  {
+    "NewsID": 9894546,
+    "title": "Spanish HICP Final MoM Actual -0.8% (Forecast -0.7%, Previous -0.7%)",
+    "published": "2026-12-15T03:00:00.387",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894546/Spanish-HICP-Final-MoM-Actual--08-Forecast--07-Previous--07.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T03:15:02.574246-05:00"
+  },
+  {
+    "NewsID": 9894545,
+    "title": "Spanish CPI YoY Final Actual 4% (Forecast 4.1%, Previous 4.1%)",
+    "published": "2026-12-15T03:00:00.337",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894545/Spanish-CPI-YoY-Final-Actual-4-Forecast-41-Previous-41.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T03:15:02.574265-05:00"
+  },
+  {
+    "NewsID": 9894544,
+    "title": "Spanish CPI MoM Final Actual -0.6% (Forecast -0.6%, Previous -0.6%)",
+    "published": "2026-12-15T03:00:00.267",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894544/Spanish-CPI-MoM-Final-Actual--06-Forecast--06-Previous--06.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T03:15:02.574285-05:00"
+  },
+  {
+    "NewsID": 9894529,
+    "title": "Qatar appears to restart nearly all undamaged LNG trains",
+    "published": "2026-12-15T02:38:50.673",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894529/Qatar-appears-to-restart-nearly-all-undamaged-LNG-trains.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:45:02.186628-05:00"
+  },
+  {
+    "NewsID": 9894513,
+    "title": "Swiss PPI YoY Actual 1.8% (Forecast -, Previous 0.9%)",
+    "published": "2026-12-15T02:30:00.317",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894513/Swiss-PPI-YoY-Actual-18-Forecast---Previous-09.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:45:02.186687-05:00"
+  },
+  {
+    "NewsID": 9894512,
+    "title": "Swiss PPI MoM Actual 0.4% (Forecast -, Previous 0.9%)",
+    "published": "2026-12-15T02:30:00.267",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894512/Swiss-PPI-MoM-Actual-04-Forecast---Previous-09.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:45:02.186714-05:00"
+  },
+  {
+    "NewsID": 9894497,
+    "title": "UK ONS: HMRC data issues since January 2026 have led to an issue that may be causing a 0.2 percentage point understatement of average weekly earnings growth",
+    "published": "2026-12-15T02:06:13.367",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894497/UK-ONS-HMRC-data-issues-since-January-2026-have-led-to-an-issue-that-may-be-causing-a-02-percentage-point-understatement-of-average-weekly-earnings-growth.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681008-05:00"
+  },
+  {
+    "NewsID": 9894496,
+    "title": "UK ONS: Vacancies survey suggests smaller firms may not be recruiting due to cost issues",
+    "published": "2026-12-15T02:03:32.11",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894496/UK-ONS-Vacancies-survey-suggests-smaller-firms-may-not-be-recruiting-due-to-cost-issues.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681077-05:00"
+  },
+  {
+    "NewsID": 9894495,
+    "title": "UK Employment October 2026 Report",
+    "published": "2026-12-15T02:02:56.72",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894495/UK-Employment-October-2026-Report.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681104-05:00"
+  },
+  {
+    "NewsID": 9894471,
+    "title": "German Wholesale Price Index MoM Actual -0.4% (Forecast -, Previous 0.4%)",
+    "published": "2026-12-15T02:00:09.78",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894471/German-Wholesale-Price-Index-MoM-Actual--04-Forecast---Previous-04.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681125-05:00"
+  },
+  {
+    "NewsID": 9894470,
+    "title": "German Wholesale Price Index YoY Actual 8% (Forecast -, Previous 8.8%)",
+    "published": "2026-12-15T02:00:06.617",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894470/German-Wholesale-Price-Index-YoY-Actual-8-Forecast---Previous-88.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681146-05:00"
+  },
+  {
+    "NewsID": 9894469,
+    "title": "Norwegian Trade Balance Actual 120.591B (Forecast -, Previous 121.40B)",
+    "published": "2026-12-15T02:00:05.617",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894469/Norwegian-Trade-Balance-Actual-120591B-Forecast---Previous-12140B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681165-05:00"
+  },
+  {
+    "NewsID": 9894467,
+    "title": "UK Average Weekly Earnings YoY Actual 3.3% (Forecast 3.4%, Previous 3.6%)",
+    "published": "2026-12-15T02:00:02.797",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894467/UK-Average-Weekly-Earnings-YoY-Actual-33-Forecast-34-Previous-36.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681205-05:00"
+  },
+  {
+    "NewsID": 9894465,
+    "title": "UK Average Earnings (Ex-Bonus) Actual 3.4% (Forecast 3.4%, Previous 3.5%)",
+    "published": "2026-12-15T02:00:02.703",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894465/UK-Average-Earnings-Ex-Bonus-Actual-34-Forecast-34-Previous-35.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681246-05:00"
+  },
+  {
+    "NewsID": 9894464,
+    "title": "UK Unemployment Rate Actual 4.7% (Forecast 4.6%, Previous 4.6%)",
+    "published": "2026-12-15T02:00:03.947",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9894464/UK-Unemployment-Rate-Actual-47-Forecast-46-Previous-46.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681185-05:00"
+  },
+  {
+    "NewsID": 9894463,
+    "title": "UK Employment Change 3M/3M Actual 114k (Forecast 160k, Previous 156k)",
+    "published": "2026-12-15T02:00:02.63",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894463/UK-Employment-Change-3M3M-Actual-114k-Forecast-160k-Previous-156k.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681268-05:00"
+  },
+  {
+    "NewsID": 9894462,
+    "title": "UK Employment Change SA Actual 1k (Forecast -10k, Previous -34k)",
+    "published": "2026-12-15T02:00:01.647",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9894462/UK-Employment-Change-SA-Actual-1k-Forecast--10k-Previous--34k.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681288-05:00"
+  },
+  {
+    "NewsID": 9894461,
+    "title": "UK Unemployment Change Actual 16.5k (Forecast -, Previous 33.2k)",
+    "published": "2026-12-15T02:00:00.69",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9894461/UK-Unemployment-Change-Actual-165k-Forecast---Previous-332k.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:15:02.681307-05:00"
+  },
+  {
+    "NewsID": 9894460,
+    "title": "Nvidia gives Amazon 'buy now, pay later' deal on chips - FT $NVDA",
+    "published": "2026-12-15T01:47:48.03",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894460/Nvidia-gives-Amazon-buy-now-pay-later-deal-on-chips---FT-NVDA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T02:00:01.977911-05:00"
+  },
+  {
+    "NewsID": 9894446,
+    "title": "US Futures Rebound & Bitcoin Slumps - Asia Market Wrap",
+    "published": "2026-12-15T01:19:39.72",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894446/US-Futures-Rebound--Bitcoin-Slumps---Asia-Market-Wrap.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T01:45:02.147222-05:00"
+  },
+  {
+    "NewsID": 9894430,
+    "title": "Morning Juice - Europe Session Prep",
+    "published": "2026-12-15T01:33:01.417",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9894430/Morning-Juice---Europe-Session-Prep.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T01:45:02.147170-05:00"
+  },
+  {
+    "NewsID": 9894398,
+    "title": "Russia enforces export ban on liquefied hydrocarbon gases by non-producers until April 30: IFX",
+    "published": "2026-12-15T01:01:02.65",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894398/Russia-enforces-export-ban-on-liquefied-hydrocarbon-gases-by-non-producers-until-April-30-IFX.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T01:15:02.580957-05:00"
+  },
+  {
+    "NewsID": 9894395,
+    "title": "India to issue 140 billion rupees of 7.71% GS 2066 bonds: DEA",
+    "published": "2026-12-15T00:55:29.873",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894395/India-to-issue-140-billion-rupees-of-771-GS-2066-bonds-DEA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T01:00:02.425413-05:00"
+  },
+  {
+    "NewsID": 9894394,
+    "title": "India to issue 190 billion rupees of 6.53% government securities maturing in 2031: DEA",
+    "published": "2026-12-15T00:54:51.43",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894394/India-to-issue-190-billion-rupees-of-653-government-securities-maturing-in-2031-DEA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T01:00:02.425460-05:00"
+  },
+  {
+    "NewsID": 9894393,
+    "title": "Saudi civil defense: danger has passed in Jazan province",
+    "published": "2026-12-15T00:50:33.587",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894393/Saudi-civil-defense-danger-has-passed-in-Jazan-province.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T01:00:02.425479-05:00"
+  },
+  {
+    "NewsID": 9894377,
+    "title": "Saudi Arabia nov CPI rises 0.1% m/m: govt data",
+    "published": "2026-12-15T00:44:03.17",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894377/Saudi-Arabia-nov-CPI-rises-01-mm-govt-data.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:45:02.609056-05:00"
+  },
+  {
+    "NewsID": 9894376,
+    "title": "Saudi November CPI rises 1.7% year on year: government data",
+    "published": "2026-12-15T00:43:55.787",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894376/Saudi-November-CPI-rises-17-year-on-year-government-data.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:45:02.609108-05:00"
+  },
+  {
+    "NewsID": 9894372,
+    "title": "India foreign secy: trade pact with US will have extremely positive impact on India-US ties",
+    "published": "2026-12-15T00:32:26.63",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894372/India-foreign-secy-trade-pact-with-US-will-have-extremely-positive-impact-on-India-US-ties.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:45:02.609130-05:00"
+  },
+  {
+    "NewsID": 9894371,
+    "title": "Bank of Korea chief: fiscal spending next year to back demand side of inflation",
+    "published": "2026-12-15T00:32:24.937",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894371/Bank-of-Korea-chief-fiscal-spending-next-year-to-back-demand-side-of-inflation.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:45:02.609150-05:00"
+  },
+  {
+    "NewsID": 9894366,
+    "title": "Russia and Ukraine to conduct POW exchange in Belarus on December 15-16, BelTA reports",
+    "published": "2026-12-15T00:24:04.787",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894366/Russia-and-Ukraine-to-conduct-POW-exchange-in-Belarus-on-December-15-16-BelTA-reports.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:30:01.892304-05:00"
+  },
+  {
+    "NewsID": 9894365,
+    "title": "Saudi civil defense issues warning of possible risk in Jazan province",
+    "published": "2026-12-15T00:23:34.79",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894365/Saudi-civil-defense-issues-warning-of-possible-risk-in-Jazan-province.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:30:01.892355-05:00"
+  },
+  {
+    "NewsID": 9894343,
+    "title": "In separate deal, Meta given 90 days to settle payment for Nvidia GPUs: FT",
+    "published": "2026-12-15T00:03:34.353",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894343/In-separate-deal-Meta-given-90-days-to-settle-payment-for-Nvidia-GPUs-FT.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:15:02.033290-05:00"
+  },
+  {
+    "NewsID": 9894317,
+    "title": "Nvidia tells Amazon it can postpone chip payments for up to a year: FT",
+    "published": "2026-12-15T00:01:59.087",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894317/Nvidia-tells-Amazon-it-can-postpone-chip-payments-for-up-to-a-year-FT.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:15:02.033341-05:00"
+  },
+  {
+    "NewsID": 9894310,
+    "title": "Russia strikes power substations in Vinnytsia and Sumy regions: Ifax quotes defense ministry",
+    "published": "2026-12-14T23:54:44.193",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894310/Russia-strikes-power-substations-in-Vinnytsia-and-Sumy-regions-Ifax-quotes-defense-ministry.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031869-05:00"
+  },
+  {
+    "NewsID": 9894309,
+    "title": "Russia hits Dnipro river bridge in Ukraine’s Zaporizhzhia: Ifax cites defense ministry",
+    "published": "2026-12-14T23:53:38.887",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894309/Russia-hits-Dnipro-river-bridge-in-Ukraines-Zaporizhzhia-Ifax-cites-defense-ministry.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031907-05:00"
+  },
+  {
+    "NewsID": 9894308,
+    "title": "offered no compromises to US on cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds",
+    "published": "2026-12-14T23:52:55.73",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894308/offered-no-compromises-to-US-on-cereals-rice-maize-millets-soya-meat-poultry-dairy-oilseeds.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031921-05:00"
+  },
+  {
+    "NewsID": 9894307,
+    "title": "also offered no concessions to US for certain animal feed, groundnut, honey, tobacco",
+    "published": "2026-12-14T23:52:55.567",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894307/also-offered-no-concessions-to-US-for-certain-animal-feed-groundnut-honey-tobacco.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031934-05:00"
+  },
+  {
+    "NewsID": 9894306,
+    "title": "Russia hits cargo ship in Black Sea used for Ukraine military, Russian newswires quote defense ministry",
+    "published": "2026-12-14T23:52:53.91",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894306/Russia-hits-cargo-ship-in-Black-Sea-used-for-Ukraine-military-Russian-newswires-quote-defense-ministry.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031945-05:00"
+  },
+  {
+    "NewsID": 9894305,
+    "title": "No opening up of ethanol imports from US under deal",
+    "published": "2026-12-14T23:52:53.867",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894305/No-opening-up-of-ethanol-imports-from-US-under-deal.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031957-05:00"
+  },
+  {
+    "NewsID": 9894243,
+    "title": "Korea's won drops 1% against dollar",
+    "published": "2026-12-14T22:45:19.34",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894243/Koreas-won-drops-1-against-dollar.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031970-05:00"
+  },
+  {
+    "NewsID": 9894215,
+    "title": "India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal",
+    "published": "2026-12-14T22:14:21.287",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894215/India-foreign-secy-anticipate-much-quicker-progress-on-key-aspects-of-India-US-relations-after-this-deal.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031982-05:00"
+  },
+  {
+    "NewsID": 9894214,
+    "title": "China’s statistics bureau: AI emerges as new driver for high-quality growth of China’s economy",
+    "published": "2026-12-14T22:14:11.85",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894214/Chinas-statistics-bureau-AI-emerges-as-new-driver-for-high-quality-growth-of-Chinas-economy.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.031994-05:00"
+  },
+  {
+    "NewsID": 9894213,
+    "title": "India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties",
+    "published": "2026-12-14T22:14:10.113",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894213/India-foreign-secy-trade-pact-with-US-to-have-a-highly-beneficial-effect-on-India-US-ties.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032006-05:00"
+  },
+  {
+    "NewsID": 9894212,
+    "title": "India trade minister: believes deal won’t require US Congress ratification",
+    "published": "2026-12-14T22:14:09.83",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894212/India-trade-minister-believes-deal-wont-require-US-Congress-ratification.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032017-05:00"
+  },
+  {
+    "NewsID": 9894211,
+    "title": "S.Korea Oct l-money supply up 47.4% y/y vs 7.0% in Sept: central bank",
+    "published": "2026-12-14T22:12:24.61",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894211/SKorea-Oct-l-money-supply-up-474-yy-vs-70-in-Sept-central-bank.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032030-05:00"
+  },
+  {
+    "NewsID": 9894210,
+    "title": "Minister: also granted no discounts to us for some animal feed, groundnut, honey, tobacco",
+    "published": "2026-12-14T22:12:22.713",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894210/Minister-also-granted-no-discounts-to-us-for-some-animal-feed-groundnut-honey-tobacco.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032088-05:00"
+  },
+  {
+    "NewsID": 9894209,
+    "title": "Minister: believe this deal won’t require approval from the US Congress",
+    "published": "2026-12-14T22:12:22.71",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894209/Minister-believe-this-deal-wont-require-approval-from-the-US-Congress.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032104-05:00"
+  },
+  {
+    "NewsID": 9894208,
+    "title": "India trade minister: offered no concessions to US on some animal feed, groundnut, honey, tobacco",
+    "published": "2026-12-14T22:10:32.81",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894208/India-trade-minister-offered-no-concessions-to-US-on-some-animal-feed-groundnut-honey-tobacco.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032117-05:00"
+  },
+  {
+    "NewsID": 9894207,
+    "title": "India trade minister: India’s $500 billion purchase plan not legally binding, no clawback in deal",
+    "published": "2026-12-14T22:09:53.19",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894207/India-trade-minister-Indias-500-billion-purchase-plan-not-legally-binding-no-clawback-in-deal.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032129-05:00"
+  },
+  {
+    "NewsID": 9894206,
+    "title": "India trade minister: india may purchase almost $50 billion in coking coal from US over next five years",
+    "published": "2026-12-14T22:09:53.123",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894206/India-trade-minister-india-may-purchase-almost-50-billion-in-coking-coal-from-US-over-next-five-years.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032140-05:00"
+  },
+  {
+    "NewsID": 9894205,
+    "title": "India trade minister: offered no compromises to US for cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds",
+    "published": "2026-12-14T22:09:51.177",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894205/India-trade-minister-offered-no-compromises-to-US-for-cereals-rice-maize-millets-soya-meat-poultry-dairy-oilseeds.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032152-05:00"
+  },
+  {
+    "NewsID": 9894204,
+    "title": "Opening of ethanol imports from US under deal",
+    "published": "2026-12-14T22:09:51.01",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894204/Opening-of-ethanol-imports-from-US-under-deal.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032164-05:00"
+  },
+  {
+    "NewsID": 9894203,
+    "title": "India trade minister: no easing of ethanol imports from US under deal",
+    "published": "2026-12-14T22:08:42.257",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9894203/India-trade-minister-no-easing-of-ethanol-imports-from-US-under-deal.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-15T00:00:02.032175-05:00"
+  }
+]
