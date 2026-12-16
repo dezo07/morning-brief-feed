@@ -1,0 +1,596 @@
+[
+  {
+    "NewsID": 9896567,
+    "title": "Eurozone Trade Balance Actual -21B (Forecast -, Previous -9B)",
+    "published": "2026-12-16T05:06:40.32",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896567/Eurozone-Trade-Balance-Actual--21B-Forecast---Previous--9B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T05:15:02.423576-05:00"
+  },
+  {
+    "NewsID": 9896551,
+    "title": "Italian Trade Balance EU Actual -1.544B (Forecast -, Previous -0.784B)",
+    "published": "2026-12-16T05:00:56.32",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896551/Italian-Trade-Balance-EU-Actual--1544B-Forecast---Previous--0784B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T05:15:02.423624-05:00"
+  },
+  {
+    "NewsID": 9896550,
+    "title": "Italian International Trade Balance Actual 0.913B (Forecast -, Previous 2.083B)",
+    "published": "2026-12-16T05:00:56.253",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896550/Italian-International-Trade-Balance-Actual-0913B-Forecast---Previous-2083B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T05:15:02.423646-05:00"
+  },
+  {
+    "NewsID": 9896544,
+    "title": "Eurozone Trade Balance NSA Actual -18.3B (Forecast -, Previous -10.3B)",
+    "published": "2026-12-16T05:00:07.32",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896544/Eurozone-Trade-Balance-NSA-Actual--183B-Forecast---Previous--103B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T05:15:02.423666-05:00"
+  },
+  {
+    "NewsID": 9896533,
+    "title": "UK average private rents increased by 3.6% in the year to November (3.8% in the 12 months to October) - ONS",
+    "published": "2026-12-16T04:32:32.907",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896533/UK-average-private-rents-increased-by-36-in-the-year-to-November-38-in-the-12-months-to-October---ONS.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:45:02.043706-05:00"
+  },
+  {
+    "NewsID": 9896506,
+    "title": "UK Manufacturing PMI Flash Actual 51.5 (Forecast 52.9, Previous 53.0)",
+    "published": "2026-12-16T04:30:00.417",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896506/UK-Manufacturing-PMI-Flash-Actual-515-Forecast-529-Previous-530.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:45:02.043758-05:00"
+  },
+  {
+    "NewsID": 9896505,
+    "title": "UK Services PMI Flash Actual 50.5 (Forecast 53, Previous 53.3)",
+    "published": "2026-12-16T04:30:00.367",
+    "level": "active",
+    "link": "https://www.financialjuice.com/News/9896505/UK-Services-PMI-Flash-Actual-505-Forecast-53-Previous-533.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:45:02.043782-05:00"
+  },
+  {
+    "NewsID": 9896504,
+    "title": "UK Composite PMI Flash Actual 50.5 (Forecast 52.8, Previous 53.4)",
+    "published": "2026-12-16T04:30:00.31",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896504/UK-Composite-PMI-Flash-Actual-505-Forecast-528-Previous-534.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:45:02.043803-05:00"
+  },
+  {
+    "NewsID": 9896503,
+    "title": "US, Ukraine, Russia negotiators to meet Wednesday - RBC Ukraine",
+    "published": "2026-12-16T04:23:26.87",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896503/US-Ukraine-Russia-negotiators-to-meet-Wednesday---RBC-Ukraine.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:30:02.566474-05:00"
+  },
+  {
+    "NewsID": 9896502,
+    "title": "US talks to Gulf oil states about unlocking sanctioned tankers.",
+    "published": "2026-12-16T04:20:39.117",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896502/US-talks-to-Gulf-oil-states-about-unlocking-sanctioned-tankers.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:30:02.566526-05:00"
+  },
+  {
+    "NewsID": 9896486,
+    "title": "Head of Iran's Army Strategic Studies Centre: Tehran might carry out preemptive operations against US ships enforcing maritime blockade - SNN",
+    "published": "2026-12-16T04:05:08.307",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896486/Head-of-Irans-Army-Strategic-Studies-Centre-Tehran-might-carry-out-preemptive-operations-against-US-ships-enforcing-maritime-blockade---SNN.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:15:01.755166-05:00"
+  },
+  {
+    "NewsID": 9896470,
+    "title": "Italian HICP Final MoM Actual -0.3% (Forecast -0.3%, Previous -0.3%)",
+    "published": "2026-12-16T04:00:56.9",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896470/Italian-HICP-Final-MoM-Actual--03-Forecast--03-Previous--03.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:15:01.755217-05:00"
+  },
+  {
+    "NewsID": 9896469,
+    "title": "Italian CPI YoY Final Actual 5.4% (Forecast 5.5%, Previous 5.5%)",
+    "published": "2026-12-16T04:00:56.83",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896469/Italian-CPI-YoY-Final-Actual-54-Forecast-55-Previous-55.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:15:01.755240-05:00"
+  },
+  {
+    "NewsID": 9896468,
+    "title": "Italian CPI MoM Final Actual -0.4% (Forecast -0.3%, Previous -0.3%)",
+    "published": "2026-12-16T04:00:56.773",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896468/Italian-CPI-MoM-Final-Actual--04-Forecast--03-Previous--03.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:15:01.755262-05:00"
+  },
+  {
+    "NewsID": 9896467,
+    "title": "Italian HICP Final YoY Actual 5.6% (Forecast 5.6%, Previous 5.6%)",
+    "published": "2026-12-16T04:00:55.777",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896467/Italian-HICP-Final-YoY-Actual-56-Forecast-56-Previous-56.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:15:01.755282-05:00"
+  },
+  {
+    "NewsID": 9896459,
+    "title": "Eurozone Services PMI Flash Actual 50.9 (Forecast 51.6, Previous 51.4)",
+    "published": "2026-12-16T04:00:00.443",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896459/Eurozone-Services-PMI-Flash-Actual-509-Forecast-516-Previous-514.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:15:01.755302-05:00"
+  },
+  {
+    "NewsID": 9896458,
+    "title": "Eurozone Manufacturing PMI Flash Actual 52.1 (Forecast 52.9, Previous 53.0)",
+    "published": "2026-12-16T04:00:00.367",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896458/Eurozone-Manufacturing-PMI-Flash-Actual-521-Forecast-529-Previous-530.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:15:01.755322-05:00"
+  },
+  {
+    "NewsID": 9896457,
+    "title": "Eurozone Composite PMI Flash Actual 51.3 (Forecast 52, Previous 51.9)",
+    "published": "2026-12-16T04:00:00.28",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896457/Eurozone-Composite-PMI-Flash-Actual-513-Forecast-52-Previous-519.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T04:15:01.755342-05:00"
+  },
+  {
+    "NewsID": 9896446,
+    "title": "NVIDIA wins court fight against EU antitrust scrutiny of Run:AI deal.",
+    "published": "2026-12-16T03:33:49.103",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896446/NVIDIA-wins-court-fight-against-EU-antitrust-scrutiny-of-RunAI-deal.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:45:02.481190-05:00"
+  },
+  {
+    "NewsID": 9896428,
+    "title": "Swedish Riksbank Rate Actual 2% (Forecast 2%, Previous 2.00%)",
+    "published": "2026-12-16T03:30:05.56",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896428/Swedish-Riksbank-Rate-Actual-2-Forecast-2-Previous-200.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:45:02.481241-05:00"
+  },
+  {
+    "NewsID": 9896427,
+    "title": "German Composite PMI Flash Actual 53.1 (Forecast 55.4, Previous 55.9)",
+    "published": "2026-12-16T03:30:00.477",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896427/German-Composite-PMI-Flash-Actual-531-Forecast-554-Previous-559.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:45:02.481265-05:00"
+  },
+  {
+    "NewsID": 9896426,
+    "title": "German Manufacturing PMI Flash Actual 52.1 (Forecast 54.8, Previous 55.1)",
+    "published": "2026-12-16T03:30:00.407",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896426/German-Manufacturing-PMI-Flash-Actual-521-Forecast-548-Previous-551.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:45:02.481286-05:00"
+  },
+  {
+    "NewsID": 9896425,
+    "title": "German Service PMI Flash Actual 52.3 (Forecast 54.5, Previous 55.1)",
+    "published": "2026-12-16T03:30:00.327",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896425/German-Service-PMI-Flash-Actual-523-Forecast-545-Previous-551.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:45:02.481307-05:00"
+  },
+  {
+    "NewsID": 9896411,
+    "title": "French Manufacturing PMI Flash Actual 48.7 (Forecast 48, Previous 47.6)",
+    "published": "2026-12-16T03:15:00.467",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896411/French-Manufacturing-PMI-Flash-Actual-487-Forecast-48-Previous-476.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:30:02.677477-05:00"
+  },
+  {
+    "NewsID": 9896410,
+    "title": "French Comp Flash PMI Actual 46 (Forecast 47.9, Previous 47.1)",
+    "published": "2026-12-16T03:15:00.373",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896410/French-Comp-Flash-PMI-Actual-46-Forecast-479-Previous-471.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:30:02.677529-05:00"
+  },
+  {
+    "NewsID": 9896409,
+    "title": "French Services PMI Flash Actual 45.9 (Forecast 48.1, Previous 47.7)",
+    "published": "2026-12-16T03:15:00.3",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896409/French-Services-PMI-Flash-Actual-459-Forecast-481-Previous-477.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:30:02.677553-05:00"
+  },
+  {
+    "NewsID": 9896408,
+    "title": "BofA, JPMorgan to give loans for Japan chip plant in US - Nikkei",
+    "published": "2026-12-16T03:03:33.693",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896408/BofA-JPMorgan-to-give-loans-for-Japan-chip-plant-in-US---Nikkei.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:15:01.861981-05:00"
+  },
+  {
+    "NewsID": 9896403,
+    "title": "Currency Strength Chart: Strongest: USD, JPY, CAD, EUR, CHF, AUD, NZD, GBP - Weakest",
+    "published": "2026-12-16T03:02:09.5",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896403/Currency-Strength-Chart-Strongest-USD-JPY-CAD-EUR-CHF-AUD-NZD-GBP---Weakest.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T03:15:01.862033-05:00"
+  },
+  {
+    "NewsID": 9896369,
+    "title": "UK Government: PM Burnham to set out major change in housing policy in his ten year plan.",
+    "published": "2026-12-16T02:22:15.457",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896369/UK-Government-PM-Burnham-to-set-out-major-change-in-housing-policy-in-his-ten-year-plan.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:30:01.677244-05:00"
+  },
+  {
+    "NewsID": 9896340,
+    "title": "UK Services CPI YoY Actual 3.7% (Forecast 3.8%, Previous 3.7%)",
+    "published": "2026-12-16T02:00:09.447",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896340/UK-Services-CPI-YoY-Actual-37-Forecast-38-Previous-37.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.946990-05:00"
+  },
+  {
+    "NewsID": 9896339,
+    "title": "UK PPI Input Prices MoM Actual -0.5% (Forecast -0.5%, Previous 2.2%)",
+    "published": "2026-12-16T02:00:06.693",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896339/UK-PPI-Input-Prices-MoM-Actual--05-Forecast--05-Previous-22.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947166-05:00"
+  },
+  {
+    "NewsID": 9896338,
+    "title": "UK PPI Output Prices YoY Actual 5% (Forecast 5%, Previous 5.1%)",
+    "published": "2026-12-16T02:00:06.633",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896338/UK-PPI-Output-Prices-YoY-Actual-5-Forecast-5-Previous-51.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947185-05:00"
+  },
+  {
+    "NewsID": 9896337,
+    "title": "UK PPI Input Prices YoY Actual 10% (Forecast 9.9%, Previous 10.8%)",
+    "published": "2026-12-16T02:00:05.757",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896337/UK-PPI-Input-Prices-YoY-Actual-10-Forecast-99-Previous-108.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947214-05:00"
+  },
+  {
+    "NewsID": 9896336,
+    "title": "UK PPI Output Prices MoM Actual 0.1% (Forecast -0.1%, Previous 0.4%)",
+    "published": "2026-12-16T02:00:05.71",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896336/UK-PPI-Output-Prices-MoM-Actual-01-Forecast--01-Previous-04.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947237-05:00"
+  },
+  {
+    "NewsID": 9896335,
+    "title": "UK CPI MoM Actual -0.3% (Forecast -0.1%, Previous 0.5%)",
+    "published": "2026-12-16T02:00:07.427",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896335/UK-CPI-MoM-Actual--03-Forecast--01-Previous-05.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947129-05:00"
+  },
+  {
+    "NewsID": 9896334,
+    "title": "UK RPI MoM Actual -0.2% (Forecast -0.2%, Previous 0.6%)",
+    "published": "2026-12-16T02:00:07.957",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896334/UK-RPI-MoM-Actual--02-Forecast--02-Previous-06.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947039-05:00"
+  },
+  {
+    "NewsID": 9896333,
+    "title": "UK CPI YoY Actual 3.6% (Forecast 3.7%, Previous 3.6%)",
+    "published": "2026-12-16T02:00:07.587",
+    "level": "active",
+    "link": "https://www.financialjuice.com/News/9896333/UK-CPI-YoY-Actual-36-Forecast-37-Previous-36.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947081-05:00"
+  },
+  {
+    "NewsID": 9896332,
+    "title": "UK Core CPI YoY Actual 2.8% (Forecast 2.9%, Previous 2.8%)",
+    "published": "2026-12-16T02:00:07.507",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896332/UK-Core-CPI-YoY-Actual-28-Forecast-29-Previous-28.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947109-05:00"
+  },
+  {
+    "NewsID": 9896331,
+    "title": "UK Core CPI MoM Actual -0.2% (Forecast -, Previous 0.3%)",
+    "published": "2026-12-16T02:00:07.343",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896331/UK-Core-CPI-MoM-Actual--02-Forecast---Previous-03.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T02:15:01.947148-05:00"
+  },
+  {
+    "NewsID": 9896286,
+    "title": "AI Stocks Rebound as Intervention Bets Lift Markets - Asia Market Wrap",
+    "published": "2026-12-16T01:28:21.717",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896286/AI-Stocks-Rebound-as-Intervention-Bets-Lift-Markets---Asia-Market-Wrap.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T01:30:02.006787-05:00"
+  },
+  {
+    "NewsID": 9896285,
+    "title": "Morning Juice - Europe Session Prep",
+    "published": "2026-12-16T01:24:36.89",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896285/Morning-Juice---Europe-Session-Prep.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T01:30:02.006839-05:00"
+  },
+  {
+    "NewsID": 9896209,
+    "title": "Russian defence ministry: conducted extensive strike on Ukraine’s military targets",
+    "published": "2026-12-16T00:09:34.7",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896209/Russian-defence-ministry-conducted-extensive-strike-on-Ukraines-military-targets.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:15:02.547173-05:00"
+  },
+  {
+    "NewsID": 9896208,
+    "title": "EU and UK near steel tariff agreement: Brussels trade negotiator",
+    "published": "2026-12-16T00:02:49.403",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896208/EU-and-UK-near-steel-tariff-agreement-Brussels-trade-negotiator.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:15:02.547225-05:00"
+  },
+  {
+    "NewsID": 9896180,
+    "title": "India HSBC December manufacturing flash PMI at 56.5, beats forecast 55.9",
+    "published": "2026-12-16T00:00:05.27",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896180/India-HSBC-December-manufacturing-flash-PMI-at-565-beats-forecast-559.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:15:02.547270-05:00"
+  },
+  {
+    "NewsID": 9896179,
+    "title": "India HSBC December composite flash PMI at 58.2, surpassing forecast of 56.5",
+    "published": "2026-12-16T00:00:04.803",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896179/India-HSBC-December-composite-flash-PMI-at-582-surpassing-forecast-of-565.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:15:02.547293-05:00"
+  },
+  {
+    "NewsID": 9896178,
+    "title": "India HSBC December services flash PMI at 57.6, beating forecast 55.8",
+    "published": "2026-12-16T00:00:04.337",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896178/India-HSBC-December-services-flash-PMI-at-576-beating-forecast-558.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:15:02.547314-05:00"
+  },
+  {
+    "NewsID": 9896170,
+    "title": "South Korea official: potential Trump-Kim discussions may arise at Lee-Trump summit",
+    "published": "2026-12-15T23:33:01.423",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896170/South-Korea-official-potential-Trump-Kim-discussions-may-arise-at-Lee-Trump-summit.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764473-05:00"
+  },
+  {
+    "NewsID": 9896145,
+    "title": "Fireworks approaches $32 billion valuation in funding round led by Atreides, Valor - The Information",
+    "published": "2026-12-15T23:12:09.693",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896145/Fireworks-approaches-32-billion-valuation-in-funding-round-led-by-Atreides-Valor---The-Information.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764522-05:00"
+  },
+  {
+    "NewsID": 9896144,
+    "title": "Trump exchanged views on Japan, Korean Peninsula: Xinhua",
+    "published": "2026-12-15T23:08:30.58",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896144/Trump-exchanged-views-on-Japan-Korean-Peninsula-Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764544-05:00"
+  },
+  {
+    "NewsID": 9896143,
+    "title": "Both sides agreed to proceed with chip collaboration: Xinhua",
+    "published": "2026-12-15T23:07:48.607",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764564-05:00"
+  },
+  {
+    "NewsID": 9896142,
+    "title": "China finance ministry offers 6-month bills at 1.0159% yield: traders",
+    "published": "2026-12-15T23:07:11.603",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896142/China-finance-ministry-offers-6-month-bills-at-10159-yield-traders.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764583-05:00"
+  },
+  {
+    "NewsID": 9896141,
+    "title": "Xi outlines China's stance on Taiwan: Xinhua",
+    "published": "2026-12-15T23:07:11.547",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896141/Xi-outlines-Chinas-stance-on-Taiwan-Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764602-05:00"
+  },
+  {
+    "NewsID": 9896140,
+    "title": "Should respect each other's essential interests, key concerns: Xinhua",
+    "published": "2026-12-15T23:07:01.23",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896140/Should-respect-each-others-essential-interests-key-concerns-Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764621-05:00"
+  },
+  {
+    "NewsID": 9896139,
+    "title": "China, U.S. should stay dedicated to constructive strategic stability relationship: Xinhua",
+    "published": "2026-12-15T23:06:23.097",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896139/China-US-should-stay-dedicated-to-constructive-strategic-stability-relationship-Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764639-05:00"
+  },
+  {
+    "NewsID": 9896138,
+    "title": "Xi: this year marks a historic, landmark year in China-US relations - Xinhua",
+    "published": "2026-12-15T23:05:56.23",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896138/Xi-this-year-marks-a-historic-landmark-year-in-China-US-relations---Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764658-05:00"
+  },
+  {
+    "NewsID": 9896137,
+    "title": "Trump has in-depth exchange on China-U.S. relations, common concerns, and reaches key consensus: Xinhua",
+    "published": "2026-12-15T23:05:14.413",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896137/Trump-has-in-depth-exchange-on-China-US-relations-common-concerns-and-reaches-key-consensus-Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764676-05:00"
+  },
+  {
+    "NewsID": 9896129,
+    "title": "Nvidia CEO Jensen Huang admits to relations with more foreign women, sparking concerns - NYT",
+    "published": "2026-12-15T22:57:59.36",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896129/Nvidia-CEO-Jensen-Huang-admits-to-relations-with-more-foreign-women-sparking-concerns---NYT.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764695-05:00"
+  },
+  {
+    "NewsID": 9896128,
+    "title": "New York attorney general investigates Nvidia over Huang’s interests, Megaspeed transactions - WSJ",
+    "published": "2026-12-15T22:57:59.27",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764714-05:00"
+  },
+  {
+    "NewsID": 9896110,
+    "title": "Missile strike on industrial site in Russia's Perm injures five, governor says",
+    "published": "2026-12-15T22:42:57.653",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896110/Missile-strike-on-industrial-site-in-Russias-Perm-injures-five-governor-says.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764733-05:00"
+  },
+  {
+    "NewsID": 9896109,
+    "title": "China's onshore yuan declines to 6.711 per dollar, lowest since Sept. 28",
+    "published": "2026-12-15T22:42:18.003",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896109/Chinas-onshore-yuan-declines-to-6711-per-dollar-lowest-since-Sept-28.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764752-05:00"
+  },
+  {
+    "NewsID": 9896108,
+    "title": "China finance ministry offers 2-month bills at 0.9401% yield: traders",
+    "published": "2026-12-15T22:42:09.717",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896108/China-finance-ministry-offers-2-month-bills-at-09401-yield-traders.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764770-05:00"
+  },
+  {
+    "NewsID": 9896107,
+    "title": "Taiwan stocks gain over 2%",
+    "published": "2026-12-15T22:41:16.14",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896107/Taiwan-stocks-gain-over-2.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764789-05:00"
+  },
+  {
+    "NewsID": 9896083,
+    "title": "Taiwan stocks rebound to trade 1% higher",
+    "published": "2026-12-15T22:09:09.437",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896083/Taiwan-stocks-rebound-to-trade-1-higher.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764807-05:00"
+  },
+  {
+    "NewsID": 9896043,
+    "title": "China finance ministry auctions 1-month deposits at 1.30% yield: statement",
+    "published": "2026-12-15T21:32:10.573",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896043/China-finance-ministry-auctions-1-month-deposits-at-130-yield-statement.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764826-05:00"
+  },
+  {
+    "NewsID": 9896042,
+    "title": "China's offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2",
+    "published": "2026-12-15T21:20:56.227",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896042/Chinas-offshore-yuan-CNH-dips-to-6716-per-dollar-weakest-since-Oct-2.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764845-05:00"
+  },
+  {
+    "NewsID": 9895937,
+    "title": "China's onshore yuan slides to 6.7072 per dollar, weakest since Sept. 30",
+    "published": "2026-12-15T20:42:56.753",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9895937/Chinas-onshore-yuan-slides-to-67072-per-dollar-weakest-since-Sept-30.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T00:00:02.764863-05:00"
+  }
+]
