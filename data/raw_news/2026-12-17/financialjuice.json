@@ -1,0 +1,596 @@
+[
+  {
+    "NewsID": 9898492,
+    "title": "Wells Fargo cuts Micron Technology to equal weight from overweight; cuts target price to $860 from $1400",
+    "published": "2026-12-17T05:24:48.863",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898492/Wells-Fargo-cuts-Micron-Technology-to-equal-weight-from-overweight-cuts-target-price-to-860-from-1400.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:30:02.209932-05:00"
+  },
+  {
+    "NewsID": 9898491,
+    "title": "Taiwan studies expand export control on high-end chips, servers.",
+    "published": "2026-12-17T05:20:53.783",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898491/Taiwan-studies-expand-export-control-on-high-end-chips-servers.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:30:02.209985-05:00"
+  },
+  {
+    "NewsID": 9898490,
+    "title": "Kazakhstan Energy Ministry: Kazakhstan 2026 oil output seen at 95 million tons.",
+    "published": "2026-12-17T05:20:23.913",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898490/Kazakhstan-Energy-Ministry-Kazakhstan-2026-oil-output-seen-at-95-million-tons.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:30:02.210009-05:00"
+  },
+  {
+    "NewsID": 9898483,
+    "title": "Iran: 2 tankers engaged in oil transfer hit mines in Hormuz",
+    "published": "2026-12-17T05:14:56.763",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898483/Iran-2-tankers-engaged-in-oil-transfer-hit-mines-in-Hormuz.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:30:02.210030-05:00"
+  },
+  {
+    "NewsID": 9898464,
+    "title": "Eurozone Labour Costs YoY Actual 3.5% (Forecast -, Previous 3.1%)",
+    "published": "2026-12-17T05:00:10.087",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898464/Eurozone-Labour-Costs-YoY-Actual-35-Forecast---Previous-31.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:15:02.369948-05:00"
+  },
+  {
+    "NewsID": 9898463,
+    "title": "Eurozone CPI MoM Final Actual -0.6% (Forecast -0.6%, Previous 0.5%)",
+    "published": "2026-12-17T05:00:02.947",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9898463/Eurozone-CPI-MoM-Final-Actual--06-Forecast--06-Previous-05.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:15:02.370001-05:00"
+  },
+  {
+    "NewsID": 9898462,
+    "title": "Eurozone Core CPI YoY Final Actual 2.4% (Forecast 2.4%, Previous 2.4%)",
+    "published": "2026-12-17T05:00:02.863",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898462/Eurozone-Core-CPI-YoY-Final-Actual-24-Forecast-24-Previous-24.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:15:02.370024-05:00"
+  },
+  {
+    "NewsID": 9898461,
+    "title": "Eurozone CPI YoY Final Actual 3.7% (Forecast 3.7%, Previous 3.7%)",
+    "published": "2026-12-17T05:00:01.903",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9898461/Eurozone-CPI-YoY-Final-Actual-37-Forecast-37-Previous-37.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:15:02.370065-05:00"
+  },
+  {
+    "NewsID": 9898444,
+    "title": "NVIDIA fallout prompts probe of FBI, DoJ by key House Democrat",
+    "published": "2026-12-17T04:45:35.853",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898444/NVIDIA-fallout-prompts-probe-of-FBI-DoJ-by-key-House-Democrat.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:00:01.829924-05:00"
+  },
+  {
+    "NewsID": 9898443,
+    "title": "Kremlin: NO black sea safety talks, including with EU, US",
+    "published": "2026-12-17T04:45:05.363",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898443/Kremlin-NO-black-sea-safety-talks-including-with-EU-US.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T05:00:01.829959-05:00"
+  },
+  {
+    "NewsID": 9898398,
+    "title": "Iran's navy says a tanker struck a naval mine East of Strait of Hormuz this morning - Fars News",
+    "published": "2026-12-17T04:13:49.117",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898398/Irans-navy-says-a-tanker-struck-a-naval-mine-East-of-Strait-of-Hormuz-this-morning---Fars-News.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T04:15:02.532791-05:00"
+  },
+  {
+    "NewsID": 9898397,
+    "title": "New Zealand Annual Trade Bal. Actual -7.52B (Forecast -, Previous -7.52B)",
+    "published": "2026-12-17T04:02:39.523",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898397/New-Zealand-Annual-Trade-Bal-Actual--752B-Forecast---Previous--752B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T04:15:02.532853-05:00"
+  },
+  {
+    "NewsID": 9898383,
+    "title": "German IFO Expectations Actual 91.5 (Forecast 92, Previous 91.9)",
+    "published": "2026-12-17T04:00:36.68",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9898383/German-IFO-Expectations-Actual-915-Forecast-92-Previous-919.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T04:15:02.532880-05:00"
+  },
+  {
+    "NewsID": 9898379,
+    "title": "German IFO Current Conditions Actual 89.9 (Forecast 89.4, Previous 89.4)",
+    "published": "2026-12-17T04:00:20.177",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9898379/German-IFO-Current-Conditions-Actual-899-Forecast-894-Previous-894.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T04:15:02.532902-05:00"
+  },
+  {
+    "NewsID": 9898378,
+    "title": "German IFO Business Climate Actual 90.7 (Forecast 90.8, Previous 90.6)",
+    "published": "2026-12-17T04:00:10.413",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9898378/German-IFO-Business-Climate-Actual-907-Forecast-908-Previous-906.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T04:15:02.532922-05:00"
+  },
+  {
+    "NewsID": 9898377,
+    "title": "Norwegian Key Policy Rate Actual 4.5% (Forecast 4.5%, Previous 4.50%)",
+    "published": "2026-12-17T04:00:02.213",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898377/Norwegian-Key-Policy-Rate-Actual-45-Forecast-45-Previous-450.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T04:15:02.532943-05:00"
+  },
+  {
+    "NewsID": 9898329,
+    "title": "Currency Strength Chart: Strongest: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD- Weakest",
+    "published": "2026-12-17T03:01:51.093",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898329/Currency-Strength-Chart-Strongest-AUD-CAD-EUR-JPY-GBP-USD-CHF-NZD--Weakest.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T03:15:01.985231-05:00"
+  },
+  {
+    "NewsID": 9898328,
+    "title": "Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).",
+    "published": "2026-12-17T03:00:34.187",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898328/Swiss-Government-sees-2026-GDP-sport-event-adj-growth-at-17-previous-forecast-was-17.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T03:15:01.985283-05:00"
+  },
+  {
+    "NewsID": 9898312,
+    "title": "French Business Climate Mfg Actual 105 (Forecast 103.5, Previous 104)",
+    "published": "2026-12-17T02:45:00.413",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898312/French-Business-Climate-Mfg-Actual-105-Forecast-1035-Previous-104.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T03:00:02.420401-05:00"
+  },
+  {
+    "NewsID": 9898311,
+    "title": "French Business Climate Overall Actual 95 (Forecast 96, Previous 95)",
+    "published": "2026-12-17T02:45:00.333",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898311/French-Business-Climate-Overall-Actual-95-Forecast-96-Previous-95.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T03:00:02.420444-05:00"
+  },
+  {
+    "NewsID": 9898291,
+    "title": "China's MofCom: China, US to implement further trade truce.",
+    "published": "2026-12-17T02:18:14.23",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898291/Chinas-MofCom-China-US-to-implement-further-trade-truce.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T02:30:01.862163-05:00"
+  },
+  {
+    "NewsID": 9898290,
+    "title": "China Foreign Ministry, on US Chinese car ban: Urges US to abide by market economy principles.",
+    "published": "2026-12-17T02:17:47.573",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898290/China-Foreign-Ministry-on-US-Chinese-car-ban-Urges-US-to-abide-by-market-economy-principles.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T02:30:01.862214-05:00"
+  },
+  {
+    "NewsID": 9898276,
+    "title": "China MofCom's Huang: China to launch subsidy probes on some EU firms.",
+    "published": "2026-12-17T02:15:39.057",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898276/China-MofComs-Huang-China-to-launch-subsidy-probes-on-some-EU-firms.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T02:30:01.862238-05:00"
+  },
+  {
+    "NewsID": 9898275,
+    "title": "Swiss Trade Balance Actual 3M (Forecast -, Previous 4,089M)",
+    "published": "2026-12-17T02:02:33.76",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898275/Swiss-Trade-Balance-Actual-3M-Forecast---Previous-4089M.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T02:15:02.120812-05:00"
+  },
+  {
+    "NewsID": 9898257,
+    "title": "Goldman Sachs sees 17% peak-to-trough drop in Australia house prices.",
+    "published": "2026-12-17T01:59:24.13",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898257/Goldman-Sachs-sees-17-peak-to-trough-drop-in-Australia-house-prices.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T02:00:02.550014-05:00"
+  },
+  {
+    "NewsID": 9898256,
+    "title": "Goldman Sachs sees 35% chance of Australia recession in next 12 months.",
+    "published": "2026-12-17T01:59:13.993",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898256/Goldman-Sachs-sees-35-chance-of-Australia-recession-in-next-12-months.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T02:00:02.550060-05:00"
+  },
+  {
+    "NewsID": 9898221,
+    "title": "AI Megadeals Reignite Global Tech Rally - Asia Market Wrap",
+    "published": "2026-12-17T01:27:24.96",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898221/AI-Megadeals-Reignite-Global-Tech-Rally---Asia-Market-Wrap.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T01:30:02.074758-05:00"
+  },
+  {
+    "NewsID": 9898220,
+    "title": "Morning Juice - Europe Session Prep",
+    "published": "2026-12-17T01:23:55.3",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9898220/Morning-Juice---Europe-Session-Prep.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T01:30:02.074816-05:00"
+  },
+  {
+    "NewsID": 9898200,
+    "title": "UK govt: cuts to rail fares and free bus travel for young people fully backed by £550 million in government savings",
+    "published": "2026-12-17T01:02:18.12",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898200/UK-govt-cuts-to-rail-fares-and-free-bus-travel-for-young-people-fully-backed-by-550-million-in-government-savings.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T01:15:02.339580-05:00"
+  },
+  {
+    "NewsID": 9898198,
+    "title": "UK govt: government will set new 60p-a-mile limit on long-distance anytime train fares",
+    "published": "2026-12-17T01:01:43.2",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898198/UK-govt-government-will-set-new-60p-a-mile-limit-on-long-distance-anytime-train-fares.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T01:15:02.339633-05:00"
+  },
+  {
+    "NewsID": 9898197,
+    "title": "UK government: millions to benefit from new 60p-a-mile train fare cap",
+    "published": "2026-12-17T01:01:37.63",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898197/UK-government-millions-to-benefit-from-new-60p-a-mile-train-fare-cap.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T01:15:02.339657-05:00"
+  },
+  {
+    "NewsID": 9898196,
+    "title": "UK govt: PM's 10-year plan for Britain includes ending rip-off rail fares and free bus travel for 16- and 17-year-olds",
+    "published": "2026-12-17T01:01:26.58",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898196/UK-govt-PMs-10-year-plan-for-Britain-includes-ending-rip-off-rail-fares-and-free-bus-travel-for-16--and-17-year-olds.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T01:15:02.339678-05:00"
+  },
+  {
+    "NewsID": 9898168,
+    "title": "Dutch November unemployment rate at 4.2%: CBS",
+    "published": "2026-12-17T00:32:17.897",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898168/Dutch-November-unemployment-rate-at-42-CBS.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:45:02.068194-05:00"
+  },
+  {
+    "NewsID": 9898163,
+    "title": "Dutch Unemployment rate SA Actual 4.2% (Forecast -, Previous 4.0%)",
+    "published": "2026-12-17T00:30:15.653",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898163/Dutch-Unemployment-rate-SA-Actual-42-Forecast---Previous-40.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:45:02.068246-05:00"
+  },
+  {
+    "NewsID": 9898162,
+    "title": "UKMTO: all crew safe and accounted for",
+    "published": "2026-12-17T00:25:51.39",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898162/UKMTO-all-crew-safe-and-accounted-for.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:30:02.291100-05:00"
+  },
+  {
+    "NewsID": 9898161,
+    "title": "UKMTO: the master reported tanker hit by unknown projectile while transiting outbound through the strait",
+    "published": "2026-12-17T00:25:42.047",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898161/UKMTO-the-master-reported-tanker-hit-by-unknown-projectile-while-transiting-outbound-through-the-strait.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:30:02.291152-05:00"
+  },
+  {
+    "NewsID": 9898160,
+    "title": "UKMTO: report received of an event in Strait of Hormuz on December 16",
+    "published": "2026-12-17T00:25:29.35",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898160/UKMTO-report-received-of-an-event-in-Strait-of-Hormuz-on-December-16.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:30:02.291176-05:00"
+  },
+  {
+    "NewsID": 9898140,
+    "title": "Russian Defence Ministry: strike vessel carrying military cargo in Black Sea - RIA",
+    "published": "2026-12-17T00:05:18.263",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898140/Russian-Defence-Ministry-strike-vessel-carrying-military-cargo-in-Black-Sea---RIA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467094-05:00"
+  },
+  {
+    "NewsID": 9898139,
+    "title": "Trump: H.R. 185 is plainly unconstitutional",
+    "published": "2026-12-17T00:03:57.393",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898139/Trump-HR-185-is-plainly-unconstitutional.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467146-05:00"
+  },
+  {
+    "NewsID": 9898138,
+    "title": "Trump: I will not approve laws penalizing witnesses who helped law enforcement",
+    "published": "2026-12-17T00:03:38.85",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898138/Trump-I-will-not-approve-laws-penalizing-witnesses-who-helped-law-enforcement.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467190-05:00"
+  },
+  {
+    "NewsID": 9898137,
+    "title": "Trump: legislation wouldn’t adequately safeguard personal or identifying data of innocent witnesses",
+    "published": "2026-12-17T00:03:25.497",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898137/Trump-legislation-wouldnt-adequately-safeguard-personal-or-identifying-data-of-innocent-witnesses.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467213-05:00"
+  },
+  {
+    "NewsID": 9898136,
+    "title": "Trump: Legislation would undo DOJ’s meticulous efforts over past two years to safeguard victim identities",
+    "published": "2026-12-17T00:03:16.44",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898136/Trump-Legislation-would-undo-DOJs-meticulous-efforts-over-past-two-years-to-safeguard-victim-identities.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467234-05:00"
+  },
+  {
+    "NewsID": 9898135,
+    "title": "Trump: H.R. 185 billion would force DOJ to reveal highly sensitive details about Epstein’s alleged victims without consent",
+    "published": "2026-12-17T00:03:01.82",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898135/Trump-HR-185-billion-would-force-DOJ-to-reveal-highly-sensitive-details-about-Epsteins-alleged-victims-without-consent.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467254-05:00"
+  },
+  {
+    "NewsID": 9898134,
+    "title": "Taiwan shares gain over 4%",
+    "published": "2026-12-17T00:03:01.69",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898134/Taiwan-shares-gain-over-4.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467274-05:00"
+  },
+  {
+    "NewsID": 9898112,
+    "title": "Trump: H.R. 185 billion wouldn't lead to more public transparency",
+    "published": "2026-12-17T00:02:00.037",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898112/Trump-HR-185-billion-wouldnt-lead-to-more-public-transparency.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467294-05:00"
+  },
+  {
+    "NewsID": 9898111,
+    "title": "Trump: returning without my approval H.R. 185, the Epstein Files transparency act II",
+    "published": "2026-12-17T00:00:54.303",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898111/Trump-returning-without-my-approval-HR-185-the-Epstein-Files-transparency-act-II.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:15:02.467314-05:00"
+  },
+  {
+    "NewsID": 9898090,
+    "title": "US House press gallery: clerk reads veto message from President Trump on H.R.185 - Epstein files transparency act II",
+    "published": "2026-12-16T23:43:13.25",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898090/US-House-press-gallery-clerk-reads-veto-message-from-President-Trump-on-HR185---Epstein-files-transparency-act-II.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169020-05:00"
+  },
+  {
+    "NewsID": 9898082,
+    "title": "Drone strike triggers fire at industrial site in Russia's Ryazan region: governor",
+    "published": "2026-12-16T23:21:13.29",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898082/Drone-strike-triggers-fire-at-industrial-site-in-Russias-Ryazan-region-governor.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169069-05:00"
+  },
+  {
+    "NewsID": 9898048,
+    "title": "Japan tax revenue for next fiscal year at record above 90 trillion yen: says",
+    "published": "2026-12-16T22:41:07.65",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898048/Japan-tax-revenue-for-next-fiscal-year-at-record-above-90-trillion-yen-says.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169085-05:00"
+  },
+  {
+    "NewsID": 9898047,
+    "title": "Japan's next fiscal year budget calls for about 40 trillion yen in new government bond issuance: sources",
+    "published": "2026-12-16T22:40:27.863",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898047/Japans-next-fiscal-year-budget-calls-for-about-40-trillion-yen-in-new-government-bond-issuance-sources.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169097-05:00"
+  },
+  {
+    "NewsID": 9898003,
+    "title": "Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei",
+    "published": "2026-12-16T21:35:32.633",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898003/Japan-mulls-new-levy-on-electric-and-hybrid-vehicles-from-27000-yen-to-87000-yen-annually-Nikkei.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169109-05:00"
+  },
+  {
+    "NewsID": 9897985,
+    "title": "Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region",
+    "published": "2026-12-16T21:30:49.357",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897985/Saudi-led-coalition-destroyed-two-ballistic-missiles-launched-by-Yemens-Houthis-towards-kingdoms-eastern-region.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169121-05:00"
+  },
+  {
+    "NewsID": 9897854,
+    "title": "China cbank injects 262.5 billion yuan via overnight reverse repos at 1.25%: statement",
+    "published": "2026-12-16T20:22:36.943",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897854/China-cbank-injects-2625-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169133-05:00"
+  },
+  {
+    "NewsID": 9897853,
+    "title": "China’s official yuan midpoint set stronger than expected for first time since March",
+    "published": "2026-12-16T20:18:42.273",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897853/Chinas-official-yuan-midpoint-set-stronger-than-expected-for-first-time-since-March.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169145-05:00"
+  },
+  {
+    "NewsID": 9897840,
+    "title": "Microsoft's Brad Smith: committed to enforcing accord and collaborating with task force and members",
+    "published": "2026-12-16T20:12:01.91",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897840/Microsofts-Brad-Smith-committed-to-enforcing-accord-and-collaborating-with-task-force-and-members.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169157-05:00"
+  },
+  {
+    "NewsID": 9897839,
+    "title": "Microsoft's Brad Smith: Microsoft pleased to join White House accord on super intelligence",
+    "published": "2026-12-16T20:11:30.443",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897839/Microsofts-Brad-Smith-Microsoft-pleased-to-join-White-House-accord-on-super-intelligence.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169169-05:00"
+  },
+  {
+    "NewsID": 9897825,
+    "title": "Taiwan stocks climb over 2%",
+    "published": "2026-12-16T20:01:09.657",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897825/Taiwan-stocks-climb-over-2.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169180-05:00"
+  },
+  {
+    "NewsID": 9897824,
+    "title": "Taiwan overnight interbank rate starts at 0.805% vs 0.805% at previous session open",
+    "published": "2026-12-16T20:01:09.27",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897824/Taiwan-overnight-interbank-rate-starts-at-0805-vs-0805-at-previous-session-open.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169193-05:00"
+  },
+  {
+    "NewsID": 9897820,
+    "title": "Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs",
+    "published": "2026-12-16T19:53:14.713",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897820/Entergy-Louisiana-PSC-approves-infrastructure-investment-Meta-to-cover-full-power-costs.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169204-05:00"
+  },
+  {
+    "NewsID": 9897819,
+    "title": "Entergy: Meta data center to deliver $4 billion in customer benefits, save Entergy Louisiana customers $100 annually",
+    "published": "2026-12-16T19:53:14.7",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897819/Entergy-Meta-data-center-to-deliver-4-billion-in-customer-benefits-save-Entergy-Louisiana-customers-100-annually.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169217-05:00"
+  },
+  {
+    "NewsID": 9897793,
+    "title": "Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)",
+    "published": "2026-12-16T19:30:05.747",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897793/Australia-Nov-participation-rate-rises-665-sadj-Poll-667.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169229-05:00"
+  },
+  {
+    "NewsID": 9897792,
+    "title": "Australia November jobs increase 17.9k seasonally adjusted vs poll 25k",
+    "published": "2026-12-16T19:30:04.63",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897792/Australia-November-jobs-increase-179k-seasonally-adjusted-vs-poll-25k.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169252-05:00"
+  },
+  {
+    "NewsID": 9897791,
+    "title": "Australia Nov unemployment rate rises 4.8%, seasonally adjusted (Poll: 4.9%)",
+    "published": "2026-12-16T19:30:04.12",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897791/Australia-Nov-unemployment-rate-rises-48-seasonally-adjusted-Poll-49.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169275-05:00"
+  },
+  {
+    "NewsID": 9897790,
+    "title": "Australia November full-time employment drops 41.8k seasonally adjusted",
+    "published": "2026-12-16T19:30:04.07",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897790/Australia-November-full-time-employment-drops-418k-seasonally-adjusted.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169287-05:00"
+  },
+  {
+    "NewsID": 9897787,
+    "title": "Australian Unemployment Rate Actual 4.8% (Forecast 4.9%, Previous 4.9%)",
+    "published": "2026-12-16T19:30:04.737",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9897787/Australian-Unemployment-Rate-Actual-48-Forecast-49-Previous-49.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169240-05:00"
+  },
+  {
+    "NewsID": 9897786,
+    "title": "Australian Full Time Employment Chg. Actual -41.8k (Forecast -, Previous -2.9k)",
+    "published": "2026-12-16T19:30:04.287",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897786/Australian-Full-Time-Employment-Chg-Actual--418k-Forecast---Previous--29k.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-17T00:00:02.169264-05:00"
+  }
+]

@@ -1,5 +1,2408 @@
 [
   {
+    "NewsID": 9898090,
+    "title": "US House press gallery: clerk reads veto message from President Trump on H.R.185 - Epstein files transparency act II",
+    "published": "2026-12-16T23:43:13.25",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898090/US-House-press-gallery-clerk-reads-veto-message-from-President-Trump-on-HR185---Epstein-files-transparency-act-II.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T23:45:02.355549-05:00"
+  },
+  {
+    "NewsID": 9898082,
+    "title": "Drone strike triggers fire at industrial site in Russia's Ryazan region: governor",
+    "published": "2026-12-16T23:21:13.29",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898082/Drone-strike-triggers-fire-at-industrial-site-in-Russias-Ryazan-region-governor.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T23:30:02.489202-05:00"
+  },
+  {
+    "NewsID": 9898048,
+    "title": "Japan tax revenue for next fiscal year at record above 90 trillion yen: says",
+    "published": "2026-12-16T22:41:07.65",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898048/Japan-tax-revenue-for-next-fiscal-year-at-record-above-90-trillion-yen-says.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T22:45:02.250365-05:00"
+  },
+  {
+    "NewsID": 9898047,
+    "title": "Japan's next fiscal year budget calls for about 40 trillion yen in new government bond issuance: sources",
+    "published": "2026-12-16T22:40:27.863",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898047/Japans-next-fiscal-year-budget-calls-for-about-40-trillion-yen-in-new-government-bond-issuance-sources.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T22:45:02.250428-05:00"
+  },
+  {
+    "NewsID": 9898003,
+    "title": "Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei",
+    "published": "2026-12-16T21:35:32.633",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9898003/Japan-mulls-new-levy-on-electric-and-hybrid-vehicles-from-27000-yen-to-87000-yen-annually-Nikkei.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T21:45:02.103414-05:00"
+  },
+  {
+    "NewsID": 9897985,
+    "title": "Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region",
+    "published": "2026-12-16T21:30:49.357",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897985/Saudi-led-coalition-destroyed-two-ballistic-missiles-launched-by-Yemens-Houthis-towards-kingdoms-eastern-region.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T21:45:02.103463-05:00"
+  },
+  {
+    "NewsID": 9897854,
+    "title": "China cbank injects 262.5 billion yuan via overnight reverse repos at 1.25%: statement",
+    "published": "2026-12-16T20:22:36.943",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897854/China-cbank-injects-2625-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T20:30:02.509439-05:00"
+  },
+  {
+    "NewsID": 9897853,
+    "title": "China’s official yuan midpoint set stronger than expected for first time since March",
+    "published": "2026-12-16T20:18:42.273",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897853/Chinas-official-yuan-midpoint-set-stronger-than-expected-for-first-time-since-March.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T20:30:02.509492-05:00"
+  },
+  {
+    "NewsID": 9897840,
+    "title": "Microsoft's Brad Smith: committed to enforcing accord and collaborating with task force and members",
+    "published": "2026-12-16T20:12:01.91",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897840/Microsofts-Brad-Smith-committed-to-enforcing-accord-and-collaborating-with-task-force-and-members.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T20:15:01.759415-05:00"
+  },
+  {
+    "NewsID": 9897839,
+    "title": "Microsoft's Brad Smith: Microsoft pleased to join White House accord on super intelligence",
+    "published": "2026-12-16T20:11:30.443",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897839/Microsofts-Brad-Smith-Microsoft-pleased-to-join-White-House-accord-on-super-intelligence.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T20:15:01.759469-05:00"
+  },
+  {
+    "NewsID": 9897825,
+    "title": "Taiwan stocks climb over 2%",
+    "published": "2026-12-16T20:01:09.657",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897825/Taiwan-stocks-climb-over-2.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T20:15:01.759493-05:00"
+  },
+  {
+    "NewsID": 9897824,
+    "title": "Taiwan overnight interbank rate starts at 0.805% vs 0.805% at previous session open",
+    "published": "2026-12-16T20:01:09.27",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897824/Taiwan-overnight-interbank-rate-starts-at-0805-vs-0805-at-previous-session-open.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T20:15:01.759515-05:00"
+  },
+  {
+    "NewsID": 9897820,
+    "title": "Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs",
+    "published": "2026-12-16T19:53:14.713",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897820/Entergy-Louisiana-PSC-approves-infrastructure-investment-Meta-to-cover-full-power-costs.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T20:00:02.256620-05:00"
+  },
+  {
+    "NewsID": 9897819,
+    "title": "Entergy: Meta data center to deliver $4 billion in customer benefits, save Entergy Louisiana customers $100 annually",
+    "published": "2026-12-16T19:53:14.7",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897819/Entergy-Meta-data-center-to-deliver-4-billion-in-customer-benefits-save-Entergy-Louisiana-customers-100-annually.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T20:00:02.256679-05:00"
+  },
+  {
+    "NewsID": 9897793,
+    "title": "Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)",
+    "published": "2026-12-16T19:30:05.747",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897793/Australia-Nov-participation-rate-rises-665-sadj-Poll-667.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:45:02.402380-05:00"
+  },
+  {
+    "NewsID": 9897792,
+    "title": "Australia November jobs increase 17.9k seasonally adjusted vs poll 25k",
+    "published": "2026-12-16T19:30:04.63",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897792/Australia-November-jobs-increase-179k-seasonally-adjusted-vs-poll-25k.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:45:02.402455-05:00"
+  },
+  {
+    "NewsID": 9897791,
+    "title": "Australia Nov unemployment rate rises 4.8%, seasonally adjusted (Poll: 4.9%)",
+    "published": "2026-12-16T19:30:04.12",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897791/Australia-Nov-unemployment-rate-rises-48-seasonally-adjusted-Poll-49.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:45:02.402496-05:00"
+  },
+  {
+    "NewsID": 9897790,
+    "title": "Australia November full-time employment drops 41.8k seasonally adjusted",
+    "published": "2026-12-16T19:30:04.07",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897790/Australia-November-full-time-employment-drops-418k-seasonally-adjusted.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:45:02.402517-05:00"
+  },
+  {
+    "NewsID": 9897789,
+    "title": "Australian Participation Rate Actual 66.5% (Forecast 66.7%, Previous 66.6%)",
+    "published": "2026-12-16T19:30:02.167",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897789/Australian-Participation-Rate-Actual-665-Forecast-667-Previous-666.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:45:02.402537-05:00"
+  },
+  {
+    "NewsID": 9897788,
+    "title": "Australian Employment Change Actual 17.9k (Forecast 20k, Previous -43.5k)",
+    "published": "2026-12-16T19:30:01.907",
+    "level": "active",
+    "link": "https://www.financialjuice.com/News/9897788/Australian-Employment-Change-Actual-179k-Forecast-20k-Previous--435k.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:45:02.402557-05:00"
+  },
+  {
+    "NewsID": 9897787,
+    "title": "Australian Unemployment Rate Actual 4.8% (Forecast 4.9%, Previous 4.9%)",
+    "published": "2026-12-16T19:30:04.737",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9897787/Australian-Unemployment-Rate-Actual-48-Forecast-49-Previous-49.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:45:02.402432-05:00"
+  },
+  {
+    "NewsID": 9897786,
+    "title": "Australian Full Time Employment Chg. Actual -41.8k (Forecast -, Previous -2.9k)",
+    "published": "2026-12-16T19:30:04.287",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897786/Australian-Full-Time-Employment-Chg-Actual--418k-Forecast---Previous--29k.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:45:02.402476-05:00"
+  },
+  {
+    "NewsID": 9897784,
+    "title": "Saudi Arabia: danger has passed in eastern province",
+    "published": "2026-12-16T19:21:12.157",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897784/Saudi-Arabia-danger-has-passed-in-eastern-province.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:30:02.504262-05:00"
+  },
+  {
+    "NewsID": 9897772,
+    "title": "China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate",
+    "published": "2026-12-16T19:13:04.797",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897772/China-PBOC-expected-to-set-yuan-central-rate-at-67241-per-dollar-estimate.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:15:01.716413-05:00"
+  },
+  {
+    "NewsID": 9897771,
+    "title": "Saudi Arabia issues caution over possible threat in eastern province",
+    "published": "2026-12-16T19:11:38.463",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897771/Saudi-Arabia-issues-caution-over-possible-threat-in-eastern-province.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:15:01.716463-05:00"
+  },
+  {
+    "NewsID": 9897744,
+    "title": "Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord",
+    "published": "2026-12-16T18:51:26.2",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897744/Trump-approved-two-major-US-tech-firms-Amazon-and-Microsoft-to-join-White-House-accord.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:00:02.128226-05:00"
+  },
+  {
+    "NewsID": 9897743,
+    "title": "Japanese Foreign Stock Investment Actual 793.9B (Forecast -, Previous 682.6B ,Revision 682.5B)",
+    "published": "2026-12-16T18:50:40.34",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897743/Japanese-Foreign-Stock-Investment-Actual-7939B-Forecast---Previous-6826B-Revision-6825B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:00:02.128298-05:00"
+  },
+  {
+    "NewsID": 9897742,
+    "title": "Foreign Investment Japanese Bonds Actual 728.0B (Forecast -, Previous 1,940.3B)",
+    "published": "2026-12-16T18:50:40.34",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897742/Foreign-Investment-Japanese-Bonds-Actual-7280B-Forecast---Previous-19403B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:00:02.128275-05:00"
+  },
+  {
+    "NewsID": 9897741,
+    "title": "Foreign Investment Japanese Stocks Actual -547.1B (Forecast -, Previous -260.8B)",
+    "published": "2026-12-16T18:50:07.74",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897741/Foreign-Investment-Japanese-Stocks-Actual--5471B-Forecast---Previous--2608B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:00:02.128318-05:00"
+  },
+  {
+    "NewsID": 9897740,
+    "title": "Japanese Foreign Bond Investment Actual 611.5B (Forecast -, Previous -789.6B)",
+    "published": "2026-12-16T18:50:07.297",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897740/Japanese-Foreign-Bond-Investment-Actual-6115B-Forecast---Previous--7896B.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T19:00:02.128337-05:00"
+  },
+  {
+    "NewsID": 9897709,
+    "title": "EU's Costa: next EU leaders meeting to debate 7-year budget set for January 21",
+    "published": "2026-12-16T18:11:52.917",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897709/EUs-Costa-next-EU-leaders-meeting-to-debate-7-year-budget-set-for-January-21.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:15:01.684950-05:00"
+  },
+  {
+    "NewsID": 9897703,
+    "title": "US Senate approves prohibition on Chinese vehicles through at least 2042",
+    "published": "2026-12-16T18:01:28.93",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897703/US-Senate-approves-prohibition-on-Chinese-vehicles-through-at-least-2042.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:15:01.685013-05:00"
+  },
+  {
+    "NewsID": 9897700,
+    "title": "White House: Colombia committed to simplifying regulatory approvals for US pharma and medical device exports",
+    "published": "2026-12-16T17:57:23.12",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897700/White-House-Colombia-committed-to-simplifying-regulatory-approvals-for-US-pharma-and-medical-device-exports.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511009-05:00"
+  },
+  {
+    "NewsID": 9897699,
+    "title": "White House: United States and Colombia to continue talks in coming weeks, aiming to finalize agreement",
+    "published": "2026-12-16T17:57:20.877",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897699/White-House-United-States-and-Colombia-to-continue-talks-in-coming-weeks-aiming-to-finalize-agreement.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511056-05:00"
+  },
+  {
+    "NewsID": 9897698,
+    "title": "White House: Colombia pledges to remove and prevent non-tariff barriers to US agricultural exports",
+    "published": "2026-12-16T17:56:52.24",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897698/White-House-Colombia-pledges-to-remove-and-prevent-non-tariff-barriers-to-US-agricultural-exports.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511072-05:00"
+  },
+  {
+    "NewsID": 9897697,
+    "title": "White House: United States pledges preferential or most-favored nation treatment for select Colombian exports to US",
+    "published": "2026-12-16T17:56:25.35",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897697/White-House-United-States-pledges-preferential-or-most-favored-nation-treatment-for-select-Colombian-exports-to-US.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511084-05:00"
+  },
+  {
+    "NewsID": 9897696,
+    "title": "White House: Colombia pledges to remove remaining tariffs and quotas on U.S. agricultural imports",
+    "published": "2026-12-16T17:56:07.977",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897696/White-House-Colombia-pledges-to-remove-remaining-tariffs-and-quotas-on-US-agricultural-imports.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511096-05:00"
+  },
+  {
+    "NewsID": 9897695,
+    "title": "White House: US and Colombia substantially finish negotiation of reciprocal trade pact",
+    "published": "2026-12-16T17:55:50.583",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897695/White-House-US-and-Colombia-substantially-finish-negotiation-of-reciprocal-trade-pact.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511108-05:00"
+  },
+  {
+    "NewsID": 9897694,
+    "title": "Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%",
+    "published": "2026-12-16T17:53:47.493",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897694/Colombia-president-81-of-Colombian-exports-to-US-exempt-from-reciprocal-tariffs-up-from-69.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511120-05:00"
+  },
+  {
+    "NewsID": 9897693,
+    "title": "Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff",
+    "published": "2026-12-16T17:52:33.733",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897693/Colombia-president-exports-worth-nearly-21-billion-to-be-exempt-from-125-tariff.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511132-05:00"
+  },
+  {
+    "NewsID": 9897692,
+    "title": "Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas",
+    "published": "2026-12-16T17:51:21.977",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897692/Taiwan-Semiconductor-Manufacturing-Company-Limited-TSMC-unveils-plan-to-build-and-operate-advanced-semiconductor-fab-in-Texas.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511143-05:00"
+  },
+  {
+    "NewsID": 9897691,
+    "title": "Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products",
+    "published": "2026-12-16T17:51:05.123",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897691/Colombia-president-agreement-includes-zero-reciprocal-tariffs-for-flowers-apparel-palm-oil-emeralds-and-handicrafts-among-other-products.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511162-05:00"
+  },
+  {
+    "NewsID": 9897690,
+    "title": "Colombia president: concluded negotiations for reciprocal trade pact with US",
+    "published": "2026-12-16T17:50:20.697",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897690/Colombia-president-concluded-negotiations-for-reciprocal-trade-pact-with-US.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T18:00:02.511177-05:00"
+  },
+  {
+    "NewsID": 9897677,
+    "title": "Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project: the information",
+    "published": "2026-12-16T17:35:59.35",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897677/Apollo-Goldman-devise-innovative-structure-to-back-500-billion-Nvidia-chip-project-the-information.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:45:01.799035-05:00"
+  },
+  {
+    "NewsID": 9897643,
+    "title": "IMF on Sierra Leone: executive board finishes fourth review under extended credit and first review under resilience and sustainability facility",
+    "published": "2026-12-16T17:17:25.67",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897643/IMF-on-Sierra-Leone-executive-board-finishes-fourth-review-under-extended-credit-and-first-review-under-resilience-and-sustainability-facility.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:30:02.045318-05:00"
+  },
+  {
+    "NewsID": 9897642,
+    "title": "IMF on Sierra Leone: enables immediate release of about $76.9 mln, bringing total disbursements under both arrangements to about $231.8 mln",
+    "published": "2026-12-16T17:17:25.643",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897642/IMF-on-Sierra-Leone-enables-immediate-release-of-about-769-mln-bringing-total-disbursements-under-both-arrangements-to-about-2318-mln.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:30:02.045383-05:00"
+  },
+  {
+    "NewsID": 9897637,
+    "title": "IMF: enables immediate release of about $76.9 mln, total disbursements reach about $231.8 mln under both agreements",
+    "published": "2026-12-16T17:13:14.61",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897637/IMF-enables-immediate-release-of-about-769-mln-total-disbursements-reach-about-2318-mln-under-both-agreements.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:15:02.037694-05:00"
+  },
+  {
+    "NewsID": 9897636,
+    "title": "IMF: Executive board finishes fourth review under extended credit facility and first review under resilience and sustainability facility",
+    "published": "2026-12-16T17:12:30.307",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897636/IMF-Executive-board-finishes-fourth-review-under-extended-credit-facility-and-first-review-under-resilience-and-sustainability-facility.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:15:02.037730-05:00"
+  },
+  {
+    "NewsID": 9897635,
+    "title": "Service restored to most subscribers; efforts underway to gradually restore power to remaining, Saudi state news agency citing energy ministry source",
+    "published": "2026-12-16T17:07:08.86",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897635/Service-restored-to-most-subscribers-efforts-underway-to-gradually-restore-power-to-remaining-Saudi-state-news-agency-citing-energy-ministry-source.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:15:02.037752-05:00"
+  },
+  {
+    "NewsID": 9897634,
+    "title": "Attack triggers power outage for limited subscribers in area: Saudi state news agency citing energy ministry source",
+    "published": "2026-12-16T17:05:43.23",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897634/Attack-triggers-power-outage-for-limited-subscribers-in-area-Saudi-state-news-agency-citing-energy-ministry-source.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:15:02.037767-05:00"
+  },
+  {
+    "NewsID": 9897633,
+    "title": "Attack on power generation plant in Saudi Arabia's Jazan causes no casualties: Saudi state news agency citing energy ministry source",
+    "published": "2026-12-16T17:04:37.603",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897633/Attack-on-power-generation-plant-in-Saudi-Arabias-Jazan-causes-no-casualties-Saudi-state-news-agency-citing-energy-ministry-source.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:15:02.037779-05:00"
+  },
+  {
+    "NewsID": 9897621,
+    "title": "New Zealand GDP Q2 Report ",
+    "published": "2026-12-16T16:47:46.53",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897621/New-Zealand-GDP-Q2-Report-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:00:02.659474-05:00"
+  },
+  {
+    "NewsID": 9897610,
+    "title": "US money-market fund assets down $57.63b for week ended Dec. 15 - iMoneyNet",
+    "published": "2026-12-16T16:47:22.403",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897610/US-money-market-fund-assets-down-5763b-for-week-ended-Dec-15---iMoneyNet.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:00:02.659524-05:00"
+  },
+  {
+    "NewsID": 9897605,
+    "title": "New Zealand Expenditure GDP QoQ Actual 0.6% (Forecast -, Previous 0.4%)",
+    "published": "2026-12-16T16:45:04.427",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9897605/New-Zealand-Expenditure-GDP-QoQ-Actual-06-Forecast---Previous-04.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:00:02.659548-05:00"
+  },
+  {
+    "NewsID": 9897604,
+    "title": "New Zealand GDP YoY Actual 1.7% (Forecast 2.1%, Previous 2.6%)",
+    "published": "2026-12-16T16:45:04.337",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897604/New-Zealand-GDP-YoY-Actual-17-Forecast-21-Previous-26.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:00:02.659570-05:00"
+  },
+  {
+    "NewsID": 9897603,
+    "title": "New Zealand GDP QoQ Actual 0.3% (Forecast 0.5%, Previous 0.2%)",
+    "published": "2026-12-16T16:45:00.74",
+    "level": "active",
+    "link": "https://www.financialjuice.com/News/9897603/New-Zealand-GDP-QoQ-Actual-03-Forecast-05-Previous-02.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T17:00:02.659590-05:00"
+  },
+  {
+    "NewsID": 9897564,
+    "title": "OpenAI's latest funding round remains unfilled - Fortune\n",
+    "published": "2026-12-16T16:16:42.117",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897564/OpenAIs-latest-funding-round-remains-unfilled---Fortune.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:30:01.825079-05:00"
+  },
+  {
+    "NewsID": 9897552,
+    "title": " Tech Rally Lifts Stocks as AI Optimism Returns - US Market Wrap",
+    "published": "2026-12-16T16:09:49.737",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897552/-Tech-Rally-Lifts-Stocks-as-AI-Optimism-Returns---US-Market-Wrap.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:15:02.007808-05:00"
+  },
+  {
+    "NewsID": 9897550,
+    "title": "Trump: US willing to cooperate with China on the 'non-elite' chips",
+    "published": "2026-12-16T16:07:32.707",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897550/Trump-US-willing-to-cooperate-with-China-on-the-non-elite-chips.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:15:02.007868-05:00"
+  },
+  {
+    "NewsID": 9897549,
+    "title": "Trump: Discussed North Korea with China's Xi",
+    "published": "2026-12-16T16:07:08.12",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897549/Trump-Discussed-North-Korea-with-Chinas-Xi.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:15:02.007894-05:00"
+  },
+  {
+    "NewsID": 9897548,
+    "title": "Trump: Xi is 'inclined to do something' on AI guardrails, we'll make a decision to do them together or separately",
+    "published": "2026-12-16T16:06:44.933",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897548/Trump-Xi-is-inclined-to-do-something-on-AI-guardrails-well-make-a-decision-to-do-them-together-or-separately.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:15:02.007914-05:00"
+  },
+  {
+    "NewsID": 9897547,
+    "title": "Trump: China's Xi and I discussed AI guardrails during Tuesday night dinner - Interview",
+    "published": "2026-12-16T16:06:22.51",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897547/Trump-Chinas-Xi-and-I-discussed-AI-guardrails-during-Tuesday-night-dinner---Interview.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:15:02.007933-05:00"
+  },
+  {
+    "NewsID": 9897542,
+    "title": "Meta to roll out AI token budgets in January - The Information. $META",
+    "published": "2026-12-16T16:00:43.2",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897542/Meta-to-roll-out-AI-token-budgets-in-January---The-Information-META.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:15:02.007951-05:00"
+  },
+  {
+    "NewsID": 9897538,
+    "title": "Industrial Accelerator Act would require EVs to be assembled within the EU to qualify for public support - Nikkei.",
+    "published": "2026-12-16T15:59:47.91",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897538/Industrial-Accelerator-Act-would-require-EVs-to-be-assembled-within-the-EU-to-qualify-for-public-support---Nikkei.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:00:02.074119-05:00"
+  },
+  {
+    "NewsID": 9897537,
+    "title": "EU weighs excluding Japan, South Korea auto parts from EV incentives - Nikkei.",
+    "published": "2026-12-16T15:59:19.74",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897537/EU-weighs-excluding-Japan-South-Korea-auto-parts-from-EV-incentives---Nikkei.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:00:02.074155-05:00"
+  },
+  {
+    "NewsID": 9897536,
+    "title": "SpaceX is developing in-house AI chip with Broadcom. Plans to use TSMC to manufacture the chip - Sources. $SPCX $AVGO $TSM",
+    "published": "2026-12-16T15:53:22.2",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897536/SpaceX-is-developing-in-house-AI-chip-with-Broadcom-Plans-to-use-TSMC-to-manufacture-the-chip---Sources-SPCX-AVGO-TSM.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:00:02.074169-05:00"
+  },
+  {
+    "NewsID": 9897535,
+    "title": "MOC Imbalance",
+    "published": "2026-12-16T15:50:31.79",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897535/MOC-Imbalance.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T16:00:02.074182-05:00"
+  },
+  {
+    "NewsID": 9897507,
+    "title": "US Air Force releases new plan for the  Sentinel ICBM program, rollout may be delayed 5-years, and cost $185 billion.",
+    "published": "2026-12-16T15:21:47.37",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897507/US-Air-Force-releases-new-plan-for-the--Sentinel-ICBM-program-rollout-may-be-delayed-5-years-and-cost-185-billion.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:30:02.410869-05:00"
+  },
+  {
+    "NewsID": 9897506,
+    "title": "Thursday FX Options Expiries",
+    "published": "2026-12-16T15:21:38.74",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897506/Thursday-FX-Options-Expiries.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:30:02.410932-05:00"
+  },
+  {
+    "NewsID": 9897490,
+    "title": "US Treasury Secretary Bessent ends event in Miami.",
+    "published": "2026-12-16T15:10:44.247",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897490/US-Treasury-Secretary-Bessent-ends-event-in-Miami.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:15:01.662233-05:00"
+  },
+  {
+    "NewsID": 9897476,
+    "title": "Google: Announcing Gemini Live 1 and Gemini Live Duplex 1. $GOOGL",
+    "published": "2026-12-16T15:02:03.04",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897476/Google-Announcing-Gemini-Live-1-and-Gemini-Live-Duplex-1-GOOGL.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:15:01.662286-05:00"
+  },
+  {
+    "NewsID": 9897475,
+    "title": "UKMTO: Verified source reports a tanker was struck by an unknown projectile.",
+    "published": "2026-12-16T15:00:37.92",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897475/UKMTO-Verified-source-reports-a-tanker-was-struck-by-an-unknown-projectile.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:15:01.662311-05:00"
+  },
+  {
+    "NewsID": 9897474,
+    "title": "UKMTO: Received a time-late report of an incident near the port of Basra",
+    "published": "2026-12-16T15:00:28.01",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897474/UKMTO-Received-a-time-late-report-of-an-incident-near-the-port-of-Basra.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:15:01.662332-05:00"
+  },
+  {
+    "NewsID": 9897471,
+    "title": "US Treasury Secretary Bessent: The dollar will still be world's reserve currency in 25 years.",
+    "published": "2026-12-16T14:53:04.613",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897471/US-Treasury-Secretary-Bessent-The-dollar-will-still-be-worlds-reserve-currency-in-25-years.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:00:02.024886-05:00"
+  },
+  {
+    "NewsID": 9897470,
+    "title": "US Treasury Secretary Bessent repeats criticism of AI firms for poor public relations.",
+    "published": "2026-12-16T14:52:12.017",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897470/US-Treasury-Secretary-Bessent-repeats-criticism-of-AI-firms-for-poor-public-relations.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:00:02.024923-05:00"
+  },
+  {
+    "NewsID": 9897469,
+    "title": "US Treasury Secretary Bessent: Good for US companies to sell China low-end AI chips and reinvest in new generation chips.",
+    "published": "2026-12-16T14:50:55.04",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897469/US-Treasury-Secretary-Bessent-Good-for-US-companies-to-sell-China-low-end-AI-chips-and-reinvest-in-new-generation-chips.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:00:02.024937-05:00"
+  },
+  {
+    "NewsID": 9897468,
+    "title": "US Treasury Secretary Bessent: Good for the US to sell China low-end chips.",
+    "published": "2026-12-16T14:50:35.19",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897468/US-Treasury-Secretary-Bessent-Good-for-the-US-to-sell-China-low-end-chips.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:00:02.024950-05:00"
+  },
+  {
+    "NewsID": 9897462,
+    "title": "US Treasury Secretary Bessent: Got to reshore our pharmaceuticals, not rely on China.",
+    "published": "2026-12-16T14:46:35.317",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897462/US-Treasury-Secretary-Bessent-Got-to-reshore-our-pharmaceuticals-not-rely-on-China.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:00:02.024962-05:00"
+  },
+  {
+    "NewsID": 9897461,
+    "title": "US Treasury Secretary Bessent: 97% of top chips being made in Taiwan is a vulnerability.",
+    "published": "2026-12-16T14:45:59.877",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897461/US-Treasury-Secretary-Bessent-97-of-top-chips-being-made-in-Taiwan-is-a-vulnerability.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:00:02.024973-05:00"
+  },
+  {
+    "NewsID": 9897459,
+    "title": "US Treasury Secretary Bessent: China has weaponized critical minerals",
+    "published": "2026-12-16T14:45:13.393",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897459/US-Treasury-Secretary-Bessent-China-has-weaponized-critical-minerals.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T15:00:02.024985-05:00"
+  },
+  {
+    "NewsID": 9897458,
+    "title": "US Treasury's Bessent: AI cyberattacks are largely coming from Chinese models.",
+    "published": "2026-12-16T14:44:08.22",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897458/US-Treasurys-Bessent-AI-cyberattacks-are-largely-coming-from-Chinese-models.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.270807-05:00"
+  },
+  {
+    "NewsID": 9897457,
+    "title": "Brent crude futures settle at $86.18/bbl, up $3.01, 3.62%",
+    "published": "2026-12-16T14:43:52.807",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897457/Brent-crude-futures-settle-at-8618bbl-up-301-362.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.270859-05:00"
+  },
+  {
+    "NewsID": 9897456,
+    "title": "US Treasury's Bessent: If something happens, American AI companies tell us.",
+    "published": "2026-12-16T14:43:46.687",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897456/US-Treasurys-Bessent-If-something-happens-American-AI-companies-tell-us.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.270884-05:00"
+  },
+  {
+    "NewsID": 9897455,
+    "title": "US Treasury Secretary Bessent on outages: As you patch, there can be a glitch.",
+    "published": "2026-12-16T14:42:51.25",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897455/US-Treasury-Secretary-Bessent-on-outages-As-you-patch-there-can-be-a-glitch.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.270905-05:00"
+  },
+  {
+    "NewsID": 9897454,
+    "title": "US Pacific Command: Launches not an immediate threat to US or allies.",
+    "published": "2026-12-16T14:42:32.877",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897454/US-Pacific-Command-Launches-not-an-immediate-threat-to-US-or-allies.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.270926-05:00"
+  },
+  {
+    "NewsID": 9897453,
+    "title": "US Treasury's Bessent: Not worried about debt, financial stability problems stemming from AI.",
+    "published": "2026-12-16T14:42:07.637",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897453/US-Treasurys-Bessent-Not-worried-about-debt-financial-stability-problems-stemming-from-AI.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.270946-05:00"
+  },
+  {
+    "NewsID": 9897452,
+    "title": "US Pacific Command: Aware of North Korea missile launches. Consulting with allies, partners on DPRK missile launches.",
+    "published": "2026-12-16T14:41:55.403",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897452/US-Pacific-Command-Aware-of-North-Korea-missile-launches-Consulting-with-allies-partners-on-DPRK-missile-launches.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.270966-05:00"
+  },
+  {
+    "NewsID": 9897451,
+    "title": "US Treasury Secretary Bessent on AI slowdown: Thought it could even be healthy.",
+    "published": "2026-12-16T14:41:31.717",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897451/US-Treasury-Secretary-Bessent-on-AI-slowdown-Thought-it-could-even-be-healthy.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.270987-05:00"
+  },
+  {
+    "NewsID": 9897450,
+    "title": "US Treasury Secretary Bessent: Could have a slowdown in AI build-out",
+    "published": "2026-12-16T14:40:48.447",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897450/US-Treasury-Secretary-Bessent-Could-have-a-slowdown-in-AI-build-out.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271008-05:00"
+  },
+  {
+    "NewsID": 9897449,
+    "title": "US Treasury Secretary Bessent suggests stocks also have dropped over Fed concerns",
+    "published": "2026-12-16T14:36:55.49",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897449/US-Treasury-Secretary-Bessent-suggests-stocks-also-have-dropped-over-Fed-concerns.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271029-05:00"
+  },
+  {
+    "NewsID": 9897448,
+    "title": "US Treasury's Bessent: Not worried about near-term tax hikes from Democrats due to Trump's veto",
+    "published": "2026-12-16T14:36:22.44",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897448/US-Treasurys-Bessent-Not-worried-about-near-term-tax-hikes-from-Democrats-due-to-Trumps-veto.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271070-05:00"
+  },
+  {
+    "NewsID": 9897447,
+    "title": "US Treasury Secretary Bessent: Market is voting against the Democratic agenda\n",
+    "published": "2026-12-16T14:35:17.55",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897447/US-Treasury-Secretary-Bessent-Market-is-voting-against-the-Democratic-agenda.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271104-05:00"
+  },
+  {
+    "NewsID": 9897446,
+    "title": "NYMEX Nat Gas Jan Futures at $3.8970/MMBTU",
+    "published": "2026-12-16T14:34:25.823",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897446/NYMEX-Nat-Gas-Jan-Futures-at-38970MMBTU.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271129-05:00"
+  },
+  {
+    "NewsID": 9897445,
+    "title": "NYMEX diesel Dec. Futures at $3.2417 a gallon",
+    "published": "2026-12-16T14:33:44.547",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897445/NYMEX-diesel-Dec-Futures-at-32417-a-gallon.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271149-05:00"
+  },
+  {
+    "NewsID": 9897444,
+    "title": "NYMEX gasoline Dec, Futures at $2.4068 a gallon",
+    "published": "2026-12-16T14:33:18.877",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897444/NYMEX-gasoline-Dec-Futures-at-24068-a-gallon.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271170-05:00"
+  },
+  {
+    "NewsID": 9897433,
+    "title": "NYMEX WTI crude Jan. futures settle at $78.34",
+    "published": "2026-12-16T14:32:19.333",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897433/NYMEX-WTI-crude-Jan-futures-settle-at-7834.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271191-05:00"
+  },
+  {
+    "NewsID": 9897432,
+    "title": "Bessent: US growth not just in AI this year, it's balanced\n",
+    "published": "2026-12-16T14:31:16.757",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897432/Bessent-US-growth-not-just-in-AI-this-year-its-balanced.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271211-05:00"
+  },
+  {
+    "NewsID": 9897428,
+    "title": "US Treasury Secretary Bessent: US will end up with 3% economic growth for 2026",
+    "published": "2026-12-16T14:30:18.3",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897428/US-Treasury-Secretary-Bessent-US-will-end-up-with-3-economic-growth-for-2026.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:45:02.271232-05:00"
+  },
+  {
+    "NewsID": 9897427,
+    "title": "US Treasury Secretary Bessent: Iran war is 'short-term action for long-term gain'\n",
+    "published": "2026-12-16T14:29:50.017",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897427/US-Treasury-Secretary-Bessent-Iran-war-is-short-term-action-for-long-term-gain.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:30:02.534676-05:00"
+  },
+  {
+    "NewsID": 9897426,
+    "title": "US Treasury Secretary Bessent: G20 to be held in Edinburgh next year\n",
+    "published": "2026-12-16T14:27:32.43",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897426/US-Treasury-Secretary-Bessent-G20-to-be-held-in-Edinburgh-next-year.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:30:02.534728-05:00"
+  },
+  {
+    "NewsID": 9897425,
+    "title": "US Treasury Secretary Bessent: G7 under US to keep focus on growing out of debt\n",
+    "published": "2026-12-16T14:25:49.01",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897425/US-Treasury-Secretary-Bessent-G7-under-US-to-keep-focus-on-growing-out-of-debt.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:30:02.534752-05:00"
+  },
+  {
+    "NewsID": 9897407,
+    "title": "Canada's PM Carney: There are no zero-tariff US trade deals with other nations.",
+    "published": "2026-12-16T14:03:50.703",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897407/Canadas-PM-Carney-There-are-no-zero-tariff-US-trade-deals-with-other-nations.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:15:01.673640-05:00"
+  },
+  {
+    "NewsID": 9897404,
+    "title": "Lawmakers call for probe into Commerce Sec. Lutnick.",
+    "published": "2026-12-16T14:03:01.943",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897404/Lawmakers-call-for-probe-into-Commerce-Sec-Lutnick.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:15:01.673689-05:00"
+  },
+  {
+    "NewsID": 9897403,
+    "title": "Canada's PM Carney: There will be more talks between the two sides.",
+    "published": "2026-12-16T14:02:47.66",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897403/Canadas-PM-Carney-There-will-be-more-talks-between-the-two-sides.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:15:01.673712-05:00"
+  },
+  {
+    "NewsID": 9897387,
+    "title": "Canadian PM Carney: Canadian and US officials have had detailed talks on a potential trade deal.",
+    "published": "2026-12-16T14:01:50.557",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897387/Canadian-PM-Carney-Canadian-and-US-officials-have-had-detailed-talks-on-a-potential-trade-deal.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:15:01.673732-05:00"
+  },
+  {
+    "NewsID": 9897386,
+    "title": "WATCH LIVE: US Treasury Secretary Bessent Speaks",
+    "published": "2026-12-16T14:01:37.92",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897386/WATCH-LIVE-US-Treasury-Secretary-Bessent-Speaks.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:15:01.673750-05:00"
+  },
+  {
+    "NewsID": 9897380,
+    "title": "DOJ: Investigating the incident, no service disruptions",
+    "published": "2026-12-16T13:53:13.807",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897380/DOJ-Investigating-the-incident-no-service-disruptions.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:00:02.385837-05:00"
+  },
+  {
+    "NewsID": 9897379,
+    "title": "DOJ: The legacy system was being decommissioned and is now offline",
+    "published": "2026-12-16T13:52:54.997",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897379/DOJ-The-legacy-system-was-being-decommissioned-and-is-now-offline.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:00:02.385874-05:00"
+  },
+  {
+    "NewsID": 9897368,
+    "title": "Venezuela's PDVSA Head Hector Obregon: Venezuela has exported an average of 22 million barrels of oil per month this year\n",
+    "published": "2026-12-16T13:45:25.707",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897368/Venezuelas-PDVSA-Head-Hector-Obregon-Venezuela-has-exported-an-average-of-22-million-barrels-of-oil-per-month-this-year.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T14:00:02.385888-05:00"
+  },
+  {
+    "NewsID": 9897363,
+    "title": "US Treasury Secretary Bessent to speak at Miami forum at 2 pm - Treasury",
+    "published": "2026-12-16T13:43:54.153",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897363/US-Treasury-Secretary-Bessent-to-speak-at-Miami-forum-at-2-pm---Treasury.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T13:45:02.664989-05:00"
+  },
+  {
+    "NewsID": 9897336,
+    "title": "US Senate Majority Leader Thune on Iran war funding restrictions: We don't have a path forward\n",
+    "published": "2026-12-16T13:20:53.11",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897336/US-Senate-Majority-Leader-Thune-on-Iran-war-funding-restrictions-We-dont-have-a-path-forward.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T13:30:01.860796-05:00"
+  },
+  {
+    "NewsID": 9897335,
+    "title": "Fitch Ratings: US default activity eases in November, but credit risk builds for 2027",
+    "published": "2026-12-16T13:20:43.733",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897335/Fitch-Ratings-US-default-activity-eases-in-November-but-credit-risk-builds-for-2027.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T13:30:01.860848-05:00"
+  },
+  {
+    "NewsID": 9897334,
+    "title": "Fitch Ratings: US private credit default rate declined to 5.8% in November 2026\n",
+    "published": "2026-12-16T13:19:00.563",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897334/Fitch-Ratings-US-private-credit-default-rate-declined-to-58-in-November-2026.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T13:30:01.860872-05:00"
+  },
+  {
+    "NewsID": 9897306,
+    "title": "Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll \n",
+    "published": "2026-12-16T13:00:45.22",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897306/Le-Pen-would-beat-Lisnard-51-49-in-the-French-vote-runoff--IFOP-Poll-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T13:15:02.125075-05:00"
+  },
+  {
+    "NewsID": 9897303,
+    "title": "Russia's Novak and Kuwait Oil Minister discuss energy cooperation\n",
+    "published": "2026-12-16T12:57:55.73",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897303/Russias-Novak-and-Kuwait-Oil-Minister-discuss-energy-cooperation.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T13:00:01.787569-05:00"
+  },
+  {
+    "NewsID": 9897302,
+    "title": "Apple Scales Back Vision Pro Sales as Demand Fades, Still Offers Headset. $AAPL",
+    "published": "2026-12-16T12:57:47.733",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897302/Apple-Scales-Back-Vision-Pro-Sales-as-Demand-Fades-Still-Offers-Headset-AAPL.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T13:00:01.787605-05:00"
+  },
+  {
+    "NewsID": 9897284,
+    "title": "The US probes unauthorized drone near Doral after the G20 summit - CBS.",
+    "published": "2026-12-16T12:40:43.997",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897284/The-US-probes-unauthorized-drone-near-Doral-after-the-G20-summit---CBS.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:45:02.073550-05:00"
+  },
+  {
+    "NewsID": 9897283,
+    "title": "Mexico and Arizona sign a pact to boost the semiconductor industry.",
+    "published": "2026-12-16T12:40:12.307",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897283/Mexico-and-Arizona-sign-a-pact-to-boost-the-semiconductor-industry.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:45:02.073603-05:00"
+  },
+  {
+    "NewsID": 9897267,
+    "title": "Jeffries proposes no tax breaks for data centers - Punchbowl.",
+    "published": "2026-12-16T12:32:03.023",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897267/Jeffries-proposes-no-tax-breaks-for-data-centers---Punchbowl.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:45:02.073628-05:00"
+  },
+  {
+    "NewsID": 9897264,
+    "title": "Jeffries releases 'AI Bill of Rights' - Punchbowl; to be transformed into a House Resolution hitting the floor in January, with 10 pillars from AI safety to consumer, worker, student and creator protections.",
+    "published": "2026-12-16T12:30:07.747",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897264/Jeffries-releases-AI-Bill-of-Rights---Punchbowl-to-be-transformed-into-a-House-Resolution-hitting-the-floor-in-January-with-10-pillars-from-AI-safety-to-consumer-worker-student-and-creator-protections.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:45:02.073650-05:00"
+  },
+  {
+    "NewsID": 9897234,
+    "title": "Iran's IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday - Tasnim.",
+    "published": "2026-12-16T11:59:41.9",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897234/Irans-IRGC-claims-4-oil-tankers-hit-mines-in-Hormuz-on-Wednesday---Tasnim.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671800-05:00"
+  },
+  {
+    "NewsID": 9897233,
+    "title": "The DOJ is investigating a possible breach - Forbes",
+    "published": "2026-12-16T11:59:27.723",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897233/The-DOJ-is-investigating-a-possible-breach---Forbes.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671837-05:00"
+  },
+  {
+    "NewsID": 9897232,
+    "title": "The DOJ hit in AI-powered cyberattack wave - Forbes",
+    "published": "2026-12-16T11:58:12.507",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897232/The-DOJ-hit-in-AI-powered-cyberattack-wave---Forbes.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671859-05:00"
+  },
+  {
+    "NewsID": 9897231,
+    "title": "JPMorgan and BofA's portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses - Nikkei $BAC $JPM",
+    "published": "2026-12-16T11:56:09.447",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897231/JPMorgan-and-BofAs-portion-of-the-funding-will-be-guaranteed-by-Nippon-Export-and-Investment-Insurance-to-minimize-risk-of-losses---Nikkei-BAC-JPM.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671874-05:00"
+  },
+  {
+    "NewsID": 9897230,
+    "title": "Financing is expected to be split evenly among the American lenders and the state-backed Japan bank for international cooperation - Nikkei $BAC $JPM",
+    "published": "2026-12-16T11:55:53.61",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897230/Financing-is-expected-to-be-split-evenly-among-the-American-lenders-and-the-state-backed-Japan-bank-for-international-cooperation---Nikkei-BAC-JPM.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671886-05:00"
+  },
+  {
+    "NewsID": 9897229,
+    "title": "Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei $BAC $JPM",
+    "published": "2026-12-16T11:55:36.82",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897229/Both-companies-to-part-in-lending-for-2-semiconductor-plants-in-New-York-State-under-550-bln-in-US-investments-that-Japan-pledged-under-tariff-deal--Nikkei-BAC-JPM.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671898-05:00"
+  },
+  {
+    "NewsID": 9897228,
+    "title": "JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York - Nikkei $BAC $JPM",
+    "published": "2026-12-16T11:55:06.01",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897228/JPMorgan-and-BofA-to-finance-21bn-Japan-backed-chip-fabs-in-New-York---Nikkei-BAC-JPM.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671910-05:00"
+  },
+  {
+    "NewsID": 9897227,
+    "title": "UKMTO: Vessel reportedly hit by projectile on December 16th",
+    "published": "2026-12-16T11:52:42.347",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897227/UKMTO-Vessel-reportedly-hit-by-projectile-on-December-16th.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671922-05:00"
+  },
+  {
+    "NewsID": 9897226,
+    "title": "UKMTO gets report confirming attack on tanker off Djibouti\n",
+    "published": "2026-12-16T11:52:23.69",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897226/UKMTO-gets-report-confirming-attack-on-tanker-off-Djibouti.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671934-05:00"
+  },
+  {
+    "NewsID": 9897225,
+    "title": "OpenAI executives have discussed making its IPO filing public as early as late February - The Information",
+    "published": "2026-12-16T11:49:08.99",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897225/OpenAI-executives-have-discussed-making-its-IPO-filing-public-as-early-as-late-February---The-Information.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671945-05:00"
+  },
+  {
+    "NewsID": 9897224,
+    "title": "OpenAI executives discussed springtime IPO - The Information.",
+    "published": "2026-12-16T11:48:03.35",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897224/OpenAI-executives-discussed-springtime-IPO---The-Information.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T12:00:02.671957-05:00"
+  },
+  {
+    "NewsID": 9897180,
+    "title": "Google to let parents limit AI in search via Family Link $GOOGL",
+    "published": "2026-12-16T11:21:40.527",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897180/Google-to-let-parents-limit-AI-in-search-via-Family-Link-GOOGL.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:30:01.912718-05:00"
+  },
+  {
+    "NewsID": 9897179,
+    "title": "Goldman, Apollo weigh $17 billion chip debt deal for Anthropic. $GS $ANT",
+    "published": "2026-12-16T11:20:37.247",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897179/Goldman-Apollo-weigh-17-billion-chip-debt-deal-for-Anthropic-GS-ANT.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:30:01.912768-05:00"
+  },
+  {
+    "NewsID": 9897178,
+    "title": "Iran's President: We are at economic war with the US and EU - Tasnim\n",
+    "published": "2026-12-16T11:18:46.77",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897178/Irans-President-We-are-at-economic-war-with-the-US-and-EU---Tasnim.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:30:01.912790-05:00"
+  },
+  {
+    "NewsID": 9897160,
+    "title": "Iran's President: Working to open trade routes via neighbors; 75%-80% of the country's trade was by sea\n",
+    "published": "2026-12-16T11:16:38.137",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897160/Irans-President-Working-to-open-trade-routes-via-neighbors-75-80-of-the-countrys-trade-was-by-sea.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:30:01.912810-05:00"
+  },
+  {
+    "NewsID": 9897155,
+    "title": "The Trump administration has started tracking how AI is changing US jobs to try to address fears - AP",
+    "published": "2026-12-16T11:14:24.53",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897155/The-Trump-administration-has-started-tracking-how-AI-is-changing-US-jobs-to-try-to-address-fears---AP.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:15:02.160519-05:00"
+  },
+  {
+    "NewsID": 9897154,
+    "title": "The labor department to work with firms including Anthropic and Nvidia - AP $NVDA $ANT",
+    "published": "2026-12-16T11:09:35.883",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897154/The-labor-department-to-work-with-firms-including-Anthropic-and-Nvidia---AP-NVDA-ANT.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:15:02.160571-05:00"
+  },
+  {
+    "NewsID": 9897153,
+    "title": "US launches initiative to monitor how AI is shaping the economy; initial analysis from new 'SI Workforce Hub' shows AI transforming jobs instead of eliminating them - AP.\n",
+    "published": "2026-12-16T11:06:12.497",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897153/US-launches-initiative-to-monitor-how-AI-is-shaping-the-economy-initial-analysis-from-new-SI-Workforce-Hub-shows-AI-transforming-jobs-instead-of-eliminating-them---AP.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:15:02.160595-05:00"
+  },
+  {
+    "NewsID": 9897152,
+    "title": "Google: Gemini Titan priced at $6 per mln input tokens, $30 per mln output tokens - Blog $GOOGL",
+    "published": "2026-12-16T11:03:28.49",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897152/Google-Gemini-Titan-priced-at-6-per-mln-input-tokens-30-per-mln-output-tokens---Blog-GOOGL.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:15:02.160617-05:00"
+  },
+  {
+    "NewsID": 9897141,
+    "title": "French Economy to grow 0.3% in 4Q/2026 - INSEE ",
+    "published": "2026-12-16T11:02:11.897",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897141/French-Economy-to-grow-03-in-4Q2026---INSEE-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:15:02.160637-05:00"
+  },
+  {
+    "NewsID": 9897140,
+    "title": "Google: Introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. $GOOGL",
+    "published": "2026-12-16T11:01:55.43",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897140/Google-Introducing-Gemini-Titanium-our-frontier-cybersecurity-model-with-state-of-the-art-performance-for-cyber-defense-GOOGL.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:15:02.160658-05:00"
+  },
+  {
+    "NewsID": 9897139,
+    "title": "French unemployment to rise to 8.5% by mid 2027 - INSEE ",
+    "published": "2026-12-16T11:01:39.143",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897139/French-unemployment-to-rise-to-85-by-mid-2027---INSEE-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:15:02.160678-05:00"
+  },
+  {
+    "NewsID": 9897137,
+    "title": "French economy to grow 0.1% each in Q1 and Q2 2027 - INSEE\n",
+    "published": "2026-12-16T11:00:41.773",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897137/French-economy-to-grow-01-each-in-Q1-and-Q2-2027---INSEE.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:15:02.160698-05:00"
+  },
+  {
+    "NewsID": 9897132,
+    "title": "Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT",
+    "published": "2026-12-16T10:57:21.58",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897132/Texas-approves-Chevron-power-plant-permit-for-data-center-plant-would-power-Microsoft-data-center-CVX-MSFT.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:00:01.947805-05:00"
+  },
+  {
+    "NewsID": 9897131,
+    "title": "Arm: Working with partners to bring the model hardware standard to more devices & developer tools as we prepare to open source it",
+    "published": "2026-12-16T10:56:04.08",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897131/Arm-Working-with-partners-to-bring-the-model-hardware-standard-to-more-devices--developer-tools-as-we-prepare-to-open-source-it.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:00:01.947842-05:00"
+  },
+  {
+    "NewsID": 9897130,
+    "title": "Arm Holdings: Arm and Anthropic join forces to connect AI agents to the physical world; extend MHS pact to robotics, industry automation. $ANT\n\n",
+    "published": "2026-12-16T10:52:07.79",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897130/Arm-Holdings-Arm-and-Anthropic-join-forces-to-connect-AI-agents-to-the-physical-world-extend-MHS-pact-to-robotics-industry-automation-ANT.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:00:01.947856-05:00"
+  },
+  {
+    "NewsID": 9897114,
+    "title": "Oil and natural gas production rose at faster pace in Q4; oil and gas activity in Texas, Louisiana and New Mexico grew at slower pace - Dallas Fed Survey.",
+    "published": "2026-12-16T10:46:38.963",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897114/Oil-and-natural-gas-production-rose-at-faster-pace-in-Q4-oil-and-gas-activity-in-Texas-Louisiana-and-New-Mexico-grew-at-slower-pace---Dallas-Fed-Survey.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T11:00:01.947868-05:00"
+  },
+  {
+    "NewsID": 9897110,
+    "title": "Google to let schools opt out of AI Mode and pay $1 billion to settle FTC claims over AI and children's data - FTC Official $GOOGL\n",
+    "published": "2026-12-16T10:40:04.71",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897110/Google-to-let-schools-opt-out-of-AI-Mode-and-pay-1-billion-to-settle-FTC-claims-over-AI-and-childrens-data---FTC-Official-GOOGL.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:45:02.227587-05:00"
+  },
+  {
+    "NewsID": 9897109,
+    "title": "UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in UAE.",
+    "published": "2026-12-16T10:35:49.783",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897109/UKMTO-Received-multiple-reports-from-verified-sources-of-an-incident-within-the-Fujairah-anchorage-in-UAE.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:45:02.227638-05:00"
+  },
+  {
+    "NewsID": 9897090,
+    "title": "Weekly EIA Crude Oil Inventories Report ",
+    "published": "2026-12-16T10:31:18.75",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897090/Weekly-EIA-Crude-Oil-Inventories-Report-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:45:02.227663-05:00"
+  },
+  {
+    "NewsID": 9897084,
+    "title": "EIA Crude Cushing Inventories  Actual -0.257M (Forecast -, Previous -0.530M)",
+    "published": "2026-12-16T10:30:22.277",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897084/EIA-Crude-Cushing-Inventories--Actual--0257M-Forecast---Previous--0530M.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:45:02.227684-05:00"
+  },
+  {
+    "NewsID": 9897083,
+    "title": "EIA Distillate Inventories Actual 0.637M (Forecast 1.8M, Previous 5.890M)",
+    "published": "2026-12-16T10:30:01.943",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897083/EIA-Distillate-Inventories-Actual-0637M-Forecast-18M-Previous-5890M.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:45:02.227704-05:00"
+  },
+  {
+    "NewsID": 9897082,
+    "title": "EIA Gasoline Inventories Actual 3.109M (Forecast 2.8M, Previous 4.420M)",
+    "published": "2026-12-16T10:30:01.837",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897082/EIA-Gasoline-Inventories-Actual-3109M-Forecast-28M-Previous-4420M.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:45:02.227724-05:00"
+  },
+  {
+    "NewsID": 9897081,
+    "title": "EIA Crude Oil Inventories Actual -2.074M (Forecast 2.17M, Previous 2.360M)",
+    "published": "2026-12-16T10:30:01.733",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897081/EIA-Crude-Oil-Inventories-Actual--2074M-Forecast-217M-Previous-2360M.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:45:02.227745-05:00"
+  },
+  {
+    "NewsID": 9897080,
+    "title": "Tesla seeks driverless vehicle testing permit in California; application under review - California DMV. $TSLA",
+    "published": "2026-12-16T10:29:27.733",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897080/Tesla-seeks-driverless-vehicle-testing-permit-in-California-application-under-review---California-DMV-TSLA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:30:02.379183-05:00"
+  },
+  {
+    "NewsID": 9897079,
+    "title": "Samsung's new Texas fabs will make advanced chips at the 2-nanometer node or better - CNBC.",
+    "published": "2026-12-16T10:24:31.297",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897079/Samsungs-new-Texas-fabs-will-make-advanced-chips-at-the-2-nanometer-node-or-better---CNBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:30:02.379235-05:00"
+  },
+  {
+    "NewsID": 9897078,
+    "title": "Senator Warren: Nvidia chips potentially went to Chinese military $NVDA",
+    "published": "2026-12-16T10:21:56.973",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897078/Senator-Warren-Nvidia-chips-potentially-went-to-Chinese-military-NVDA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:30:02.379259-05:00"
+  },
+  {
+    "NewsID": 9897077,
+    "title": "German, French industry groups call for united European response to stop US MATCH Act - Joint Statement.",
+    "published": "2026-12-16T10:21:37.387",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897077/German-French-industry-groups-call-for-united-European-response-to-stop-US-MATCH-Act---Joint-Statement.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:30:02.379279-05:00"
+  },
+  {
+    "NewsID": 9897076,
+    "title": "Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA",
+    "published": "2026-12-16T10:20:38.22",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897076/Senator-Warren-Lutnick-to-be-asked-about-China-getting-Nvidia-chips-NVDA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:30:02.379300-05:00"
+  },
+  {
+    "NewsID": 9897075,
+    "title": "Samsung ups Texas investment to $133b; to build three more chip fabs in Texas - CNBC\n",
+    "published": "2026-12-16T10:19:54.127",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897075/Samsung-ups-Texas-investment-to-133b-to-build-three-more-chip-fabs-in-Texas---CNBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:30:02.379320-05:00"
+  },
+  {
+    "NewsID": 9897074,
+    "title": "Crypto Fear and Greed Index: 6/100 = Extreme Fear",
+    "published": "2026-12-16T10:18:27.09",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897074/Crypto-Fear-and-Greed-Index-6100--Extreme-Fear.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:30:02.379340-05:00"
+  },
+  {
+    "NewsID": 9897073,
+    "title": "Fear and Greed Index: 21/100 = Extreme Fear",
+    "published": "2026-12-16T10:17:54.797",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897073/Fear-and-Greed-Index-21100--Extreme-Fear.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:30:02.379360-05:00"
+  },
+  {
+    "NewsID": 9897049,
+    "title": "Saudi oil loadings rise despite ship-attack surge, images show\n",
+    "published": "2026-12-16T10:14:11.38",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897049/Saudi-oil-loadings-rise-despite-ship-attack-surge-images-show.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573523-05:00"
+  },
+  {
+    "NewsID": 9897048,
+    "title": "China's Wang Yi: China views Europe as a partner, not a rival",
+    "published": "2026-12-16T10:09:40.98",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897048/Chinas-Wang-Yi-China-views-Europe-as-a-partner-not-a-rival.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573575-05:00"
+  },
+  {
+    "NewsID": 9897047,
+    "title": "China's Wang Yi: China seeks coordination, not major-power rule.",
+    "published": "2026-12-16T10:07:08.33",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897047/Chinas-Wang-Yi-China-seeks-coordination-not-major-power-rule.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573600-05:00"
+  },
+  {
+    "NewsID": 9897046,
+    "title": "China's Wang Yi: Xi's G20 trip strengthens global ties - Xinhua",
+    "published": "2026-12-16T10:06:48.303",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897046/Chinas-Wang-Yi-Xis-G20-trip-strengthens-global-ties---Xinhua.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573621-05:00"
+  },
+  {
+    "NewsID": 9897045,
+    "title": "China's Wang Yi: Xi and Trump agree to expand list of cooperation.",
+    "published": "2026-12-16T10:06:22.417",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897045/Chinas-Wang-Yi-Xi-and-Trump-agree-to-expand-list-of-cooperation.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573642-05:00"
+  },
+  {
+    "NewsID": 9897044,
+    "title": "China's Wang Yi: Xi and Trump agree to keep dialogue on trade\n",
+    "published": "2026-12-16T10:05:42.13",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897044/Chinas-Wang-Yi-Xi-and-Trump-agree-to-keep-dialogue-on-trade.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573662-05:00"
+  },
+  {
+    "NewsID": 9897043,
+    "title": "US Business Inventories October Report",
+    "published": "2026-12-16T10:05:32.35",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897043/US-Business-Inventories-October-Report.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573683-05:00"
+  },
+  {
+    "NewsID": 9897042,
+    "title": "US NAHB Housing Market Index December Report",
+    "published": "2026-12-16T10:05:16.28",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897042/US-NAHB-Housing-Market-Index-December-Report.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573703-05:00"
+  },
+  {
+    "NewsID": 9897041,
+    "title": "OpenAI faces resistance from some banks on an expanded credit line; some banks are wary about exposure to AI firms with a long path to profit - Sources.",
+    "published": "2026-12-16T10:04:53.79",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897041/OpenAI-faces-resistance-from-some-banks-on-an-expanded-credit-line-some-banks-are-wary-about-exposure-to-AI-firms-with-a-long-path-to-profit---Sources.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573723-05:00"
+  },
+  {
+    "NewsID": 9897022,
+    "title": "China's President Xi concludes G20 trip, leaves Miami for Beijing - CCTV.",
+    "published": "2026-12-16T10:01:38.673",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897022/Chinas-President-Xi-concludes-G20-trip-leaves-Miami-for-Beijing---CCTV.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573744-05:00"
+  },
+  {
+    "NewsID": 9897021,
+    "title": "Bechtel to complete Intel's Arizona chipmaking facility. $INTC",
+    "published": "2026-12-16T10:00:43.007",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897021/Bechtel-to-complete-Intels-Arizona-chipmaking-facility-INTC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573765-05:00"
+  },
+  {
+    "NewsID": 9897013,
+    "title": "US Business Inventories MoM Actual 0.7% (Forecast 0.7%, Previous 0.5%)",
+    "published": "2026-12-16T10:00:01.203",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897013/US-Business-Inventories-MoM-Actual-07-Forecast-07-Previous-05.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573785-05:00"
+  },
+  {
+    "NewsID": 9897012,
+    "title": "US NAHB Housing Market Index Actual 24 (Forecast 25, Previous 25)",
+    "published": "2026-12-16T10:00:00.22",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9897012/US-NAHB-Housing-Market-Index-Actual-24-Forecast-25-Previous-25.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:15:02.573806-05:00"
+  },
+  {
+    "NewsID": 9897010,
+    "title": "Fed's Bowman: Important to adjust policy gradually when we do",
+    "published": "2026-12-16T09:57:25.39",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897010/Feds-Bowman-Important-to-adjust-policy-gradually-when-we-do.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:00:02.430437-05:00"
+  },
+  {
+    "NewsID": 9897009,
+    "title": "Fed's Bowman: We don't have the ability to collect all data on AI debt",
+    "published": "2026-12-16T09:55:43.557",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897009/Feds-Bowman-We-dont-have-the-ability-to-collect-all-data-on-AI-debt.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:00:02.430501-05:00"
+  },
+  {
+    "NewsID": 9897004,
+    "title": "US S&P Flash December Report ",
+    "published": "2026-12-16T09:47:26.71",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897004/US-SP-Flash-December-Report-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:00:02.430528-05:00"
+  },
+  {
+    "NewsID": 9897002,
+    "title": "OPEC's Group's Secretary-General: Iraq isn’t leaving OPEC",
+    "published": "2026-12-16T09:45:23.407",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9897002/OPECs-Groups-Secretary-General-Iraq-isnt-leaving-OPEC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:00:02.430549-05:00"
+  },
+  {
+    "NewsID": 9896997,
+    "title": "US S&P Manufacturing PMI Flash Actual 52.2 (Forecast 54, Previous 53.8)",
+    "published": "2026-12-16T09:45:00.347",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896997/US-SP-Manufacturing-PMI-Flash-Actual-522-Forecast-54-Previous-538.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:00:02.430570-05:00"
+  },
+  {
+    "NewsID": 9896996,
+    "title": "US S&P Composite PMI Flash  Actual 51.3 (Forecast 54.2, Previous 53.7)",
+    "published": "2026-12-16T09:45:00.277",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896996/US-SP-Composite-PMI-Flash--Actual-513-Forecast-542-Previous-537.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:00:02.430589-05:00"
+  },
+  {
+    "NewsID": 9896995,
+    "title": "US S&P Services PMI Flash Actual 51.7 (Forecast 54.4, Previous 53.8)",
+    "published": "2026-12-16T09:45:00.237",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896995/US-SP-Services-PMI-Flash-Actual-517-Forecast-544-Previous-538.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T10:00:02.430609-05:00"
+  },
+  {
+    "NewsID": 9896994,
+    "title": "Fed's Bowman: Expect to see inflation relax as energy prices ebb",
+    "published": "2026-12-16T09:44:51.517",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896994/Feds-Bowman-Expect-to-see-inflation-relax-as-energy-prices-ebb.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.534954-05:00"
+  },
+  {
+    "NewsID": 9896993,
+    "title": "The UAE exit doesn’t make a big difference to OPEC - Secretary General.",
+    "published": "2026-12-16T09:43:19.077",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896993/The-UAE-exit-doesnt-make-a-big-difference-to-OPEC---Secretary-General.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535007-05:00"
+  },
+  {
+    "NewsID": 9896992,
+    "title": "OPEC Chief: There is “absolutely not’ any oil surplus expected.",
+    "published": "2026-12-16T09:39:37.003",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896992/OPEC-Chief-There-is-absolutely-not-any-oil-surplus-expected.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535031-05:00"
+  },
+  {
+    "NewsID": 9896991,
+    "title": "Fed's Bowman: There is no dynamism in the job market.",
+    "published": "2026-12-16T09:38:46.773",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896991/Feds-Bowman-There-is-no-dynamism-in-the-job-market.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535069-05:00"
+  },
+  {
+    "NewsID": 9896990,
+    "title": "Fed's Bowman: Fed rate hikes are tightening financial conditions.",
+    "published": "2026-12-16T09:37:28.217",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896990/Feds-Bowman-Fed-rate-hikes-are-tightening-financial-conditions.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535091-05:00"
+  },
+  {
+    "NewsID": 9896989,
+    "title": "Fed's Bowman: Shouldn't use rates to affect a particular sector",
+    "published": "2026-12-16T09:35:54.303",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896989/Feds-Bowman-Shouldnt-use-rates-to-affect-a-particular-sector.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535111-05:00"
+  },
+  {
+    "NewsID": 9896988,
+    "title": "Fed's Bowman: Impact of rates on AI build-out an open question",
+    "published": "2026-12-16T09:35:38.62",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896988/Feds-Bowman-Impact-of-rates-on-AI-build-out-an-open-question.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535132-05:00"
+  },
+  {
+    "NewsID": 9896987,
+    "title": "Fed's Bowman: I wouldn't object to altering or getting rid of dots.",
+    "published": "2026-12-16T09:33:19.077",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896987/Feds-Bowman-I-wouldnt-object-to-altering-or-getting-rid-of-dots.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535152-05:00"
+  },
+  {
+    "NewsID": 9896984,
+    "title": "Fed's Bowman: Fed rate projections are a distraction.",
+    "published": "2026-12-16T09:32:39.527",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896984/Feds-Bowman-Fed-rate-projections-are-a-distraction.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535172-05:00"
+  },
+  {
+    "NewsID": 9896971,
+    "title": "Fed's Bowman: Fed is working hard to ensure its systems are robust for cybersecurity risks\n",
+    "published": "2026-12-16T09:30:37.273",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896971/Feds-Bowman-Fed-is-working-hard-to-ensure-its-systems-are-robust-for-cybersecurity-risks.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535192-05:00"
+  },
+  {
+    "NewsID": 9896970,
+    "title": "MOO Imbalance",
+    "published": "2026-12-16T09:30:35.853",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896970/MOO-Imbalance.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:45:02.535212-05:00"
+  },
+  {
+    "NewsID": 9896963,
+    "title": "Fed's Bowman: Conditions could change materially to the upside or downside in 2027; the Fed must be responsive \n",
+    "published": "2026-12-16T09:27:44.77",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896963/Feds-Bowman-Conditions-could-change-materially-to-the-upside-or-downside-in-2027-the-Fed-must-be-responsive-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.823891-05:00"
+  },
+  {
+    "NewsID": 9896962,
+    "title": "Fed's Bowman: Inflation is too high and price pressures are well above target.",
+    "published": "2026-12-16T09:25:41.213",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896962/Feds-Bowman-Inflation-is-too-high-and-price-pressures-are-well-above-target.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.823944-05:00"
+  },
+  {
+    "NewsID": 9896961,
+    "title": "Fed's Bowman: I won't reveal if the outlier 2027 rate projection was hers.",
+    "published": "2026-12-16T09:25:30.36",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896961/Feds-Bowman-I-wont-reveal-if-the-outlier-2027-rate-projection-was-hers.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.823968-05:00"
+  },
+  {
+    "NewsID": 9896960,
+    "title": "Fed's Bowman: It's important to see how financial conditions react to past hikes before making the next move.",
+    "published": "2026-12-16T09:25:13.96",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896960/Feds-Bowman-Its-important-to-see-how-financial-conditions-react-to-past-hikes-before-making-the-next-move.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.823989-05:00"
+  },
+  {
+    "NewsID": 9896959,
+    "title": "Fed's Bowman: Conditions could change to the upside or downside in 2027\n",
+    "published": "2026-12-16T09:24:58.393",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896959/Feds-Bowman-Conditions-could-change-to-the-upside-or-downside-in-2027.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824010-05:00"
+  },
+  {
+    "NewsID": 9896958,
+    "title": "Fed's Bowman: I supported last week's rate hike.",
+    "published": "2026-12-16T09:24:43.657",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896958/Feds-Bowman-I-supported-last-weeks-rate-hike.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824030-05:00"
+  },
+  {
+    "NewsID": 9896957,
+    "title": "Fed's Bowman: Important to give energy markets time to adjust.\n",
+    "published": "2026-12-16T09:23:23.177",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896957/Feds-Bowman-Important-to-give-energy-markets-time-to-adjust.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824081-05:00"
+  },
+  {
+    "NewsID": 9896956,
+    "title": "Fed's Bowman: Important to watch conditions before hiking again\n",
+    "published": "2026-12-16T09:22:51.71",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896956/Feds-Bowman-Important-to-watch-conditions-before-hiking-again.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824108-05:00"
+  },
+  {
+    "NewsID": 9896955,
+    "title": "French PM survives all of Wednesday's censure votes on budget \n",
+    "published": "2026-12-16T09:20:17.37",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896955/French-PM-survives-all-of-Wednesdays-censure-votes-on-budget-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824128-05:00"
+  },
+  {
+    "NewsID": 9896954,
+    "title": "Micron and Apple Expand US-Made Memory Partnership, include $8.5B Commitments $AAPL $MU",
+    "published": "2026-12-16T09:19:15.35",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896954/Micron-and-Apple-Expand-US-Made-Memory-Partnership-include-85B-Commitments-AAPL-MU.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824148-05:00"
+  },
+  {
+    "NewsID": 9896953,
+    "title": "Micron and Apple: 5G modem solution production seen beginning 2028 $AAPL",
+    "published": "2026-12-16T09:18:24.46",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896953/Micron-and-Apple-5G-modem-solution-production-seen-beginning-2028-AAPL.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824168-05:00"
+  },
+  {
+    "NewsID": 9896951,
+    "title": "US Industrial Production November Report ",
+    "published": "2026-12-16T09:17:41.477",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896951/US-Industrial-Production-November-Report-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824188-05:00"
+  },
+  {
+    "NewsID": 9896935,
+    "title": "US Industrial Production YoY Actual 1.8% (Forecast -, Previous 1.70%)",
+    "published": "2026-12-16T09:17:18.957",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896935/US-Industrial-Production-YoY-Actual-18-Forecast---Previous-170.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824208-05:00"
+  },
+  {
+    "NewsID": 9896934,
+    "title": "Micron to Produce First US LPDDR5X, Invest $1B+ in Manassas From 2028 - Apple $AAPL $MU",
+    "published": "2026-12-16T09:16:21.347",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896934/Micron-to-Produce-First-US-LPDDR5X-Invest-1B-in-Manassas-From-2028---Apple-AAPL-MU.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824228-05:00"
+  },
+  {
+    "NewsID": 9896932,
+    "title": "Micron and Apple expand partnership with American-made memory $AAPL \n",
+    "published": "2026-12-16T09:15:49.183",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896932/Micron-and-Apple-expand-partnership-with-American-made-memory-AAPL-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824248-05:00"
+  },
+  {
+    "NewsID": 9896927,
+    "title": "US Industrial Production MoM Actual -0.1% (Forecast 0.1%, Previous -0.4%)",
+    "published": "2026-12-16T09:15:18.253",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9896927/US-Industrial-Production-MoM-Actual--01-Forecast-01-Previous--04.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824269-05:00"
+  },
+  {
+    "NewsID": 9896926,
+    "title": "US Manufacturing Output MoM Actual -0.2% (Forecast 0.1%, Previous 0.3%)",
+    "published": "2026-12-16T09:15:18.193",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896926/US-Manufacturing-Output-MoM-Actual--02-Forecast-01-Previous-03.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824289-05:00"
+  },
+  {
+    "NewsID": 9896925,
+    "title": "US Capacity Utilization Actual 76.7% (Forecast 76.8%, Previous 76.4%)",
+    "published": "2026-12-16T09:15:18.047",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896925/US-Capacity-Utilization-Actual-767-Forecast-768-Previous-764.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:30:01.824308-05:00"
+  },
+  {
+    "NewsID": 9896922,
+    "title": "Security researchers push back on AI labs' encryption limits",
+    "published": "2026-12-16T09:09:35.75",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896922/Security-researchers-push-back-on-AI-labs-encryption-limits.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105198-05:00"
+  },
+  {
+    "NewsID": 9896921,
+    "title": "US Commerce Secretary Lutnick held up model releases in November - The Information",
+    "published": "2026-12-16T09:08:41.03",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896921/US-Commerce-Secretary-Lutnick-held-up-model-releases-in-November---The-Information.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105261-05:00"
+  },
+  {
+    "NewsID": 9896920,
+    "title": "Fed's Bowman: Possible inflation pressures unwind quickly in 2027",
+    "published": "2026-12-16T09:06:33.717",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896920/Feds-Bowman-Possible-inflation-pressures-unwind-quickly-in-2027.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105289-05:00"
+  },
+  {
+    "NewsID": 9896919,
+    "title": "Fed's Bowman Speech",
+    "published": "2026-12-16T09:06:22.377",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896919/Feds-Bowman-Speech.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105310-05:00"
+  },
+  {
+    "NewsID": 9896918,
+    "title": "Fed's Bowman: Lowering inflation remains my top priority",
+    "published": "2026-12-16T09:06:10.81",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896918/Feds-Bowman-Lowering-inflation-remains-my-top-priority.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105330-05:00"
+  },
+  {
+    "NewsID": 9896917,
+    "title": "Fed's Bowman: Unemployment rate overstates health of labor market",
+    "published": "2026-12-16T09:05:54.053",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896917/Feds-Bowman-Unemployment-rate-overstates-health-of-labor-market.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105351-05:00"
+  },
+  {
+    "NewsID": 9896916,
+    "title": "Fed's Bowman: More restrictive policy could slow AI build-out",
+    "published": "2026-12-16T09:05:36.05",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896916/Feds-Bowman-More-restrictive-policy-could-slow-AI-build-out.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105371-05:00"
+  },
+  {
+    "NewsID": 9896915,
+    "title": "Fed's Bowman: Prepared to adjust views on appropriate policy path as conditions require",
+    "published": "2026-12-16T09:05:17.553",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896915/Feds-Bowman-Prepared-to-adjust-views-on-appropriate-policy-path-as-conditions-require.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105391-05:00"
+  },
+  {
+    "NewsID": 9896914,
+    "title": "Fed's Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions which will pose additional risk",
+    "published": "2026-12-16T09:05:03.517",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896914/Feds-Bowman-Data-center-investment-returns-seem-centered-on-a-few-large-firms-some-of-which-have-governance-questions-which-will-pose-additional-risk.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105412-05:00"
+  },
+  {
+    "NewsID": 9896913,
+    "title": "Fed's Bowman: Inflation pressures from tech buildout seem to persist despite early signs of slowing",
+    "published": "2026-12-16T09:04:49.82",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896913/Feds-Bowman-Inflation-pressures-from-tech-buildout-seem-to-persist-despite-early-signs-of-slowing.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105432-05:00"
+  },
+  {
+    "NewsID": 9896912,
+    "title": "Fed's Bowman: Data-center buildout likely affected by increased regulation, delays from public concern and local opposition\n",
+    "published": "2026-12-16T09:04:18.767",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896912/Feds-Bowman-Data-center-buildout-likely-affected-by-increased-regulation-delays-from-public-concern-and-local-opposition.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105452-05:00"
+  },
+  {
+    "NewsID": 9896911,
+    "title": "Fed's Bowman: Concerned about cyber risks from AI\n",
+    "published": "2026-12-16T09:04:04.353",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896911/Feds-Bowman-Concerned-about-cyber-risks-from-AI.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105472-05:00"
+  },
+  {
+    "NewsID": 9896910,
+    "title": "Fed's Bowman: Expect AI adoption to raise productivity, lower inflation pressures",
+    "published": "2026-12-16T09:03:42.603",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896910/Feds-Bowman-Expect-AI-adoption-to-raise-productivity-lower-inflation-pressures.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105492-05:00"
+  },
+  {
+    "NewsID": 9896909,
+    "title": "Adobe launches AI agent tools for brands in CX Enterprise. $ADBE",
+    "published": "2026-12-16T09:03:41.05",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896909/Adobe-launches-AI-agent-tools-for-brands-in-CX-Enterprise-ADBE.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105512-05:00"
+  },
+  {
+    "NewsID": 9896908,
+    "title": "Fed's Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk; see risks to financial stability from AI financing\n",
+    "published": "2026-12-16T09:03:12.933",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896908/Feds-Bowman-Complex-and-circular-financing-of-data-center-buildout-makes-it-harder-to-assess-risk-see-risks-to-financial-stability-from-AI-financing.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105533-05:00"
+  },
+  {
+    "NewsID": 9896907,
+    "title": "Apple: Apple Home collection available starting today. $AAPL",
+    "published": "2026-12-16T09:03:12.087",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896907/Apple-Apple-Home-collection-available-starting-today-AAPL.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105553-05:00"
+  },
+  {
+    "NewsID": 9896906,
+    "title": "Lutnick held up release of recent OpenAI models - The Information.",
+    "published": "2026-12-16T09:02:52.99",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896906/Lutnick-held-up-release-of-recent-OpenAI-models---The-Information.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105573-05:00"
+  },
+  {
+    "NewsID": 9896905,
+    "title": "Fed's Bowman: Expects SI adoption to raise productivity, lower inflation pressures",
+    "published": "2026-12-16T09:02:47.177",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896905/Feds-Bowman-Expects-SI-adoption-to-raise-productivity-lower-inflation-pressures.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105593-05:00"
+  },
+  {
+    "NewsID": 9896893,
+    "title": "Fed's Bowman: See conditions in energy markets, durability of the buildout momentum as particularly important",
+    "published": "2026-12-16T09:01:57.393",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896893/Feds-Bowman-See-conditions-in-energy-markets-durability-of-the-buildout-momentum-as-particularly-important.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105613-05:00"
+  },
+  {
+    "NewsID": 9896892,
+    "title": "Fed's Bowman: Complex and circular financing of data-center buildout makes it harder to assess risk",
+    "published": "2026-12-16T09:01:33.597",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896892/Feds-Bowman-Complex-and-circular-financing-of-data-center-buildout-makes-it-harder-to-assess-risk.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:15:02.105633-05:00"
+  },
+  {
+    "NewsID": 9896869,
+    "title": "French Premier survives 3rd of Wednesday's four censure votes\n",
+    "published": "2026-12-16T08:56:12.75",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896869/French-Premier-survives-3rd-of-Wednesdays-four-censure-votes.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:00:01.914584-05:00"
+  },
+  {
+    "NewsID": 9896868,
+    "title": "US Commerce Secretary Lutnick asks for retraction of report on Samsung Electronics",
+    "published": "2026-12-16T08:52:12.613",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896868/US-Commerce-Secretary-Lutnick-asks-for-retraction-of-report-on-Samsung-Electronics.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:00:01.914623-05:00"
+  },
+  {
+    "NewsID": 9896867,
+    "title": "Iraqi government says attacks on tankers are an attempt to disrupt oil exports",
+    "published": "2026-12-16T08:50:11.26",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896867/Iraqi-government-says-attacks-on-tankers-are-an-attempt-to-disrupt-oil-exports.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:00:01.914636-05:00"
+  },
+  {
+    "NewsID": 9896866,
+    "title": "Iraqi Government: Unidentified drones targeted tankers contracted by state oil marketer SOMO, including one carrying Iraqi crude\n",
+    "published": "2026-12-16T08:47:57.347",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896866/Iraqi-Government-Unidentified-drones-targeted-tankers-contracted-by-state-oil-marketer-SOMO-including-one-carrying-Iraqi-crude.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:00:01.914649-05:00"
+  },
+  {
+    "NewsID": 9896847,
+    "title": "US Treasury Secretary Bessent and UK's Chancellor Healey talk market implications of UK's 10-year vision",
+    "published": "2026-12-16T08:45:05.987",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896847/US-Treasury-Secretary-Bessent-and-UKs-Chancellor-Healey-talk-market-implications-of-UKs-10-year-vision.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T09:00:01.914661-05:00"
+  },
+  {
+    "NewsID": 9896846,
+    "title": "US Treasury Secretary Bessent met UK's Healey on shared economic priorities; discussed European bond market developments\n",
+    "published": "2026-12-16T08:41:43.733",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896846/US-Treasury-Secretary-Bessent-met-UKs-Healey-on-shared-economic-priorities-discussed-European-bond-market-developments.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:45:02.196841-05:00"
+  },
+  {
+    "NewsID": 9896845,
+    "title": "US Treasury Secretary Bessent met UK's Healey on shared economic priorities\n",
+    "published": "2026-12-16T08:40:46.03",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896845/US-Treasury-Secretary-Bessent-met-UKs-Healey-on-shared-economic-priorities.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:45:02.196893-05:00"
+  },
+  {
+    "NewsID": 9896844,
+    "title": "Meta's Andy Stone on data centers: Before the end of the year we've now met '26 capacity and are already building '27 capacity $META \n",
+    "published": "2026-12-16T08:36:09.34",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896844/Metas-Andy-Stone-on-data-centers-Before-the-end-of-the-year-weve-now-met-26-capacity-and-are-already-building-27-capacity-META-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:45:02.196917-05:00"
+  },
+  {
+    "NewsID": 9896823,
+    "title": "US Retail Sales November Report ",
+    "published": "2026-12-16T08:31:37.513",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896823/US-Retail-Sales-November-Report-.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:45:02.196938-05:00"
+  },
+  {
+    "NewsID": 9896822,
+    "title": "US Retail Sales YoY Actual 6.2% (Forecast -, Previous 6.82%)",
+    "published": "2026-12-16T08:30:57.49",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896822/US-Retail-Sales-YoY-Actual-62-Forecast---Previous-682.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:45:02.196958-05:00"
+  },
+  {
+    "NewsID": 9896820,
+    "title": "US Core Retail Sales MoM Actual 0% (Forecast -0.1%, Previous 0.6%)",
+    "published": "2026-12-16T08:30:01.893",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896820/US-Core-Retail-Sales-MoM-Actual-0-Forecast--01-Previous-06.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:45:02.196978-05:00"
+  },
+  {
+    "NewsID": 9896819,
+    "title": "US Retail Sales MoM Actual 0% (Forecast 0%, Previous 0.2%)",
+    "published": "2026-12-16T08:30:00.893",
+    "level": "active",
+    "link": "https://www.financialjuice.com/News/9896819/US-Retail-Sales-MoM-Actual-0-Forecast-0-Previous-02.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:45:02.196998-05:00"
+  },
+  {
+    "NewsID": 9896818,
+    "title": "Instagram and Facebook add new safety features for teens - ABC News $META",
+    "published": "2026-12-16T08:25:07.16",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896818/Instagram-and-Facebook-add-new-safety-features-for-teens---ABC-News-META.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:30:02.345082-05:00"
+  },
+  {
+    "NewsID": 9896817,
+    "title": "Chevron and Iraq sign term sheets for West Qurna 2 and Nasiriyah; West Qurna term sheet seeks to boost output to 800k b/d $CVX\n",
+    "published": "2026-12-16T08:24:00.6",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896817/Chevron-and-Iraq-sign-term-sheets-for-West-Qurna-2-and-Nasiriyah-West-Qurna-term-sheet-seeks-to-boost-output-to-800k-bd-CVX.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:30:02.345156-05:00"
+  },
+  {
+    "NewsID": 9896816,
+    "title": "Iraq term sheet with Exxon seeks to boost Majnoon to 970k b/d $XOM\n",
+    "published": "2026-12-16T08:23:09.313",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896816/Iraq-term-sheet-with-Exxon-seeks-to-boost-Majnoon-to-970k-bd-XOM.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:30:02.345182-05:00"
+  },
+  {
+    "NewsID": 9896815,
+    "title": "US Treasury Secretary Bessent raised concerns over digital services tax with France’s President Macron\n",
+    "published": "2026-12-16T08:19:47.817",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896815/US-Treasury-Secretary-Bessent-raised-concerns-over-digital-services-tax-with-Frances-President-Macron.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:30:02.345203-05:00"
+  },
+  {
+    "NewsID": 9896792,
+    "title": "Brazil's Lula considering restricting rare earth exports to US tech in retaliation to Trump's tariffs - CNN Brasil",
+    "published": "2026-12-16T08:15:10.703",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896792/Brazils-Lula-considering-restricting-rare-earth-exports-to-US-tech-in-retaliation-to-Trumps-tariffs---CNN-Brasil.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:30:02.345223-05:00"
+  },
+  {
+    "NewsID": 9896791,
+    "title": "Salesforce expands Marketing Cloud with AI agents $CRM",
+    "published": "2026-12-16T08:12:53.907",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896791/Salesforce-expands-Marketing-Cloud-with-AI-agents-CRM.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:15:02.619844-05:00"
+  },
+  {
+    "NewsID": 9896790,
+    "title": "Morning Juice - US Session Prep (16th December)",
+    "published": "2026-12-16T08:04:00.5",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896790/Morning-Juice---US-Session-Prep-16th-December.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:15:02.619888-05:00"
+  },
+  {
+    "NewsID": 9896783,
+    "title": "Deloitte announces strategic relationship with AMD to accelerate enterprise AI with core-optimized infrastructure for the hybrid era $AMD\n",
+    "published": "2026-12-16T08:00:20.51",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896783/Deloitte-announces-strategic-relationship-with-AMD-to-accelerate-enterprise-AI-with-core-optimized-infrastructure-for-the-hybrid-era-AMD.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:15:02.619949-05:00"
+  },
+  {
+    "NewsID": 9896781,
+    "title": "Five US states sue OpenAI, Google, Meta and other US and Chinese AI firms over safety risks - Court Filing $GOOGL $META\n",
+    "published": "2026-12-16T08:01:41.117",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896781/Five-US-states-sue-OpenAI-Google-Meta-and-other-US-and-Chinese-AI-firms-over-safety-risks---Court-Filing-GOOGL-META.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:15:02.619917-05:00"
+  },
+  {
+    "NewsID": 9896780,
+    "title": "US states seek court order to halt development and release of high-risk AI systems without independent safety oversight - Filing\n",
+    "published": "2026-12-16T08:01:13.13",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896780/US-states-seek-court-order-to-halt-development-and-release-of-high-risk-AI-systems-without-independent-safety-oversight---Filing.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:15:02.619934-05:00"
+  },
+  {
+    "NewsID": 9896774,
+    "title": "Secured Overnight Financing Rate 4.20% Dec. 15 vs 4.14% Dec. 14\n",
+    "published": "2026-12-16T07:59:40.297",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896774/Secured-Overnight-Financing-Rate-420-Dec-15-vs-414-Dec-14.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:00:02.147831-05:00"
+  },
+  {
+    "NewsID": 9896773,
+    "title": "Rep. Landsman will introduce AI oversight bill - CNBC",
+    "published": "2026-12-16T07:52:46.663",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896773/Rep-Landsman-will-introduce-AI-oversight-bill---CNBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:00:02.147867-05:00"
+  },
+  {
+    "NewsID": 9896772,
+    "title": "AI oversight bill proposes an FDA-like agency for industry - CNBC",
+    "published": "2026-12-16T07:52:17.263",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896772/AI-oversight-bill-proposes-an-FDA-like-agency-for-industry---CNBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:00:02.147881-05:00"
+  },
+  {
+    "NewsID": 9896771,
+    "title": "UKMTO: It has received a report of an incident 96 NM east of Saudi Arabia's Ras Al Khafji.",
+    "published": "2026-12-16T07:49:03.95",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896771/UKMTO-It-has-received-a-report-of-an-incident-96-NM-east-of-Saudi-Arabias-Ras-Al-Khafji.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T08:00:02.147893-05:00"
+  },
+  {
+    "NewsID": 9896755,
+    "title": "Iraq: Two vessels got attacked by drones in its water - INA",
+    "published": "2026-12-16T07:41:32.983",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896755/Iraq-Two-vessels-got-attacked-by-drones-in-its-water---INA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T07:45:02.366548-05:00"
+  },
+  {
+    "NewsID": 9896754,
+    "title": "Sterling Hits 20-Month Low as BoE Hike Bets Waver - Europe Market Wrap",
+    "published": "2026-12-16T07:34:48.157",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896754/Sterling-Hits-20-Month-Low-as-BoE-Hike-Bets-Waver---Europe-Market-Wrap.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T07:45:02.366602-05:00"
+  },
+  {
+    "NewsID": 9896729,
+    "title": "Sen. Tillis: Lutnick has tried to implicate Bessent",
+    "published": "2026-12-16T07:22:20.807",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896729/Sen-Tillis-Lutnick-has-tried-to-implicate-Bessent.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T07:30:02.523478-05:00"
+  },
+  {
+    "NewsID": 9896728,
+    "title": "Sen. Tillis: The idea that Huang is irreplaceable is a problem for Nvidia",
+    "published": "2026-12-16T07:20:15.047",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896728/Sen-Tillis-The-idea-that-Huang-is-irreplaceable-is-a-problem-for-Nvidia.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T07:30:02.523530-05:00"
+  },
+  {
+    "NewsID": 9896696,
+    "title": "4 state sue OpenAI, Anthropic, Google to halt AI training - Axios",
+    "published": "2026-12-16T07:03:29.1",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896696/4-state-sue-OpenAI-Anthropic-Google-to-halt-AI-training---Axios.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T07:15:01.749897-05:00"
+  },
+  {
+    "NewsID": 9896682,
+    "title": "US MBA 30-Yr Mortgage Rate Actual 7.32% (Forecast -, Previous 7.35%)",
+    "published": "2026-12-16T07:00:07.313",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896682/US-MBA-30-Yr-Mortgage-Rate-Actual-732-Forecast---Previous-735.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T07:15:01.749959-05:00"
+  },
+  {
+    "NewsID": 9896681,
+    "title": "US MBA Mortgage Applications Actual -0.9% (Forecast -, Previous -0.8%)",
+    "published": "2026-12-16T07:00:00.327",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9896681/US-MBA-Mortgage-Applications-Actual--09-Forecast---Previous--08.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T07:15:01.749986-05:00"
+  },
+  {
+    "NewsID": 9896680,
+    "title": "Russia to expand port capacity for fuel imports by early 2027.",
+    "published": "2026-12-16T06:52:49.177",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896680/Russia-to-expand-port-capacity-for-fuel-imports-by-early-2027.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T07:00:01.911030-05:00"
+  },
+  {
+    "NewsID": 9896628,
+    "title": "Google: Google Cloud dedicated has entered its operational transition phase, initiating early-access operations ahead of general availability in 2027.",
+    "published": "2026-12-16T06:10:41.92",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896628/Google-Google-Cloud-dedicated-has-entered-its-operational-transition-phase-initiating-early-access-operations-ahead-of-general-availability-in-2027.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T06:15:02.575415-05:00"
+  },
+  {
+    "NewsID": 9896627,
+    "title": "Senate panel seeks intel on tech diversion to China; panel seeks nearly 7 years' worth of info - CBS",
+    "published": "2026-12-16T06:02:40.66",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9896627/Senate-panel-seeks-intel-on-tech-diversion-to-China-panel-seeks-nearly-7-years-worth-of-info---CBS.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-16T06:15:02.575467-05:00"
+  },
+  {
     "NewsID": 9896567,
     "title": "Eurozone Trade Balance Actual -21B (Forecast -, Previous -9B)",
     "published": "2026-12-16T05:06:40.32",
