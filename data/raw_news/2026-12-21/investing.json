@@ -250,5 +250,404 @@
     "published": "2026-12-21T05:24:13+00:00",
     "link": "https://www.investing.com/news/economy-news/japan-targets-over-150-trillion-yen-in-combined-budget-proposals-tbs-reports-5097467",
     "category_hint": "macro"
+  },
+  {
+    "title": "FMC completes sale of India business to Crystal Crop Protection",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:44:28+00:00",
+    "link": "https://www.investing.com/news/company-news/fmc-completes-sale-of-india-business-to-crystal-crop-protection-93CH-5098114",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Stocks post gains as investors weigh AI, inflation risks",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:42:21+00:00",
+    "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Needham names this medtech stock a top conviction pick for 2027",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:41:45+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/needham-names-this-medtech-stock-a-top-conviction-pick-for-2027-5098112",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:41:22+00:00",
+    "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Utility stocks NEE, SO and DUK: valuation risks and income appeal",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:39:57+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/utility-stocks-nee-so-and-duk-valuation-risks-and-income-appeal-93CH-5098110",
+    "category_hint": "markets"
+  },
+  {
+    "title": "BMY vs. MRK: Bristol-Myers edges out Merck on value and income",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:38:24+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/bmy-vs-mrk-bristolmyers-edges-out-merck-on-value-and-income-93CH-5098108",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Morgan Stanley names preferred European steel plays as January resets promise marg",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:37:42+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/morgan-stanley-names-preferred-european-steel-plays-as-january-resets-promise-marg-5098107",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Big Gold signs LOI to acquire Newfoundland gold property",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:36:35+00:00",
+    "link": "https://www.investing.com/news/company-news/big-gold-signs-loi-to-acquire-newfoundland-gold-property-93CH-5098104",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Cambria Gold names Nick Stoneberger as COO",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:36:27+00:00",
+    "link": "https://www.investing.com/news/company-news/cambria-gold-names-nick-stoneberger-as-coo-93CH-5098103",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Trane Technologies to buy Baltimore Aircoil for $6.75B",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:36:26+00:00",
+    "link": "https://www.investing.com/news/company-news/trane-technologies-to-buy-baltimore-aircoil-for-675b-93CH-5098102",
+    "category_hint": "markets"
+  },
+  {
+    "title": "What do newly announced tariffs mean for next year’s inflation outlook?",
+    "source": "Investinglive",
+    "published": "2026-12-21T12:26:38+00:00",
+    "link": "https://www.investing.com/news/economy-news/what-do-newly-announced-tariffs-mean-for-next-years-inflation-outlook-5098083",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Fate of Fed’s rate-projection chart uncertain as Warsh retools public communications",
+    "source": "Investinglive",
+    "published": "2026-12-21T11:42:41+00:00",
+    "link": "https://www.investing.com/news/economy-news/fate-of-feds-rateprojection-chart-uncertain-as-warsh-retools-public-communications-5097795",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Eurozone bond yields rise amid ECB rate hike bets, renewed risk appetite",
+    "source": "Investinglive",
+    "published": "2026-12-21T11:38:23+00:00",
+    "link": "https://www.investing.com/news/economy-news/eurozone-bond-yields-rise-amid-ecb-rate-hike-bets-renewed-risk-appetite-5097894",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Exclusive-US bank regulators shelve long-awaited liquidity rules, sources say",
+    "source": "Investinglive",
+    "published": "2026-12-21T11:20:29+00:00",
+    "link": "https://www.investing.com/news/economy-news/exclusiveus-bank-regulators-shelve-longawaited-liquidity-rules-sources-say-5097796",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Bank of Portugal raises 2026 growth forecast to 2.4%",
+    "source": "Investinglive",
+    "published": "2026-12-21T11:03:42+00:00",
+    "link": "https://www.investing.com/news/economy-news/bank-of-portugal-raises-2026-growth-forecast-to-24-93CH-5097773",
+    "category_hint": "macro"
+  },
+  {
+    "title": "EU clears €3 billion in French state aid for La Poste",
+    "source": "Investinglive",
+    "published": "2026-12-21T10:53:18+00:00",
+    "link": "https://www.investing.com/news/economy-news/eu-clears-3-billion-in-french-state-aid-for-la-poste-93CH-5097751",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Serbian police arrest ex-PM Vucevic on corruption charges",
+    "source": "Investinglive",
+    "published": "2026-12-21T10:46:24+00:00",
+    "link": "https://www.investing.com/news/economy-news/serbian-police-arrest-expm-vucevic-on-corruption-charges-93CH-5097746",
+    "category_hint": "macro"
+  },
+  {
+    "title": "22nd Century Group announces 1-for-10 reverse stock split to maintain Nasdaq listing",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:42:49+00:00",
+    "link": "https://www.investing.com/news/sec-filings/22nd-century-group-announces-1for10-reverse-stock-split-to-maintain-nasdaq-listing-93CH-5098645",
+    "category_hint": "markets"
+  },
+  {
+    "title": "AI poses harder-to-predict risks for insurers in 2027",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:42:23+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/ai-poses-hardertopredict-risks-for-insurers-in-2027-5097814",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:36:34+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Poland stocks higher at close of trade; WIG30 up 0.92%",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:35:04+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-092-5098642",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Nvidia’s troubles spur shareholder push for boardroom changes",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:30:37+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:30:25+00:00",
+    "link": "https://www.investing.com/news/commodities-news/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-5098631",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Trupanion stock hits 52-week high at 40.04 USD",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:30:21+00:00",
+    "link": "https://www.investing.com/news/company-news/trupanion-stock-hits-52week-high-at-4004-usd-93CH-5098640",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Denmark stocks lower at close of trade; OMX Copenhagen 20 down 0.25%",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:30:04+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-025-5098634",
+    "category_hint": "markets"
+  },
+  {
+    "title": "US House to vote on sweeping chips export-control legislation",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:24:21+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Viking Therapeutics plunges as AbbVie strikes obesity drug deal with Raynovent",
+    "source": "Investinglive",
+    "published": "2026-12-21T16:21:00+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/viking-therapeutics-plunges-as-abbvie-strikes-obesity-drug-deal-with-raynovent-5098633",
+    "category_hint": "markets"
+  },
+  {
+    "title": "US Senate confirms key Treasury Department officials",
+    "source": "Investinglive",
+    "published": "2026-12-21T15:41:31+00:00",
+    "link": "https://www.investing.com/news/economy-news/us-senate-confirms-key-treasury-department-officials-5098598",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Wall Street climbs as investors weigh AI, inflation risks",
+    "source": "Investinglive",
+    "published": "2026-12-21T15:31:09+00:00",
+    "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Dollar dips as improving risk appetite lifts stocks",
+    "source": "Investinglive",
+    "published": "2026-12-21T15:06:38+00:00",
+    "link": "https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Spain’s PP to lead both houses of parliament after agreement with far-right Vox",
+    "source": "Investinglive",
+    "published": "2026-12-21T14:49:31+00:00",
+    "link": "https://www.investing.com/news/economy-news/spains-pp-to-lead-both-houses-of-parliament-after-agreement-with-farright-vox-5098515",
+    "category_hint": "macro"
+  },
+  {
+    "title": "EU investigators to arrive in Serbia to probe deadly munitions factory blast",
+    "source": "Investinglive",
+    "published": "2026-12-21T13:48:21+00:00",
+    "link": "https://www.investing.com/news/economy-news/eu-investigators-to-arrive-in-serbia-to-probe-deadly-munitions-factory-blast-5097723",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Wells Fargo names its top picks in transportation for 2027",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:43:34+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/wells-fargo-names-its-top-picks-in-transportation-for-2027-5098812",
+    "category_hint": "markets"
+  },
+  {
+    "title": "South Korea’s Kakao Pay partners with Coinbase on won-backed stablecoin initiative",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:42:41+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/south-koreas-kakao-pay-partners-with-coinbase-on-wonbacked-stablecoin-initiative-5097453",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Musk’s donated SpaceX shares distributed to US kids via Trump Accounts",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:41:07+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/musks-donated-spacex-shares-distributed-to-us-kids-via-trump-accounts-5098810",
+    "category_hint": "markets"
+  },
+  {
+    "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:36:58+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform-5098775",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Merry but moderate: US consumers bring wellness mindset to holidays",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:36:41+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/merry-but-moderate-us-consumers-bring-wellness-mindset-to-holidays-5097791",
+    "category_hint": "markets"
+  },
+  {
+    "title": "AlTi Global shares jump on buyout talks report",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:33:31+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/alti-global-shares-jump-on-buyout-talks-report-5098808",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Why is Viking Therapeutics stock plummeting today?",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:31:55+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/why-is-viking-therapeutics-stock-plummeting-today-93CH-5098807",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Stifel reiterates FactSet stock Hold rating amid AI adoption gains",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:31:11+00:00",
+    "link": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-factset-stock-hold-rating-amid-ai-adoption-gains-93CH-5098806",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Why is Roblox stock surging today?",
+    "source": "Investinglive",
+    "published": "2026-12-21T20:31:09+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/why-is-roblox-stock-surging-today-93CH-5098805",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Wall Street higher as investors eye AI, inflation risks",
+    "source": "Investinglive",
+    "published": "2026-12-21T19:00:24+00:00",
+    "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Democrats prepare early push to restore Obamacare subsidies, WSJ reports",
+    "source": "Investinglive",
+    "published": "2026-12-21T18:50:17+00:00",
+    "link": "https://www.investing.com/news/economy-news/democrats-prepare-early-push-to-restore-obamacare-subsidies-wsj-reports-5098729",
+    "category_hint": "macro"
+  },
+  {
+    "title": "NY Fed survey finds wage needed to accept new job at record high",
+    "source": "Investinglive",
+    "published": "2026-12-21T18:30:23+00:00",
+    "link": "https://www.investing.com/news/economy-news/ny-fed-survey-finds-wage-needed-to-accept-new-job-at-record-high-5098719",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Crypto exchange Binance reports $3 billion profit in 2025",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:42:21+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:36:20+00:00",
+    "link": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
+    "category_hint": "markets"
+  },
+  {
+    "title": "CrowdStrike CEO George Kurtz sells $7.5 million in company stock",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:31:13+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sells-75-million-in-company-stock-93CH-5099230",
+    "category_hint": "markets"
+  },
+  {
+    "title": "CrowdStrike director sells $6.99M in class A stock",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:30:58+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/crowdstrike-director-sells-699m-in-class-a-stock-93CH-5099229",
+    "category_hint": "markets"
+  },
+  {
+    "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:18:22+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-13-billion-5099218",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Isq Global Fund sells $26.3 million in Kinetik Holdings stock",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:16:02+00:00",
+    "link": "https://www.investing.com/news/insider-trading-news/isq-global-fund-sells-263-million-in-kinetik-holdings-stock-93CH-5099217",
+    "category_hint": "markets"
+  },
+  {
+    "title": "RF Industries earnings missed by $0.07, revenue fell short of estimates",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:11:30+00:00",
+    "link": "https://www.investing.com/news/earnings/rf-industries-earnings-missed-by-007-revenue-fell-short-of-estimates-5099207",
+    "category_hint": "markets"
+  },
+  {
+    "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:08:56+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+    "source": "Investinglive",
+    "published": "2026-12-22T00:06:17+00:00",
+    "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
+    "category_hint": "markets"
+  },
+  {
+    "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+    "source": "Investinglive",
+    "published": "2026-12-21T23:30:31+00:00",
+    "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Apollo private credit fund redemption requests ease in fourth quarter",
+    "source": "Investinglive",
+    "published": "2026-12-21T22:42:38+00:00",
+    "link": "https://www.investing.com/news/economy-news/apollo-private-credit-fund-redemption-requests-ease-in-fourth-quarter-5099103",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Bank of Japan’s rate-hike push faces political test in 2027",
+    "source": "Investinglive",
+    "published": "2026-12-21T22:24:22+00:00",
+    "link": "https://www.investing.com/news/economy-news/bank-of-japans-ratehike-push-faces-political-test-in-2027-5099032",
+    "category_hint": "macro"
+  },
+  {
+    "title": "Exclusive-An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House’s help sparked a fight",
+    "source": "Investinglive",
+    "published": "2026-12-21T22:00:28+00:00",
+    "link": "https://www.investing.com/news/economy-news/exclusivean-emirati-firm-with-trump-family-ties-wanted-a-venezuela-gold-mine-the-white-houses-help-sparked-a-fight-5098875",
+    "category_hint": "macro"
   }
 ]
