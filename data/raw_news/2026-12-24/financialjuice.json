@@ -1,5 +1,599 @@
 [
   {
+    "NewsID": 9907846,
+    "title": "US FDA: Ballerina Farm recalls tomato relish and chunky pear and apple sauce over botulism risk",
+    "published": "2026-12-24T21:15:25.553",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907846/US-FDA-Ballerina-Farm-recalls-tomato-relish-and-chunky-pear-and-apple-sauce-over-botulism-risk.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T21:30:02.347444-05:00"
+  },
+  {
+    "NewsID": 9907845,
+    "title": "Japan finmin Katayama: uncertain if government will maintain new debt issuance near 40 trillion yen in FY2028",
+    "published": "2026-12-24T21:07:39.73",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907845/Japan-finmin-Katayama-uncertain-if-government-will-maintain-new-debt-issuance-near-40-trillion-yen-in-FY2028.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T21:15:02.625625-05:00"
+  },
+  {
+    "NewsID": 9907844,
+    "title": "Japan finmin Katayama: we plan to proceed with Japan's version of doge expenditure review",
+    "published": "2026-12-24T21:02:53.5",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907844/Japan-finmin-Katayama-we-plan-to-proceed-with-Japans-version-of-doge-expenditure-review.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T21:15:02.625677-05:00"
+  },
+  {
+    "NewsID": 9907775,
+    "title": "Japan finmin katayama: hopes expanded jgb lineup for retail investors will broaden investor base",
+    "published": "2026-12-24T20:55:10.897",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907775/Japan-finmin-katayama-hopes-expanded-jgb-lineup-for-retail-investors-will-broaden-investor-base.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T21:00:01.937853-05:00"
+  },
+  {
+    "NewsID": 9907774,
+    "title": "Japan finance minister Katayama: FY2027 budget balances investment for economic growth and fiscal sustainability",
+    "published": "2026-12-24T20:51:40.767",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907774/Japan-finance-minister-Katayama-FY2027-budget-balances-investment-for-economic-growth-and-fiscal-sustainability.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T21:00:01.937889-05:00"
+  },
+  {
+    "NewsID": 9907768,
+    "title": "China central bank injects 18 billion yuan via overnight reverse repos at 1.25%: statement",
+    "published": "2026-12-24T20:21:09.5",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907768/China-central-bank-injects-18-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T20:30:02.539439-05:00"
+  },
+  {
+    "NewsID": 9907765,
+    "title": "PBOC sets yuan mid-point at strongest level since July 11, 2022",
+    "published": "2026-12-24T20:16:06.05",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907765/PBOC-sets-yuan-mid-point-at-strongest-level-since-July-11-2022.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T20:30:02.539491-05:00"
+  },
+  {
+    "NewsID": 9907758,
+    "title": "China PBOC expected to fix yuan midpoint at 6.6754 per dollar: estimate",
+    "published": "2026-12-24T19:22:41.923",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907758/China-PBOC-expected-to-fix-yuan-midpoint-at-66754-per-dollar-estimate.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T19:30:02.612921-05:00"
+  },
+  {
+    "NewsID": 9907757,
+    "title": "Japan cabinet approves record ¥151.7 trillion budget for fiscal 2027",
+    "published": "2026-12-24T19:18:02.88",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907757/Japan-cabinet-approves-record-1517-trillion-budget-for-fiscal-2027.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T19:30:02.612973-05:00"
+  },
+  {
+    "NewsID": 9907755,
+    "title": "Trump: just signed papers imposing 100% tariff on anthracite coal imports that will boost US coal mines",
+    "published": "2026-12-24T19:08:15.82",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907755/Trump-just-signed-papers-imposing-100-tariff-on-anthracite-coal-imports-that-will-boost-US-coal-mines.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T19:15:01.811494-05:00"
+  },
+  {
+    "NewsID": 9907754,
+    "title": "Tokyo overall consumer prices rise by more than 3% for first time since June 2025",
+    "published": "2026-12-24T19:08:15.697",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907754/Tokyo-overall-consumer-prices-rise-by-more-than-3-for-first-time-since-June-2025.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T19:15:01.811545-05:00"
+  },
+  {
+    "NewsID": 9907750,
+    "title": "Tokyo core CPI climbs over 3% for first time since June 2025",
+    "published": "2026-12-24T18:31:20.95",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907750/Tokyo-core-CPI-climbs-over-3-for-first-time-since-June-2025.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555215-05:00"
+  },
+  {
+    "NewsID": 9907749,
+    "title": "Japanese Unemployment Rate Actual 2.5% (Forecast 2.4%, Previous 2.4%)",
+    "published": "2026-12-24T18:30:06.15",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9907749/Japanese-Unemployment-Rate-Actual-25-Forecast-24-Previous-24.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555269-05:00"
+  },
+  {
+    "NewsID": 9907748,
+    "title": "Tokyo area December CPI excluding fresh food, energy prices rises 2.6% yr/yr: govt",
+    "published": "2026-12-24T18:30:05.693",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907748/Tokyo-area-December-CPI-excluding-fresh-food-energy-prices-rises-26-yryr-govt.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555293-05:00"
+  },
+  {
+    "NewsID": 9907747,
+    "title": "Tokyo area December overall CPI rises 3.1% year on year: govt",
+    "published": "2026-12-24T18:30:05.457",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907747/Tokyo-area-December-overall-CPI-rises-31-year-on-year-govt.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555314-05:00"
+  },
+  {
+    "NewsID": 9907746,
+    "title": "Japan Nov seasonally adjusted unemployment rate 2.5%: govt (Poll: 2.4%)",
+    "published": "2026-12-24T18:30:05.413",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907746/Japan-Nov-seasonally-adjusted-unemployment-rate-25-govt-Poll-24.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555334-05:00"
+  },
+  {
+    "NewsID": 9907745,
+    "title": "Tokyo area December core CPI rises 3.1% yr/yr, govt: Poll forecast 3.2%",
+    "published": "2026-12-24T18:30:03.903",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907745/Tokyo-area-December-core-CPI-rises-31-yryr-govt-Poll-forecast-32.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555354-05:00"
+  },
+  {
+    "NewsID": 9907744,
+    "title": "Japan Nov jobs-applicants ratio rises to 1.20 from 1.19 in Oct: govt",
+    "published": "2026-12-24T18:30:03.813",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907744/Japan-Nov-jobs-applicants-ratio-rises-to-120-from-119-in-Oct-govt.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555375-05:00"
+  },
+  {
+    "NewsID": 9907743,
+    "title": "Tokyo CPI Overall Actual 3.1% (Forecast 3.1%, Previous 2.8%)",
+    "published": "2026-12-24T18:30:03.173",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9907743/Tokyo-CPI-Overall-Actual-31-Forecast-31-Previous-28.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555395-05:00"
+  },
+  {
+    "NewsID": 9907742,
+    "title": "Tokyo Core CPI YoY Actual 3.1% (Forecast 3.2%, Previous 2.9%)",
+    "published": "2026-12-24T18:30:02.163",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9907742/Tokyo-Core-CPI-YoY-Actual-31-Forecast-32-Previous-29.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555415-05:00"
+  },
+  {
+    "NewsID": 9907741,
+    "title": "Japanese Jobs/Applicants Ratio Actual 1.2 (Forecast 1.19, Previous 1.19)",
+    "published": "2026-12-24T18:30:00.2",
+    "level": "active active-critical",
+    "link": "https://www.financialjuice.com/News/9907741/Japanese-JobsApplicants-Ratio-Actual-12-Forecast-119-Previous-119.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:45:02.555435-05:00"
+  },
+  {
+    "NewsID": 9907739,
+    "title": "Japan Tobacco Inc. statement on potential bid for Imperial Brands Plc",
+    "published": "2026-12-24T18:01:14.453",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907739/Japan-Tobacco-Inc-statement-on-potential-bid-for-Imperial-Brands-Plc.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T18:15:02.060522-05:00"
+  },
+  {
+    "NewsID": 9907691,
+    "title": "China repeats call for US to stop 'politicizing and weaponizing' trade and tech issues and halt the legislation process - Chinese Embassy in Washington\n",
+    "published": "2026-12-24T14:54:46.283",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907691/China-repeats-call-for-US-to-stop-politicizing-and-weaponizing-trade-and-tech-issues-and-halt-the-legislation-process---Chinese-Embassy-in-Washington.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T15:00:01.877065-05:00"
+  },
+  {
+    "NewsID": 9907682,
+    "title": "US Treasury Secretary Bessent: The Strait of Hormuz is open for all except Iran.",
+    "published": "2026-12-24T14:31:04.447",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907682/US-Treasury-Secretary-Bessent-The-Strait-of-Hormuz-is-open-for-all-except-Iran.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T14:45:02.181240-05:00"
+  },
+  {
+    "NewsID": 9907681,
+    "title": "US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz\n",
+    "published": "2026-12-24T14:29:50.06",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907681/US-Treasury-Secretary-Bessent-Iran-is-lying-about-tankers-hitting-mines-in-Hormuz.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T14:30:02.497795-05:00"
+  },
+  {
+    "NewsID": 9907665,
+    "title": "Trump: We'll figure out if Cuba is making weapons - NBC",
+    "published": "2026-12-24T13:53:32.18",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907665/Trump-Well-figure-out-if-Cuba-is-making-weapons---NBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T14:00:02.160165-05:00"
+  },
+  {
+    "NewsID": 9907655,
+    "title": "ICE Brent crude futures settle at $90.80/bbl, up 15 cents, 0.17%",
+    "published": "2026-12-24T13:42:20.62",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907655/ICE-Brent-crude-futures-settle-at-9080bbl-up-15-cents-017.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:45:02.407133-05:00"
+  },
+  {
+    "NewsID": 9907654,
+    "title": "Trump: Will figure out Cuba plan within a few weeks - NBC",
+    "published": "2026-12-24T13:41:51.717",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907654/Trump-Will-figure-out-Cuba-plan-within-a-few-weeks---NBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:45:02.407178-05:00"
+  },
+  {
+    "NewsID": 9907653,
+    "title": "Total money market funds rose by $13.45b for week ended Dec. 23rd - ICI",
+    "published": "2026-12-24T13:33:28.15",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907653/Total-money-market-funds-rose-by-1345b-for-week-ended-Dec-23rd---ICI.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:45:02.407197-05:00"
+  },
+  {
+    "NewsID": 9907642,
+    "title": "NYMEX Nat Gas January futures settle at $3.4440/MMBTU",
+    "published": "2026-12-24T13:31:39.427",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907642/NYMEX-Nat-Gas-January-futures-settle-at-34440MMBTU.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:45:02.407214-05:00"
+  },
+  {
+    "NewsID": 9907641,
+    "title": "NYMEX diesel January futures settle at $3.1600 a gallon",
+    "published": "2026-12-24T13:31:33.203",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907641/NYMEX-diesel-January-futures-settle-at-31600-a-gallon.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:45:02.407230-05:00"
+  },
+  {
+    "NewsID": 9907640,
+    "title": "NYMEX gasoline January futures settle at $2.4180 a gallon",
+    "published": "2026-12-24T13:31:24.973",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907640/NYMEX-gasoline-January-futures-settle-at-24180-a-gallon.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:45:02.407247-05:00"
+  },
+  {
+    "NewsID": 9907639,
+    "title": "NYMEX WTI crude February futures settle at $80.93 a barrel, down 36 cents, 0.44%",
+    "published": "2026-12-24T13:30:46.12",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907639/NYMEX-WTI-crude-February-futures-settle-at-8093-a-barrel-down-36-cents-044.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:45:02.407263-05:00"
+  },
+  {
+    "NewsID": 9907637,
+    "title": "US money-market fund assets rise to $8.08 trillion - ICI",
+    "published": "2026-12-24T13:27:49.35",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907637/US-money-market-fund-assets-rise-to-808-trillion---ICI.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:30:02.689578-05:00"
+  },
+  {
+    "NewsID": 9907636,
+    "title": "New York Gov. Hochul: legislation requires data centers with energy capacity of 20MW and up to procure at least 70% of energy from renewable",
+    "published": "2026-12-24T13:27:16.06",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907636/New-York-Gov-Hochul-legislation-requires-data-centers-with-energy-capacity-of-20MW-and-up-to-procure-at-least-70-of-energy-from-renewable.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:30:02.689630-05:00"
+  },
+  {
+    "NewsID": 9907635,
+    "title": "New York Gov. Hochul signs law extending 'moratorium' on certain data centers through 2027",
+    "published": "2026-12-24T13:25:22.97",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907635/New-York-Gov-Hochul-signs-law-extending-moratorium-on-certain-data-centers-through-2027.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:30:02.689654-05:00"
+  },
+  {
+    "NewsID": 9907618,
+    "title": "MOC Imbalance",
+    "published": "2026-12-24T12:51:29.347",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907618/MOC-Imbalance.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:00:02.001567-05:00"
+  },
+  {
+    "NewsID": 9907608,
+    "title": "Trump: Will sign bill despite problems it may cause - NBC",
+    "published": "2026-12-24T12:45:01.19",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907608/Trump-Will-sign-bill-despite-problems-it-may-cause---NBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T13:00:02.001604-05:00"
+  },
+  {
+    "NewsID": 9907607,
+    "title": "UKMTO: Received report of incident 19nm northeast of Oman's Khasab",
+    "published": "2026-12-24T12:44:03.313",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907607/UKMTO-Received-report-of-incident-19nm-northeast-of-Omans-Khasab.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T12:45:02.258639-05:00"
+  },
+  {
+    "NewsID": 9907606,
+    "title": "Trump will sign sweeping export controls bill despite reservations - NBC",
+    "published": "2026-12-24T12:42:36.38",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907606/Trump-will-sign-sweeping-export-controls-bill-despite-reservations---NBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T12:45:02.258701-05:00"
+  },
+  {
+    "NewsID": 9907605,
+    "title": "Trump will sign chip export controls passed by Congress into law \"soon\" - NBC News.",
+    "published": "2026-12-24T12:42:05.83",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907605/Trump-will-sign-chip-export-controls-passed-by-Congress-into-law-soon---NBC-News.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T12:45:02.258728-05:00"
+  },
+  {
+    "NewsID": 9907604,
+    "title": "Trump to sign export controls bill into law - NBC\n",
+    "published": "2026-12-24T12:40:27.763",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907604/Trump-to-sign-export-controls-bill-into-law---NBC.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T12:45:02.258749-05:00"
+  },
+  {
+    "NewsID": 9907596,
+    "title": "White House: Trump signed a presidential memorandum directing his administration to identify presidential authorities available to defend American white-collar jobs from offshoring\n",
+    "published": "2026-12-24T12:31:37.47",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907596/White-House-Trump-signed-a-presidential-memorandum-directing-his-administration-to-identify-presidential-authorities-available-to-defend-American-white-collar-jobs-from-offshoring.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T12:45:02.258770-05:00"
+  },
+  {
+    "NewsID": 9907591,
+    "title": "Kuwait Army: Responding to hostile drone attacks\n",
+    "published": "2026-12-24T12:06:17.32",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907591/Kuwait-Army-Responding-to-hostile-drone-attacks.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T12:15:02.504640-05:00"
+  },
+  {
+    "NewsID": 9907589,
+    "title": "US 30-yr fixed rate mortgage averages 7.21% in Dec 24 week vs 7.15% prior week - Freddie Mac\n",
+    "published": "2026-12-24T12:00:26.57",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907589/US-30-yr-fixed-rate-mortgage-averages-721-in-Dec-24-week-vs-715-prior-week---Freddie-Mac.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T12:15:02.504694-05:00"
+  },
+  {
+    "NewsID": 9907571,
+    "title": "Rubio and South Korea's FM talked goal of denuclearized North Korea.",
+    "published": "2026-12-24T11:34:57.203",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907571/Rubio-and-South-Koreas-FM-talked-goal-of-denuclearized-North-Korea.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T11:45:02.293478-05:00"
+  },
+  {
+    "NewsID": 9907570,
+    "title": "Rubio and South Korea's FM discussed trilateral cooperation with Japan.",
+    "published": "2026-12-24T11:34:08.82",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907570/Rubio-and-South-Koreas-FM-discussed-trilateral-cooperation-with-Japan.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T11:45:02.293529-05:00"
+  },
+  {
+    "NewsID": 9907555,
+    "title": "Putin: Have not received a proposal for an extended holiday ceasefire. Taking control of the rest of Donetsk is a tough task for Russia",
+    "published": "2026-12-24T11:14:43.56",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907555/Putin-Have-not-received-a-proposal-for-an-extended-holiday-ceasefire-Taking-control-of-the-rest-of-Donetsk-is-a-tough-task-for-Russia.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T11:15:01.823886-05:00"
+  },
+  {
+    "NewsID": 9907554,
+    "title": "Putin: Ceasefire is being respected as a whole",
+    "published": "2026-12-24T11:09:30.177",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907554/Putin-Ceasefire-is-being-respected-as-a-whole.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T11:15:01.823950-05:00"
+  },
+  {
+    "NewsID": 9907539,
+    "title": "Binance Wallet: Confirmed that none of Binance Wallet's cross-chain vendors route transactions through the affected contract.",
+    "published": "2026-12-24T10:37:20.217",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907539/Binance-Wallet-Confirmed-that-none-of-Binance-Wallets-cross-chain-vendors-route-transactions-through-the-affected-contract.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T10:45:02.320161-05:00"
+  },
+  {
+    "NewsID": 9907538,
+    "title": "Binance Wallet: Butter network's legacy router v3 contract has been exploited, attackers using token approvals previously granted by users to transfer assets.",
+    "published": "2026-12-24T10:36:45.207",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907538/Binance-Wallet-Butter-networks-legacy-router-v3-contract-has-been-exploited-attackers-using-token-approvals-previously-granted-by-users-to-transfer-assets.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T10:45:02.320223-05:00"
+  },
+  {
+    "NewsID": 9907508,
+    "title": "US 4-Week Bill Auction",
+    "published": "2026-12-24T10:02:56.23",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907508/US-4-Week-Bill-Auction.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T10:15:01.656842-05:00"
+  },
+  {
+    "NewsID": 9907506,
+    "title": "US 4-Week Bill High Yield Actual 4.165% (Forecast -, Previous 4.135%)",
+    "published": "2026-12-24T10:01:42.303",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907506/US-4-Week-Bill-High-Yield-Actual-4165-Forecast---Previous-4135.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T10:15:01.656904-05:00"
+  },
+  {
+    "NewsID": 9907505,
+    "title": "US 4-Week Bill Bid-to-Cover Actual 2.89 (Forecast -, Previous 2.940)",
+    "published": "2026-12-24T10:01:42.243",
+    "level": "news-general",
+    "link": "https://www.financialjuice.com/News/9907505/US-4-Week-Bill-Bid-to-Cover-Actual-289-Forecast---Previous-2940.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T10:15:01.656931-05:00"
+  },
+  {
+    "NewsID": 9907495,
+    "title": "Pentagon: AI is accelerating the speed and scale of cyber threats.",
+    "published": "2026-12-24T09:48:15.94",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907495/Pentagon-AI-is-accelerating-the-speed-and-scale-of-cyber-threats.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T10:00:02.118025-05:00"
+  },
+  {
+    "NewsID": 9907480,
+    "title": "Fed bids for 4-week bills total $6.9 bln.",
+    "published": "2026-12-24T09:45:35.127",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907480/Fed-bids-for-4-week-bills-total-69-bln.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T10:00:02.118071-05:00"
+  },
+  {
+    "NewsID": 9907466,
+    "title": "MOO Imbalance",
+    "published": "2026-12-24T09:30:35.923",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907466/MOO-Imbalance.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T09:45:02.347434-05:00"
+  },
+  {
+    "NewsID": 9907465,
+    "title": "Michael Burry buys Broadcom, says it is 'natural winner' as Nvidia's reign fades - CNBC. $AVGO $NVDA",
+    "published": "2026-12-24T09:21:38.92",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907465/Michael-Burry-buys-Broadcom-says-it-is-natural-winner-as-Nvidias-reign-fades---CNBC-AVGO-NVDA.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T09:30:02.583992-05:00"
+  },
+  {
+    "NewsID": 9907455,
+    "title": "Nvidia and SpaceX have joined the industry group frontier model forum as new members - The Information. $NVDA $SPCX",
+    "published": "2026-12-24T09:04:19.48",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907455/Nvidia-and-SpaceX-have-joined-the-industry-group-frontier-model-forum-as-new-members---The-Information-NVDA-SPCX.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T09:15:02.003595-05:00"
+  },
+  {
+    "NewsID": 9907454,
+    "title": "Frontier Model Forum is developing an AI incident reporting framework - The Information.",
+    "published": "2026-12-24T09:03:45.853",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907454/Frontier-Model-Forum-is-developing-an-AI-incident-reporting-framework---The-Information.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T09:15:02.003648-05:00"
+  },
+  {
+    "NewsID": 9907442,
+    "title": "Effective Fed Funds Rate 4.14% Dec. 23 vs 4.14% Dec. 22",
+    "published": "2026-12-24T08:59:38.443",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907442/Effective-Fed-Funds-Rate-414-Dec-23-vs-414-Dec-22.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T09:00:02.230075-05:00"
+  },
+  {
+    "NewsID": 9907436,
+    "title": "Gazprom: Far Eastern gas route to China will start working in a month",
+    "published": "2026-12-24T08:37:33.06",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907436/Gazprom-Far-Eastern-gas-route-to-China-will-start-working-in-a-month.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T08:45:02.506574-05:00"
+  },
+  {
+    "NewsID": 9907435,
+    "title": "Russia's Gazprom: Supplied 39.5 billion cubic metres of gas to China via power of Siberia in 2026",
+    "published": "2026-12-24T08:36:50.1",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907435/Russias-Gazprom-Supplied-395-billion-cubic-metres-of-gas-to-China-via-power-of-Siberia-in-2026.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T08:45:02.506625-05:00"
+  },
+  {
+    "NewsID": 9907376,
+    "title": "S&P 500 Eyes Back-to-Back Weekly Gains - Europe Market Wrap",
+    "published": "2026-12-24T07:31:54.357",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907376/SP-500-Eyes-Back-to-Back-Weekly-Gains---Europe-Market-Wrap.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T07:45:02.379880-05:00"
+  },
+  {
+    "NewsID": 9907375,
+    "title": "Zelenskiy: Ukraine will ask US to ensure appropriate communications with Russia to guarantee full ceasefire",
+    "published": "2026-12-24T07:20:48.77",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907375/Zelenskiy-Ukraine-will-ask-US-to-ensure-appropriate-communications-with-Russia-to-guarantee-full-ceasefire.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T07:30:02.572785-05:00"
+  },
+  {
+    "NewsID": 9907340,
+    "title": "Rubio urges Trump to play long game on Cuba - WSJ",
+    "published": "2026-12-24T06:49:00.43",
+    "level": "",
+    "link": "https://www.financialjuice.com/News/9907340/Rubio-urges-Trump-to-play-long-game-on-Cuba---WSJ.aspx",
+    "source": "FinancialJuice",
+    "collected_at": "2026-12-24T07:00:03.063165-05:00"
+  },
+  {
     "NewsID": 9907294,
     "title": "South Korea's NPS extends strategic FX hedging with BoK through 2027.",
     "published": "2026-12-24T05:36:52.707",
